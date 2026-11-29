@@ -234,4 +234,7 @@ const bis = computed(() => {
   opacity: 0.6;
   cursor: default;
 }
+code {
+  overflow-wrap: anywhere;
+}
 </style>

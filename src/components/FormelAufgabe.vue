@@ -29,6 +29,7 @@ const props = defineProps<{
     nach?: string[];
     /** @verbatim */
     muster: string;
+    mt?: string;
     /** @verbatim */
     variabel: string[];
     tests: { w: number[] }[];
@@ -158,5 +159,8 @@ function tippe(): void {
 }
 .hinweis {
   color: var(--page-muted);
+}
+code {
+  overflow-wrap: anywhere;
 }
 </style>

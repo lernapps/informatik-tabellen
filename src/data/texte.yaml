@@ -159,6 +159,10 @@
   text:
     de: "In deiner Formel steht eine feste Zahl. Steht dieser Wert schon in einer Zelle? Dann nimm einen Bezug auf diese Zelle."
     en: "Your formula has a fixed number in it. Is that value already in a cell? Then use a reference to that cell."
+- id: text-anders
+  text:
+    de: "Deine Formel ergibt einen anderen Text als verlangt. Prüf die Bedingung und die Reihenfolge: erst der Text für WAHR, dann der für FALSCH, beide genau wie in der Aufgabe."
+    en: "Your formula gives a different text from the one asked for. Check the condition and the order: first the text for TRUE, then the one for FALSE, both exactly as in the task."
 - id: andere-zellen
   text:
     de: "Deine Formel liest aus {zellen}. Passt das zur Aufgabe?"

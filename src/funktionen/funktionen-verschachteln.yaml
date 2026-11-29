@@ -1,0 +1,328 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Funktionen nutzen und verschachteln
+  en: Using and nesting functions
+description:
+  de: "SUMME, MITTELWERT und WENN nutzen und ineinander verschachteln, erst im Datenflussdiagramm, dann im Rechenblatt."
+  en: "Use SUM, AVERAGE and IF and nest them inside each other, first in the data flow diagram, then in the spreadsheet."
+competencies: [funktionen-verketten]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Haben wir die 300 € geschafft?
+      en: Have we made the €300?
+    blocks:
+      - type: text
+        text:
+          de: |-
+            Du kannst Formeln schreiben, Bedingungen verknüpfen und Datenflüsse zeichnen. Auf dieser Seite nutzt du fertige Funktionen und steckst eine Funktion in eine andere.
+
+            **Jona:** Waffeln 100 €, Saft 93 €, Kuchen 70 €, Lose 45 €.
+
+            **Frau Berg:** Und? Reicht das für die Klassenfahrt?
+          en: |-
+            You can write formulas, combine conditions and draw data flows. On this page you use ready-made functions and put one function inside another.
+
+            **Jona:** Waffles €100, juice €93, cake €70, raffle €45.
+
+            **Frau Berg:** So? Is that enough for the class trip?
+      - type: true-false
+        id: dreihundert-geschafft
+        text:
+          de: Waffeln 100 €, Saft 93 €, Kuchen 70 € und Lose 45 € sind zusammen mindestens 300 €.
+          en: Waffles €100, juice €93, cake €70 and raffle €45 add up to at least €300.
+        answer: true
+        explanation:
+          de: 100 + 93 + 70 + 45 = 308. Das ist mehr als 300. Gleich prüft das Blatt das selbst.
+          en: 100 + 93 + 70 + 45 = 308. That is more than 300. In a moment the sheet checks this by itself.
+  - type: section
+    id: idee
+    title:
+      de: Funktionen, erst im Diagramm, dann im Blatt
+      en: Functions, first in the diagram, then in the sheet
+    blocks:
+      - type: definition
+        term: { de: Funktion, en: function }
+        explanation:
+          de: Eine fertige Rechnung mit einem Namen, zum Beispiel SUMME. In den Klammern stehen ihre Argumente, getrennt durch ein Semikolon.
+          en: A ready-made calculation with a name, for example SUM. Its arguments go in the brackets, separated by commas.
+      - type: table
+        caption:
+          de: Drei Funktionen der Kasse. D2:D5 heißt „D2 bis D5“.
+          en: Three functions for the till. D2:D5 means “D2 to D5”.
+        header:
+          - { de: Funktion, en: Function }
+          - { de: Was sie tut, en: What it does }
+        rows:
+          - [
+              { de: SUMME, en: SUM },
+              { de: "zählt alle Zahlen zusammen: =SUMME(D2:D5)", en: "adds up all the numbers: =SUM(D2:D5)" },
+            ]
+          - [
+              { de: MITTELWERT, en: AVERAGE },
+              {
+                de: "Summe geteilt durch die Zahl der Werte, leere Zellen zählen nicht: =MITTELWERT(D2:D5)",
+                en: "total divided by the number of values, empty cells do not count: =AVERAGE(D2:D5)",
+              },
+            ]
+          - [
+              { de: WENN, en: IF },
+              {
+                de: 'prüft eine Bedingung und gibt den ersten Wert bei WAHR, den zweiten bei FALSCH: =WENN(D6>=300; "ja"; "nein")',
+                en: 'checks a condition and gives the first value if TRUE, the second if FALSE: =IF(D6>=300, "yes", "no")',
+              },
+            ]
+      - type: definition
+        term: { de: verschachteln, en: nest }
+        explanation:
+          de: Eine Funktion steht als Argument in einer anderen. Gerechnet wird von innen nach außen.
+          en: One function is an argument inside another. The calculation goes from the inside out.
+      - type: text
+        text:
+          de: "Frau Berg will in D7 lesen: „Ziel erreicht“, wenn die Summe mindestens 300 € ist, sonst „weiter“. Selin plant die Formel erst im Datenflussdiagramm. Links siehst du die Zellen, rechts dieselbe Formel aufgeklappt in ihre Rechenschritte."
+          en: "Frau Berg wants to read in D7: “goal reached” if the total is at least €300, otherwise “not yet”. Selin plans the formula in the data flow diagram first. On the left you see the cells, on the right the same formula opened up into its steps."
+      - type: vue-component
+        component: Datenfluss
+        props:
+          sprache: { de: de, en: en }
+          name: { de: Je Zelle ein Kasten, en: One box per cell }
+          nameSchritte: { de: "D7 aufgeklappt: je Rechenschritt ein Kasten", en: "D7 opened up: one box per step" }
+          ergebnis: { de: Ergebnis, en: Result }
+          aufklappen: D7
+          namen:
+            - { z: D2, text: { de: Waffeln, en: Waffles } }
+            - { z: D3, text: { de: Saft, en: Juice } }
+            - { z: D4, text: { de: Kuchen, en: Cake } }
+            - { z: D5, text: { de: Lose, en: Raffle } }
+            - { z: D7, text: { de: Ziel?, en: Goal? } }
+          zellen:
+            - { z: D2, w: 100 }
+            - { z: D3, w: 93 }
+            - { z: D4, w: 70 }
+            - { z: D5, w: 45 }
+            - {
+                z: D7,
+                ft:
+                  {
+                    de: '=WENN(SUMME(D2:D5)>=300; "Ziel erreicht"; "weiter")',
+                    en: '=IF(SUM(D2:D5)>=300, "goal reached", "not yet")',
+                  },
+              }
+        nojs:
+          de: |-
+            Zwei Datenflussdiagramme derselben Formel. Links je Zelle ein Kasten: D2 (100), D3 (93), D4 (70) und D5 (45) haben je einen Pfeil zu D7 mit der Formel =WENN(SUMME(D2:D5)>=300; "Ziel erreicht"; "weiter").
+
+            Rechts dieselbe Formel je Rechenschritt: Der Bereich D2:D5 führt zu SUMME (308). SUMME und die Zahl 300 führen zu >= (WAHR). >=, der Text „Ziel erreicht“ und der Text „weiter“ führen zu WENN („Ziel erreicht“). WENN führt zu D7.
+          en: |-
+            Two data flow diagrams of the same formula. On the left, one box per cell: D2 (100), D3 (93), D4 (70) and D5 (45) each have an arrow to D7 with the formula =IF(SUM(D2:D5)>=300, "goal reached", "not yet").
+
+            On the right, the same formula step by step: the range D2:D5 leads to SUM (308). SUM and the number 300 lead to >= (TRUE). >=, the text “goal reached” and the text “not yet” lead to IF (“goal reached”). IF leads to D7.
+      - type: text
+        text:
+          de: Beide Bilder zeigen denselben Fluss. Rechts siehst du die Reihenfolge von innen nach außen. Erst rechnet SUMME, dann vergleicht >= mit 300, dann wählt WENN einen der beiden Texte. Jetzt steht die Formel im Blatt. Ändere eine Zahl, bis die Summe unter 300 fällt.
+          en: Both pictures show the same flow. On the right you see the order from the inside out. First SUM works out the total, then >= compares it with 300, then IF chooses one of the two texts. Now the formula is in the sheet. Change a number until the total drops below 300.
+      - type: vue-component
+        component: Rechenblatt
+        props:
+          sprache: { de: de, en: en }
+          name: { de: Kasse mit verschachtelter Formel, en: Till with a nested formula }
+          start: D7
+          bearbeiten: true
+          zellen:
+            - { z: C2, t: { de: Waffeln, en: Waffles } }
+            - { z: D2, w: 100 }
+            - { z: C3, t: { de: Saft, en: Juice } }
+            - { z: D3, w: 93 }
+            - { z: C4, t: { de: Kuchen, en: Cake } }
+            - { z: D4, w: 70 }
+            - { z: C5, t: { de: Lose, en: Raffle } }
+            - { z: D5, w: 45 }
+            - { z: C7, t: { de: Ziel?, en: Goal? } }
+            - {
+                z: D7,
+                ft:
+                  {
+                    de: '=WENN(SUMME(D2:D5)>=300; "Ziel erreicht"; "weiter")',
+                    en: '=IF(SUM(D2:D5)>=300, "goal reached", "not yet")',
+                  },
+              }
+          texte: { data: texte }
+        nojs:
+          de: |-
+            Die Kasse im Rechenblatt: D2 100, D3 93, D4 70, D5 45. In D7 steht =WENN(SUMME(D2:D5)>=300; "Ziel erreicht"; "weiter") und zeigt „Ziel erreicht“. Sinkt die Summe unter 300, zeigt D7 „weiter“.
+          en: |-
+            The till in the spreadsheet: D2 100, D3 93, D4 70, D5 45. D7 holds =IF(SUM(D2:D5)>=300, "goal reached", "not yet") and shows “goal reached”. If the total drops below 300, D7 shows “not yet”.
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: ordering
+        id: innen-nach-aussen
+        text:
+          de: 'In welcher Reihenfolge rechnet das Blatt =WENN(SUMME(D2:D5)>=300; "Ziel erreicht"; "weiter")? Ordne von zuerst bis zuletzt.'
+          en: 'In which order does the sheet work out =IF(SUM(D2:D5)>=300, "goal reached", "not yet")? Put the steps in order from first to last.'
+        items:
+          - { de: Die Werte aus D2 bis D5 holen, en: Fetch the values from D2 to D5 }
+          - { de: Die Summe ausrechnen, en: Work out the total }
+          - { de: Die Summe mit 300 vergleichen, en: Compare the total with 300 }
+          - { de: Je nach WAHR oder FALSCH einen Text wählen, en: Choose a text depending on TRUE or FALSE }
+        explanation:
+          de: Verschachtelte Funktionen rechnen von innen nach außen. Die äußere Funktion braucht das Ergebnis der inneren.
+          en: Nested functions work from the inside out. The outer function needs the result of the inner one.
+      - type: single-choice
+        id: mittelwert-leer
+        text:
+          de: "In D2 bis D5 stehen 100, 90, 80 und eine leere Zelle. Was ergibt =MITTELWERT(D2:D5)?"
+          en: "D2 to D5 hold 100, 90, 80 and an empty cell. What does =AVERAGE(D2:D5) give?"
+        options:
+          - text: { de: "90", en: "90" }
+            correct: true
+            info:
+              de: Die leere Zelle zählt nicht mit. 270 geteilt durch 3 Werte ist 90.
+              en: The empty cell does not count. 270 divided by 3 values is 90.
+          - text: { de: "67,5", en: "67.5" }
+            correct: false
+            info:
+              de: So käme es heraus, wenn die leere Zelle als 0 mitzählte. MITTELWERT lässt leere Zellen aber weg.
+              en: That is what you would get if the empty cell counted as 0. But AVERAGE leaves empty cells out.
+          - text: { de: "270", en: "270" }
+            correct: false
+            info:
+              de: Das ist die Summe. Für den Mittelwert teilt man noch durch die Zahl der Werte.
+              en: That is the total. For the average you still divide by the number of values.
+        explanation:
+          de: MITTELWERT zählt die Zahlen zusammen und teilt durch die Zahl der Zahlen. Leere Zellen zählen nicht mit, eine 0 schon.
+          en: AVERAGE adds up the numbers and divides by how many numbers there are. Empty cells do not count; a 0 does.
+      - type: multiple-choice
+        id: welche-verschachtelt
+        text:
+          de: Welche dieser Formeln sind verschachtelt? Wähle alle passenden.
+          en: Which of these formulas are nested? Choose all that fit.
+        options:
+          - text: { de: '=WENN(SUMME(D2:D5)>=300; "ja"; "nein")', en: '=IF(SUM(D2:D5)>=300, "yes", "no")' }
+            correct: true
+            info:
+              de: SUMME steht als Argument in WENN.
+              en: SUM is an argument inside IF.
+          - text: { de: "=WENN(UND(D2>0; D3>0); 1; 0)", en: "=IF(AND(D2>0, D3>0), 1, 0)" }
+            correct: true
+            info:
+              de: UND steht als Argument in WENN.
+              en: AND is an argument inside IF.
+          - text: { de: "=SUMME(D2:D5)", en: "=SUM(D2:D5)" }
+            correct: false
+            info:
+              de: Hier steht nur eine Funktion. In ihr steckt keine andere.
+              en: There is only one function here. No other one is inside it.
+          - text: { de: "=D2+D3+D4+D5", en: "=D2+D3+D4+D5" }
+            correct: false
+            info:
+              de: Hier steht gar keine Funktion, nur Rechenzeichen.
+              en: There is no function here at all, just operators.
+        explanation:
+          de: Verschachtelt ist eine Formel, wenn eine Funktion in den Klammern einer anderen steht.
+          en: A formula is nested when one function is inside the brackets of another.
+      - type: vue-component
+        id: funktion-schreiben
+        component: FormelAufgabe
+        props:
+          sprache: { de: de, en: en }
+          texte: { data: texte }
+          aufgaben:
+            - text:
+                de: "Schreib in D7 eine Formel mit einer Funktion, die die Einnahmen in D2 bis D5 zusammenzählt."
+                en: "Write a formula in D7 with a function that adds up the takings in D2 to D5."
+              zellen:
+                - { z: C2, t: { de: Waffeln, en: Waffles } }
+                - { z: D2, w: 100 }
+                - { z: C3, t: { de: Saft, en: Juice } }
+                - { z: D3, w: 93 }
+                - { z: C4, t: { de: Kuchen, en: Cake } }
+                - { z: D4, w: 70 }
+                - { z: C5, t: { de: Lose, en: Raffle } }
+                - { z: D5, w: 45 }
+                - { z: C7, t: { de: zusammen, en: Total } }
+              ziel: D7
+              muster: "=SUM(D2:D5)"
+              variabel: [D2, D3, D4, D5]
+              tests:
+                - { w: [120, 60, 85, 30] }
+                - { w: [90, 110, 40, 75] }
+            - text:
+                de: "Schreib in D7 eine Formel, die den Mittelwert der Einnahmen in D2 bis D5 ausrechnet."
+                en: "Write a formula in D7 that works out the average of the takings in D2 to D5."
+              zellen:
+                - { z: C2, t: { de: Waffeln, en: Waffles } }
+                - { z: D2, w: 100 }
+                - { z: C3, t: { de: Saft, en: Juice } }
+                - { z: D3, w: 93 }
+                - { z: C4, t: { de: Kuchen, en: Cake } }
+                - { z: D4, w: 70 }
+                - { z: C5, t: { de: Lose, en: Raffle } }
+                - { z: D5, w: 45 }
+                - { z: C7, t: { de: Mittelwert, en: Average } }
+              ziel: D7
+              muster: "=AVERAGE(D2:D5)"
+              variabel: [D2, D3, D4, D5]
+              tests:
+                - { w: [120, 60, 85, 30] }
+                - { w: [90, 110, 40, 76] }
+            - text:
+                de: "Schreib in D7 eine verschachtelte Formel: Sie zeigt „Ziel erreicht“, wenn die Summe von D2 bis D5 mindestens 300 ist, sonst „weiter“."
+                en: "Write a nested formula in D7: it shows “goal reached” if the total of D2 to D5 is at least 300, otherwise “not yet”."
+              zellen:
+                - { z: C2, t: { de: Waffeln, en: Waffles } }
+                - { z: D2, w: 100 }
+                - { z: C3, t: { de: Saft, en: Juice } }
+                - { z: D3, w: 93 }
+                - { z: C4, t: { de: Kuchen, en: Cake } }
+                - { z: D4, w: 70 }
+                - { z: C5, t: { de: Lose, en: Raffle } }
+                - { z: D5, w: 45 }
+                - { z: C7, t: { de: Ziel?, en: Goal? } }
+              ziel: D7
+              muster: '=IF(SUM(D2:D5)>=300, "goal reached", "not yet")'
+              mt:
+                {
+                  de: '=WENN(SUMME(D2:D5)>=300; "Ziel erreicht"; "weiter")',
+                  en: '=IF(SUM(D2:D5)>=300, "goal reached", "not yet")',
+                }
+              variabel: [D2, D3, D4, D5]
+              tests:
+                - { w: [50, 60, 70, 80] }
+                - { w: [120, 90, 80, 40] }
+                - { w: [75, 75, 75, 75] }
+        examples:
+          accepted:
+            - { answer: { f: "=SUMME(D2:D5)", l: de }, seed: 1 }
+            - { answer: { f: "=D2+D3+D4+D5", l: de }, seed: 1 }
+            - { answer: { f: "=MITTELWERT(D2:D5)", l: de }, seed: 2 }
+            - { answer: { f: '=WENN(SUMME(D2:D5)>=300; "Ziel erreicht"; "weiter")', l: de }, seed: 3 }
+            - { answer: { f: '=WENN(SUMME(D2:D5)<300; "weiter"; "Ziel erreicht")', l: de }, seed: 3 }
+          rejected:
+            - { answer: { f: "=SUM(D2:D5)", l: de }, seed: 1 }
+            - { answer: { f: "=308", l: de }, seed: 1 }
+            - { answer: { f: "=SUMME(D2:D5)/5", l: de }, seed: 2 }
+            - { answer: { f: '=WENN(SUMME(D2:D5)>300; "Ziel erreicht"; "weiter")', l: de }, seed: 3 }
+            - { answer: { f: '=WENN(SUMME(D2:D5)>=300; "weiter"; "Ziel erreicht")', l: de }, seed: 3 }
+      - type: text
+        text:
+          de: |-
+            **Frau Berg:** Ziel erreicht. Die Klassenfahrt ist bezahlt!
+
+            **Selin:** Und das Blatt rechnet alles selbst: Typen, Formeln, kopierte Bezüge, Funktionen.
+
+            **Mia:** Und mit dem Datenflussdiagramm sehe ich, woher jede Zahl kommt.
+
+            Du kannst jetzt mit Datentypen rechnen und vergleichen, Formeln mit relativen und absoluten Bezügen schreiben und kopieren, Datenflüsse zeichnen und Funktionen verschachteln.
+          en: |-
+            **Frau Berg:** Goal reached. The class trip is paid for!
+
+            **Selin:** And the sheet works everything out by itself: types, formulas, copied references, functions.
+
+            **Mia:** And with the data flow diagram I can see where every number comes from.
+
+            You can now calculate and compare with data types, write and copy formulas with relative and absolute references, draw data flows and nest functions.

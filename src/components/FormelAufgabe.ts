@@ -33,6 +33,8 @@ export interface Aufgabe {
   nach?: string[];
   /** Eine richtige Formel, englisch geschrieben. */
   muster: string;
+  /** Eine richtige Formel in der Sprache der Seite, für Formeln mit Text; ersetzt `muster`. */
+  mt?: string;
   /** Die Zellen, deren Zahlen sich in den Testblättern ändern. */
   variabel: string[];
   /** Die verdeckten Testblätter: je eine Zahl für jede Zelle aus `variabel`. */
@@ -86,7 +88,7 @@ export function ergebnis(task: Task, baum: Knoten, werte: Record<string, number>
 }
 
 const musterBaum = (task: Task): Knoten => {
-  const g = lies(task.muster, "en");
+  const g = task.mt !== undefined ? lies(task.mt, task.l) : lies(task.muster, "en");
   if (!g.ok) throw new Error("Musterformel nicht lesbar: " + task.muster);
   return g.baum;
 };
@@ -120,7 +122,7 @@ function festeZahl(task: Task): Answer {
 
 /** Die Musterformel ohne jedes $. */
 function ohneDollar(task: Task): Answer | undefined {
-  if (!task.muster.includes("$")) return undefined;
+  if (!(task.mt ?? task.muster).includes("$")) return undefined;
   const a = { f: solution(task).f.replace(/\$/g, ""), l: task.l };
   return check(task, a) ? undefined : a;
 }
@@ -157,6 +159,8 @@ export function reason(task: Task, answer: Answer, props: Props, _lang?: string)
       return t("dollar-zu-viel");
     return t("kopie-falsch");
   }
+  const soll = ergebnis(task, musterBaum(task), {})[0];
+  if (soll?.t === "text" && shown?.t === "text") return t("text-anders");
   if (hatZahl(g.baum)) return t("zahl-statt-bezug");
   return t("andere-zellen", { zellen: quellen(g.baum).join(", ") });
 }

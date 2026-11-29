@@ -1,0 +1,43 @@
+# Formeln für die Übung „Wie viele Pfeile führen in die Zelle?“ (funktionen/datenflussdiagramm).
+- formel: { de: "=B2*C2", en: "=B2*C2" }
+  pfeile: 2
+  falsch: 3
+  warum:
+    de: Zähl nur die Zellen, aus denen die Formel liest. Die Formelzelle selbst ist das Ziel, nicht die Quelle.
+    en: Only count the cells the formula reads from. The formula cell itself is the target, not a source.
+- formel: { de: "=D2+D3+D4", en: "=D2+D3+D4" }
+  pfeile: 3
+  falsch: 4
+  warum:
+    de: Zähl nur die Zellen, aus denen die Formel liest. Die Formelzelle selbst ist das Ziel, nicht die Quelle.
+    en: Only count the cells the formula reads from. The formula cell itself is the target, not a source.
+- formel: { de: "=B2*B2", en: "=B2*B2" }
+  pfeile: 1
+  falsch: 2
+  warum:
+    de: B2 steht zweimal in der Formel, aber es ist nur eine Zelle. Aus einer Zelle kommt ein Pfeil.
+    en: B2 appears twice in the formula, but it is only one cell. One cell gives one arrow.
+- formel: { de: "=(B3+C3)*B3", en: "=(B3+C3)*B3" }
+  pfeile: 2
+  falsch: 3
+  warum:
+    de: B3 steht zweimal in der Formel, aber es ist nur eine Zelle. Aus einer Zelle kommt ein Pfeil.
+    en: B3 appears twice in the formula, but it is only one cell. One cell gives one arrow.
+- formel: { de: "=D4*B7", en: "=D4*B7" }
+  pfeile: 2
+  falsch: 3
+  warum:
+    de: Zähl nur die Zellen, aus denen die Formel liest. Die Formelzelle selbst ist das Ziel, nicht die Quelle.
+    en: Only count the cells the formula reads from. The formula cell itself is the target, not a source.
+- formel: { de: "=C2*2,5", en: "=C2*2.5" }
+  pfeile: 1
+  falsch: 2
+  warum:
+    de: 2,5 ist eine feste Zahl, keine Zelle. Pfeile kommen nur aus Zellen.
+    en: 2.5 is a fixed number, not a cell. Arrows only come from cells.
+- formel: { de: "=D2-D3+D2", en: "=D2-D3+D2" }
+  pfeile: 2
+  falsch: 3
+  warum:
+    de: D2 steht zweimal in der Formel, aber es ist nur eine Zelle. Aus einer Zelle kommt ein Pfeil.
+    en: D2 appears twice in the formula, but it is only one cell. One cell gives one arrow.
