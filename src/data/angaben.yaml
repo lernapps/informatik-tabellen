@@ -1,0 +1,68 @@
+# Angaben für die Übung „Welcher Datentyp passt?“ (werte/datentypen). typ ist richtig, falsch ist der typische Fehler,
+# warum ist die Rückmeldung zu diesem Fehler.
+- angabe: { de: "die Zahl der verkauften Waffeln, zum Beispiel 40", en: "the number of waffles sold, for example 40" }
+  typ: { de: ganze Zahl, en: whole number }
+  falsch: { de: Kommazahl, en: decimal number }
+  warum:
+    de: Waffeln zählt man im Ganzen. Eine halbe verkaufte Waffel gibt es in der Kasse nicht.
+    en: You count waffles in whole numbers. Half a waffle sold does not exist in the till.
+- angabe: { de: "den Preis einer Waffel, zum Beispiel 2,50 €", en: "the price of a waffle, for example €2.50" }
+  typ: { de: Kommazahl, en: decimal number }
+  falsch: { de: ganze Zahl, en: whole number }
+  warum:
+    de: Ein Preis hat oft Cent, also Stellen nach dem Komma.
+    en: A price often has cents, so it has digits after the decimal point.
+- angabe: { de: "die Postleitzahl der Schule, zum Beispiel 01067", en: "the postcode of the school, for example 01067" }
+  typ: { de: Text, en: text }
+  falsch: { de: ganze Zahl, en: whole number }
+  warum:
+    de: Mit einer Postleitzahl rechnet man nicht. Als Zahl würde aus 01067 die Zahl 1067, die 0 vorne ginge verloren.
+    en: You never do sums with a postcode. As a number, 01067 would become 1067 and lose the 0 at the front.
+- angabe: { de: "ob der Kuchen ausverkauft ist", en: "whether the cake is sold out" }
+  typ: { de: Wahrheitswert, en: Boolean value }
+  falsch: { de: Text, en: text }
+  warum:
+    de: Die Antwort ist nur ja oder nein. Dafür gibt es einen eigenen Typ mit genau zwei Werten.
+    en: The answer is only yes or no. There is a type of its own for that, with exactly two values.
+- angabe:
+    {
+      de: "die Telefonnummer des Hausmeisters, zum Beispiel 0351 4471 22",
+      en: "the caretaker's phone number, for example 0351 4471 22",
+    }
+  typ: { de: Text, en: text }
+  falsch: { de: ganze Zahl, en: whole number }
+  warum:
+    de: Eine Telefonnummer hat Leerzeichen und eine 0 vorne, und man rechnet nie mit ihr.
+    en: A phone number has spaces and a 0 at the front, and you never do sums with it.
+- angabe:
+    {
+      de: "die Temperatur am Nachmittag, zum Beispiel 21,5 °C",
+      en: "the temperature in the afternoon, for example 21.5 °C",
+    }
+  typ: { de: Kommazahl, en: decimal number }
+  falsch: { de: ganze Zahl, en: whole number }
+  warum:
+    de: Eine Temperatur kann Stellen nach dem Komma haben, wie 21,5.
+    en: A temperature can have digits after the decimal point, like 21.5.
+- angabe: { de: "ob Ben schon bezahlt hat", en: "whether Ben has paid yet" }
+  typ: { de: Wahrheitswert, en: Boolean value }
+  falsch: { de: Text, en: text }
+  warum:
+    de: "Es gibt nur zwei Antworten: ja oder nein. Das ist ein Wahrheitswert."
+    en: "There are only two answers: yes or no. That is a Boolean value."
+- angabe:
+    {
+      de: "die Zahl der Lose im Topf, zum Beispiel 200",
+      en: "the number of raffle tickets in the pot, for example 200",
+    }
+  typ: { de: ganze Zahl, en: whole number }
+  falsch: { de: Kommazahl, en: decimal number }
+  warum:
+    de: Lose zählt man im Ganzen. Ein halbes Los gibt es nicht.
+    en: You count tickets in whole numbers. There is no such thing as half a ticket.
+- angabe: { de: "den Namen eines Stands, zum Beispiel Waffeln", en: "the name of a stall, for example Waffles" }
+  typ: { de: Text, en: text }
+  falsch: { de: Wahrheitswert, en: Boolean value }
+  warum:
+    de: Ein Name ist eine Folge von Zeichen. Er ist nicht nur ja oder nein.
+    en: A name is a row of characters. It is not just yes or no.

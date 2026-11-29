@@ -8,7 +8,7 @@ phase: code
 # prePushFailures: failed pre-push runs, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
-failedChecks: { accessible: 2, checks-pass: 4, usable-at-360px: 1 }
+failedChecks: { accessible: 2, checks-pass: 5, usable-at-360px: 1 }
 ---
 
 # Plan: informatik-tabellen, first version
@@ -42,7 +42,9 @@ Formeln zu schreiben, die auch mit anderen Zahlen stimmen.
 - Wahrheitstafel als `table`-Block (Orchestrator).
 - Übungen prüfen die Fehlerart, nicht die Schreibweise des Fehlerwerts (Orchestrator).
 - Formeln werden über Testblätter mit verdeckten Werten geprüft, nie per Textvergleich.
-- Musterseite: `formeln/bezuege` (Orchestrator).
+- Musterseite: `formeln/bezuege` (Orchestrator), angenommen.
+- Kein `scope`: die App hat keine `open-task` und folgt keinem fremden Material.
+- In Übungstexten höchstens ein $ je Text, sonst setzt die Vorlage `$…$` als Formel; Stellen mit `TODO(app-templates $)` markiert (Orchestrator).
 
 
 ## Notes
@@ -223,18 +225,19 @@ Neues Kapitel: Seite mit drei Abschnitten, Chat, Rechenblatt-Props aus Zellenlis
 - [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
 - [x] Load skill `lernapps-explainer`.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool:
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool:
       `.agents/skills/lernapps-explainer/references/blocks.md` and
       `.agents/skills/lernapps-explainer/references/exercises.md`. A foreign language: also
       `references/language-tasks.md` in the same folder. A component in the plan: also `references/components.md`.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Musterseite formeln/bezuege in de und en: Formel.ts, Rechenblatt mit Kopier-Pfeilen, FormelAufgabe mit verdeckten Testblättern, Chat, Übungen; Größe der Komponenten messen
+- [x] Musterseite formeln/bezuege in de und en: Formel.ts, Rechenblatt mit Kopier-Pfeilen, FormelAufgabe mit verdeckten Testblättern, Chat, Übungen; Größe der Komponenten messen
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
-- [ ] **Checkpoint:** the pattern page. Load skill `lernapps-learner-check` and do its learner check on the page. Fix
+- [x] **Checkpoint:** the pattern page. Load skill `lernapps-learner-check` and do its learner check on the page. Fix
       what it finds. Then show the creator the page and ask whether the others may follow it. Stop and wait. A
       change: change the pattern first.
-- [ ] Kapitel werte: Recap das-brauchst-du, datentypen (Datendatei angaben), rechnen-und-vergleichen, logische-verknuepfungen mit Wahrheitstafel; Bild kassenstand-9b
+      Creator: Orchestrator: Musterseite bezuege ist angenommen. Die übrigen Seiten folgen nach diesem Muster, mit den Farben und dem Kassenstand wie festgelegt.
+- [x] Kapitel werte: Recap das-brauchst-du, datentypen (Datendatei angaben), rechnen-und-vergleichen, logische-verknuepfungen mit Wahrheitstafel; Bild kassenstand-9b
 - [ ] Seite formeln/formeln: Zellbezüge und Neuberechnung, FormelAufgabe Umsatz
 - [ ] Kapitel funktionen: Komponente Datenfluss, Seiten datenflussdiagramm und funktionen-verschachteln (aufgeklappte Zelle)
 - [ ] Selbsteinschätzung, Glossar, Text ohne JS und Ansicht aller Seiten bei 360 und 1280 px prüfen

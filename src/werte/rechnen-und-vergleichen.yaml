@@ -1,0 +1,215 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Rechnen und vergleichen
+  en: Calculating and comparing
+description:
+  de: "Mit Rechenzeichen rechnen, mit Vergleichszeichen vergleichen, und sehen, welchen Typ das Ergebnis hat."
+  en: "Calculate with arithmetic operators, compare with comparison operators, and see which type the result has."
+competencies: [rechnen-und-vergleichen]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Mia rechnet nach
+      en: Mia checks the sums
+    blocks:
+      - type: text
+        text:
+          de: |-
+            Du kennst jetzt die vier Datentypen. Auf dieser Seite rechnest du mit Zahlen und vergleichst Werte. Im Rechenblatt beginnt jede Rechnung mit =.
+
+            **Mia:** Ich teste Selins Blatt und tippe =2+3\*4. Das Blatt sagt 14. Muss da nicht 20 rauskommen?
+
+            **Jona:** Rechne mal im Kopf nach, was zuerst kommt.
+          en: |-
+            You now know the four data types. On this page you calculate with numbers and compare values. In the spreadsheet every calculation starts with =.
+
+            **Mia:** I'm testing Selin's sheet and type =2+3\*4. The sheet says 14. Shouldn't it be 20?
+
+            **Jona:** Work out in your head what comes first.
+      - type: number
+        id: punkt-vor-strich
+        text:
+          de: Was ergibt =2+3*4?
+          en: What does =2+3*4 give?
+        answer: 14
+        tolerance: 0
+        mistakes:
+          - answer: 20
+            message:
+              de: "Du hast von links nach rechts gerechnet. Im Blatt gilt wie in Mathe: Punkt vor Strich. Erst 3*4, dann plus 2."
+              en: "You worked from left to right. In the sheet, as in maths, multiplication comes before addition. First 3*4, then add 2."
+        explanation:
+          de: "* ist das Malzeichen. Erst kommt 3*4 = 12, dann 2+12 = 14. Mit Klammern, =(2+3)*4, käme 20 heraus."
+          en: "* is the multiplication sign. First 3*4 = 12, then 2+12 = 14. With brackets, =(2+3)*4, you would get 20."
+  - type: section
+    id: idee
+    title:
+      de: Rechenzeichen und Vergleichszeichen
+      en: Arithmetic and comparison operators
+    blocks:
+      - type: definition
+        term: { de: Operator, en: operator }
+        explanation:
+          de: Ein Zeichen, das zwei Werte verknüpft. Rechenoperatoren rechnen, Vergleichsoperatoren vergleichen.
+          en: A sign that combines two values. Arithmetic operators calculate, comparison operators compare.
+      - type: table
+        caption:
+          de: Die Operatoren im Rechenblatt und was sie ergeben
+          en: The operators in the spreadsheet and what they give
+        header:
+          - { de: Zeichen, en: Sign }
+          - { de: Bedeutung, en: Meaning }
+          - { de: Ergebnis, en: Result }
+        rows:
+          - [
+              { de: "+ - * /", en: "+ - * /" },
+              { de: "plus, minus, mal, geteilt", en: "add, subtract, multiply, divide" },
+              { de: Zahl, en: number },
+            ]
+          - [
+              { de: "= <>", en: "= <>" },
+              { de: "gleich, ungleich", en: "equal to, not equal to" },
+              { de: Wahrheitswert, en: Boolean value },
+            ]
+          - [
+              { de: "< >", en: "< >" },
+              { de: "kleiner, größer", en: "less than, greater than" },
+              { de: Wahrheitswert, en: Boolean value },
+            ]
+          - [
+              { de: "<= >=", en: "<= >=" },
+              { de: "kleiner oder gleich, größer oder gleich", en: "less than or equal to, greater than or equal to" },
+              { de: Wahrheitswert, en: Boolean value },
+            ]
+      - type: text
+        text:
+          de: |-
+            Ein Vergleich ergibt keine Zahl, sondern WAHR oder FALSCH. Nur das erste = startet die Formel. Jedes weitere = vergleicht: =2,5\*4=10 ergibt WAHR.
+
+            Probier es aus. Wähl eine Zelle, tippe eine Rechnung oder einen Vergleich und drück Enter. Tippe auch ="Waffel"+2.
+          en: |-
+            A comparison does not give a number but TRUE or FALSE. Only the first = starts the formula. Every other = compares: =2.5\*4=10 gives TRUE.
+
+            Try it. Select a cell, type a calculation or a comparison and press Enter. Type ="Waffle"+2 too.
+      - type: vue-component
+        component: Rechenblatt
+        props:
+          sprache: { de: de, en: en }
+          name: { de: Rechenblatt zum Ausprobieren, en: Spreadsheet to try things out }
+          start: A1
+          bearbeiten: true
+          zellen:
+            - { z: A1, f: "=2+3*4" }
+            - { z: B1, f: "=(2+3)*4" }
+            - { z: A2, f: "=2.5*4=10" }
+            - { z: B2, f: "=40>62" }
+          texte: { data: texte }
+        nojs:
+          de: |-
+            Ein Rechenblatt mit vier Formeln: A1 =2+3\*4 ergibt 14 (Zahl). B1 =(2+3)\*4 ergibt 20 (Zahl). A2 =2,5\*4=10 ergibt WAHR (Wahrheitswert). B2 =40>62 ergibt FALSCH (Wahrheitswert).
+
+            Mit JavaScript kannst du die Formeln ändern und eigene tippen.
+          en: |-
+            A spreadsheet with four formulas: A1 =2+3\*4 gives 14 (number). B1 =(2+3)\*4 gives 20 (number). A2 =2.5\*4=10 gives TRUE (Boolean value). B2 =40>62 gives FALSE (Boolean value).
+
+            With JavaScript you can change the formulas and type your own.
+      - type: text
+        text:
+          de: |-
+            ="Waffel"+2 ergibt den Fehlerwert #WERT!, denn mit Text kann man nicht rechnen. Die meisten Tabellenkalkulationen wandeln Text, der wie eine Zahl aussieht, still in eine Zahl um: ="3"+2 ergibt dort 5. ="Hallo"+2 ergibt auch dort #WERT!. Unser Blatt wandelt bewusst nicht um, damit der Typ sichtbar bleibt.
+          en: |-
+            ="Waffle"+2 gives the error value #VALUE!, because you cannot do sums with text. Most spreadsheet programs quietly turn text that looks like a number into a number: ="3"+2 gives 5 there. ="Hello"+2 gives #VALUE! there too. Our sheet deliberately does not turn it into a number, so that you can still see the type.
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: generated
+        id: rechnen
+        given:
+          a: { int: [1, 20] }
+          b: { int: [2, 9] }
+          c: { int: [2, 9] }
+        task:
+          text:
+            de: "Was ergibt die Formel ={{a}}+{{b}}*{{c}}?"
+            en: "What does the formula ={{a}}+{{b}}*{{c}} give?"
+        answer: { value: "a + b * c", compare: { number: { format: integer } } }
+        mistakes:
+          - value: "(a + b) * c"
+            message:
+              de: "Du hast von links nach rechts gerechnet. Punkt vor Strich: Erst {{b}}*{{c}}, dann plus {{a}}."
+              en: "You worked from left to right. Multiply first: {{b}}*{{c}}, then add {{a}}."
+        hint:
+          de: Mal und geteilt kommen vor plus und minus.
+          en: Multiplying and dividing come before adding and subtracting.
+        steps:
+          - de: "Erst {{b}}*{{c}}, dann plus {{a}}: Das ergibt {{answer}}."
+            en: "First {{b}}*{{c}}, then add {{a}}: that gives {{answer}}."
+      - type: generated
+        id: ergebnistyp
+        given:
+          e: { pick: 1, from: { data: ergebnistypen } }
+        task:
+          text:
+            de: "Welchen Typ hat das Ergebnis von {{e.formel}} in unserem Rechenblatt?"
+            en: "What type does the result of {{e.formel}} have in our spreadsheet?"
+        answer:
+          value: "e.typ"
+          compare:
+            choice:
+              - { de: Zahl, en: number }
+              - { de: Text, en: text }
+              - { de: Wahrheitswert, en: Boolean value }
+              - { de: Fehlerwert, en: error value }
+        mistakes:
+          - value: "e.falsch"
+            message: { de: "{{e.warum}}", en: "{{e.warum}}" }
+        hint:
+          de: "Schau, welches Zeichen in der Formel steht: ein Rechenzeichen oder ein Vergleichszeichen? Und rechnet sie mit Text?"
+          en: "Look at the sign in the formula: an arithmetic operator or a comparison operator? And does it do sums with text?"
+      - type: single-choice
+        id: vergleich-kasse
+        text:
+          de: "Frau Berg will wissen, ob die Waffeln mehr als 100 € eingebracht haben: 40 Stück zu 2,50 €. Welche Formel beantwortet die Frage mit WAHR oder FALSCH?"
+          en: "Frau Berg wants to know whether the waffles brought in more than €100: 40 pieces at €2.50. Which formula answers the question with TRUE or FALSE?"
+        options:
+          - text: { de: "=40*2,5>100", en: "=40*2.5>100" }
+            correct: true
+            info:
+              de: 40*2,5 ergibt 100. Ist 100 größer als 100? Nein, also FALSCH. Genau das will Frau Berg wissen.
+              en: 40*2.5 gives 100. Is 100 greater than 100? No, so FALSE. That is exactly what Frau Berg wants to know.
+          - text: { de: "=40*2,5", en: "=40*2.5" }
+            correct: false
+            info:
+              de: Das rechnet nur die Einnahmen aus, 100. Ein Vergleich fehlt, darum kommt kein WAHR oder FALSCH heraus.
+              en: That only works out the takings, 100. There is no comparison, so it does not give TRUE or FALSE.
+          - text: { de: "=40*2,5>=100", en: "=40*2.5>=100" }
+            correct: false
+            info:
+              de: ">= heißt „größer oder gleich“. Gefragt ist „mehr als“, also nur größer."
+              en: ">= means “greater than or equal to”. The question is “more than”, so only greater than."
+        explanation:
+          de: Eine Rechnung mit einem Vergleich dahinter ergibt einen Wahrheitswert. „Mehr als“ ist das Zeichen >.
+          en: A calculation followed by a comparison gives a Boolean value. “More than” is the sign >.
+      - type: true-false
+        id: text-plus-zahl
+        text:
+          de: 'In unserem Rechenblatt ergibt ="3"+2 die Zahl 5.'
+          en: 'In our spreadsheet, ="3"+2 gives the number 5.'
+        answer: false
+        explanation:
+          de: '"3" in Anführungszeichen ist ein Text. Unser Blatt rechnet nicht mit Text und zeigt #WERT!. Viele andere Programme wandeln "3" still in 3 um.'
+          en: '"3" in quotation marks is text. Our sheet does not do sums with text and shows #VALUE!. Many other programs quietly turn "3" into 3.'
+      - type: text
+        text:
+          de: |-
+            **Frau Berg:** Kleine Regel für den Stand: Er bleibt offen, solange noch Waffeln da sind und es vor 18 Uhr ist.
+
+            **Selin:** Das sind zwei Bedingungen auf einmal. Wie bring ich die ins Blatt?
+          en: |-
+            **Frau Berg:** A small rule for the stall: it stays open as long as there are waffles left and it is before 6 pm.
+
+            **Selin:** That is two conditions at once. How do I get them into the sheet?

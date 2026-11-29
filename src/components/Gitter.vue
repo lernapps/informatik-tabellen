@@ -100,7 +100,7 @@ const fokus = (z: string) => (props.auswahl ?? props.zellen[0]?.z) === z;
 </script>
 
 <template>
-  <div ref="huelle" class="gitter">
+  <div ref="huelle" :class="['gitter', { eng: spalten.length >= 4 }]">
     <table :aria-label="name" :style="{ minWidth: `${2 + spalten.length * 4.2}rem` }">
       <thead>
         <tr>
@@ -262,9 +262,20 @@ td {
 .art-fehler {
   border-left-color: var(--fehler);
 }
-.art-fehler .wert {
+.art-fehler .wert,
+.art-bool .wert {
   white-space: nowrap;
+}
+.art-fehler .wert {
   font-size: 0.85rem;
+}
+.eng .zelle {
+  font-size: 0.82rem;
+  padding-right: 0.15rem;
+  padding-left: 0.25rem;
+}
+.eng .art-fehler .wert {
+  font-size: 0.72rem;
 }
 .art-fehler .symbol,
 .art-fehler .wert {

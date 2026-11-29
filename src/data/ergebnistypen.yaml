@@ -1,0 +1,49 @@
+# Formeln für die Übung „Welchen Typ hat das Ergebnis?“ (werte/rechnen-und-vergleichen).
+- formel: { de: "=3*2,5", en: "=3*2.5" }
+  typ: { de: Zahl, en: number }
+  falsch: { de: Wahrheitswert, en: Boolean value }
+  warum:
+    de: "In der Formel steht nur ein Rechenzeichen, kein Vergleich. Rechnen ergibt eine Zahl."
+    en: "The formula only has an arithmetic operator, no comparison. Calculating gives a number."
+- formel: { de: "=7>5", en: "=7>5" }
+  typ: { de: Wahrheitswert, en: Boolean value }
+  falsch: { de: Zahl, en: number }
+  warum:
+    de: "> ist ein Vergleich. Ein Vergleich ergibt keine Zahl, sondern WAHR oder FALSCH."
+    en: "> is a comparison. A comparison does not give a number but TRUE or FALSE."
+- formel: { de: '="Saft"+1', en: '="Juice"+1' }
+  typ: { de: Fehlerwert, en: error value }
+  falsch: { de: Text, en: text }
+  warum:
+    de: Mit einem Text kann man nicht rechnen. Das Blatt zeigt dann einen Fehlerwert.
+    en: You cannot do sums with text. The sheet then shows an error value.
+- formel: { de: "=2,5*4=10", en: "=2.5*4=10" }
+  typ: { de: Wahrheitswert, en: Boolean value }
+  falsch: { de: Zahl, en: number }
+  warum:
+    de: "Das erste = startet die Formel. Das zweite = vergleicht 2,5*4 mit 10. Ein Vergleich ergibt WAHR oder FALSCH."
+    en: "The first = starts the formula. The second = compares 2.5*4 with 10. A comparison gives TRUE or FALSE."
+- formel: { de: "=10/4", en: "=10/4" }
+  typ: { de: Zahl, en: number }
+  falsch: { de: Fehlerwert, en: error value }
+  warum:
+    de: 10 geteilt durch 4 geht, auch wenn es keine ganze Zahl ergibt. Ein Fehler kommt nur beim Teilen durch 0.
+    en: 10 divided by 4 works, even if it does not give a whole number. You only get an error when dividing by 0.
+- formel: { de: '="3"+2', en: '="3"+2' }
+  typ: { de: Fehlerwert, en: error value }
+  falsch: { de: Zahl, en: number }
+  warum:
+    de: '"3" in Anführungszeichen ist ein Text. Unser Blatt rechnet nicht mit Text, auch wenn er wie eine Zahl aussieht.'
+    en: '"3" in quotation marks is text. Our sheet does not do sums with text, even if it looks like a number.'
+- formel: { de: "=40<>40", en: "=40<>40" }
+  typ: { de: Wahrheitswert, en: Boolean value }
+  falsch: { de: Zahl, en: number }
+  warum:
+    de: "<> heißt „ungleich“. Das ist ein Vergleich, und er ergibt WAHR oder FALSCH."
+    en: "<> means “not equal to”. That is a comparison, and it gives TRUE or FALSE."
+- formel: { de: "=5/0", en: "=5/0" }
+  typ: { de: Fehlerwert, en: error value }
+  falsch: { de: Zahl, en: number }
+  warum:
+    de: Durch 0 kann man nicht teilen. Das Blatt zeigt einen Fehlerwert.
+    en: You cannot divide by 0. The sheet shows an error value.
