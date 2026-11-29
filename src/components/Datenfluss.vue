@@ -150,8 +150,9 @@ rect {
   stroke-width: 2.5;
 }
 .art-schritt rect {
-  stroke: var(--wahr);
+  stroke: var(--page-text);
   stroke-width: 2;
+  stroke-dasharray: 8 3;
 }
 .art-zelle rect {
   stroke: var(--zahl);
@@ -160,14 +161,14 @@ rect {
 text {
   fill: var(--page-text);
   text-anchor: middle;
-  font-size: 12px;
+  font-size: 13px;
 }
 .titel {
   font-weight: 700;
-  font-size: 13px;
+  font-size: 14px;
 }
 .klein {
-  font-size: 10.5px;
+  font-size: 12px;
   fill: var(--page-muted);
 }
 </style>

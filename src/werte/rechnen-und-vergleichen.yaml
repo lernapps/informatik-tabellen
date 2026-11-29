@@ -16,17 +16,17 @@ blocks:
       - type: text
         text:
           de: |-
-            Du kennst jetzt die vier Datentypen. Auf dieser Seite rechnest du mit Zahlen und vergleichst Werte. Im Rechenblatt beginnt jede Rechnung mit =.
+            Du kennst jetzt die vier Datentypen. Auf dieser Seite rechnest du mit Zahlen und vergleichst Werte. Im Rechenblatt beginnt jede Rechnung mit =. So eine Rechnung in einer Zelle heißt **Formel**.
 
-            **Mia:** Ich teste Selins Blatt und tippe =2+3\*4. Das Blatt sagt 14. Muss da nicht 20 rauskommen?
+            **Mia:** Ich teste Selins Blatt und tippe =2+3\*4. Da kommt doch 20 raus, oder?
 
-            **Jona:** Rechne mal im Kopf nach, was zuerst kommt.
+            **Jona:** Überleg erst, was zuerst gerechnet wird.
           en: |-
-            You now know the four data types. On this page you calculate with numbers and compare values. In the spreadsheet every calculation starts with =.
+            You now know the four data types. On this page you calculate with numbers and compare values. In the spreadsheet every calculation starts with =. A calculation like this in a cell is called a **formula**.
 
-            **Mia:** I'm testing Selin's sheet and type =2+3\*4. The sheet says 14. Shouldn't it be 20?
+            **Mia:** I'm testing Selin's sheet and type =2+3\*4. That gives 20, doesn't it?
 
-            **Jona:** Work out in your head what comes first.
+            **Jona:** Think first about what gets worked out first.
       - type: number
         id: punkt-vor-strich
         text:
@@ -70,17 +70,17 @@ blocks:
           - [
               { de: "= <>", en: "= <>" },
               { de: "gleich, ungleich", en: "equal to, not equal to" },
-              { de: Wahrheitswert, en: Boolean value },
+              { de: "Wahrheits­wert", en: Boolean value },
             ]
           - [
               { de: "< >", en: "< >" },
               { de: "kleiner, größer", en: "less than, greater than" },
-              { de: Wahrheitswert, en: Boolean value },
+              { de: "Wahrheits­wert", en: Boolean value },
             ]
           - [
               { de: "<= >=", en: "<= >=" },
-              { de: "kleiner oder gleich, größer oder gleich", en: "less than or equal to, greater than or equal to" },
-              { de: Wahrheitswert, en: Boolean value },
+              { de: "höchstens, mindestens", en: "at most, at least" },
+              { de: "Wahrheits­wert", en: Boolean value },
             ]
       - type: text
         text:
@@ -211,10 +211,10 @@ blocks:
       - type: text
         text:
           de: |-
-            **Frau Berg:** Kleine Regel für den Stand: Er bleibt offen, solange noch Waffeln da sind und es vor 18 Uhr ist.
+            **Frau Berg:** Ich hab noch eine Regel für den Stand. Sie hat zwei Bedingungen auf einmal.
 
-            **Selin:** Das sind zwei Bedingungen auf einmal. Wie bring ich die ins Blatt?
+            **Selin:** Zwei Vergleiche zusammen? Wie bring ich die ins Blatt?
           en: |-
-            **Frau Berg:** A small rule for the stall: it stays open as long as there are waffles left and it is before 6 pm.
+            **Frau Berg:** I have one more rule for the stall. It has two conditions at once.
 
-            **Selin:** That is two conditions at once. How do I get them into the sheet?
+            **Selin:** Two comparisons together? How do I get that into the sheet?

@@ -16,17 +16,17 @@ blocks:
       - type: text
         text:
           de: |-
-            Du kannst Formeln mit Zellbezügen schreiben. Auf dieser Seite zeichnest du, wie die Daten von Zelle zu Zelle fließen.
+            Du kannst Formeln schreiben und kopieren. Auf dieser Seite zeichnest du, wie die Daten von Zelle zu Zelle fließen. Damit beantwortest du Mias Frage.
 
-            **Frau Berg:** Der Waffelpreis steigt auf 3 €.
+            **Frau Berg:** Stellt euch vor, beim nächsten Fest kostet eine Waffel mehr.
 
-            **Mia:** Dann ändere ich B2. Aber welche Zellen rechnen danach alle neu?
+            **Mia:** Dann ändere ich nur B2. Welche Zellen muss ich danach prüfen?
           en: |-
-            You can write formulas with cell references. On this page you draw how the data flows from cell to cell.
+            You can write and copy formulas. On this page you draw how the data flows from cell to cell. That answers Mia's question.
 
-            **Frau Berg:** The price of a waffle is going up to €3.
+            **Frau Berg:** Imagine that at the next fair a waffle costs more.
 
-            **Mia:** Then I'll change B2. But which cells all work themselves out again after that?
+            **Mia:** Then I only change B2. Which cells do I have to check after that?
       - type: multiple-choice
         id: was-rechnet-neu
         text:
@@ -86,7 +86,7 @@ blocks:
             - { z: D4, text: { de: zusammen, en: Total } }
           zellen:
             - { z: B2, w: 2.5 }
-            - { z: C2, w: 40 }
+            - { z: C2, w: 42 }
             - { z: B3, w: 1.5 }
             - { z: C3, w: 62 }
             - { z: D2, f: "=B2*C2" }
@@ -94,11 +94,11 @@ blocks:
             - { z: D4, f: "=D2+D3" }
         nojs:
           de: |-
-            Ein Datenflussdiagramm mit sieben Kästen. Oben: B2 (Preis Waffel 2,5), C2 (Waffeln 40), B3 (Preis Saft 1,5), C3 (Saft 62). Darunter: D2 =B2\*C2 und D3 =B3\*C3. Ganz unten: D4 =D2+D3.
+            Ein Datenflussdiagramm mit sieben Kästen. Oben: B2 (Preis Waffel 2,5), C2 (Waffeln 42), B3 (Preis Saft 1,5), C3 (Saft 62). Darunter: D2 =B2\*C2 und D3 =B3\*C3. Ganz unten: D4 =D2+D3.
 
             Die Pfeile: B2 und C2 → D2. B3 und C3 → D3. D2 und D3 → D4.
           en: |-
-            A data flow diagram with seven boxes. At the top: B2 (waffle price 2.5), C2 (waffles 40), B3 (juice price 1.5), C3 (juices 62). Below: D2 =B2\*C2 and D3 =B3\*C3. At the bottom: D4 =D2+D3.
+            A data flow diagram with seven boxes. At the top: B2 (waffle price 2.5), C2 (waffles 42), B3 (juice price 1.5), C3 (juices 62). Below: D2 =B2\*C2 and D3 =B3\*C3. At the bottom: D4 =D2+D3.
 
             The arrows: B2 and C2 → D2. B3 and C3 → D3. D2 and D3 → D4.
       - type: text
@@ -106,11 +106,11 @@ blocks:
           de: |-
             Ein Pfeil sagt nicht, wann jemand etwas eingetippt hat. Er sagt: Diese Zelle braucht den Wert von jener. Die Pfeilspitze zeigt immer auf die Zelle, die rechnet. Darum rechnet das Blatt in Pfeilrichtung neu.
 
-            So zeichnest du das Diagramm: Schreib für jede Zelle einen Kasten. Lies jede Formel und zieh von jeder Zelle darin einen Pfeil zur Formelzelle. Feste Zahlen in der Formel bekommen keinen Pfeil.
+            So zeichnest du das Diagramm: Schreib für jede Zelle einen Kasten. Lies jede Formel und zieh von jeder Zelle darin einen Pfeil zur Formelzelle. Steht eine Zelle zweimal in der Formel, bekommt sie trotzdem nur einen Pfeil. Feste Zahlen in der Formel bekommen in diesem Bild keinen Kasten und keinen Pfeil.
           en: |-
             An arrow does not say when someone typed something in. It says: this cell needs the value from that one. The arrowhead always points at the cell that does the calculation. That is why the sheet works things out again in the direction of the arrows.
 
-            This is how you draw the diagram: make a box for each cell. Read each formula and draw an arrow from each cell in it to the formula cell. Fixed numbers in the formula get no arrow.
+            This is how you draw the diagram: make a box for each cell. Read each formula and draw an arrow from each cell in it to the formula cell. If a cell appears twice in the formula, it still gets only one arrow. Fixed numbers in the formula get no box and no arrow in this picture.
   - type: section
     id: uebung
     title:
@@ -194,10 +194,10 @@ blocks:
       - type: text
         text:
           de: |-
-            **Selin:** Für die Summe aller Stände wird meine Formel lang: =D2+D3+D4+D5.
+            **Selin:** Am Festtag haben wir vier Stände: Waffeln, Saft, Kuchen, Lose. Die Formel für die Summe wird lang.
 
             **Frau Berg:** Dafür gibt es Funktionen. Und ich will sofort sehen, ob wir die 300 € geschafft haben.
           en: |-
-            **Selin:** My formula for the total of all stalls is getting long: =D2+D3+D4+D5.
+            **Selin:** On the day of the fair we have four stalls: waffles, juice, cake, raffle. The formula for the total gets long.
 
             **Frau Berg:** There are functions for that. And I want to see straight away whether we have made the €300.

@@ -18,11 +18,15 @@ blocks:
           de: |-
             Du weißt schon: Daten brauchen einen Zusammenhang. Auf dieser Seite lernst du, welchen **Typ** ein Wert hat und welcher Typ zu einer Angabe passt.
 
+            Ein Rechenblatt ist eine Tabelle aus **Zellen**. Jede Zelle hat eine Adresse aus Spalte und Zeile: B2 ist die Zelle in Spalte B, Zeile 2.
+
             **Selin:** Ich hab Bens Zettel ins Rechenblatt getippt. Vor jedem Wert steht jetzt ein Zeichen: # oder Abc.
 
             **Jona:** Und bei „ausverkauft“ steht ein Haken oder ein Kreuz. Was soll das?
           en: |-
             You already know that data needs context. On this page you learn what **type** a value has and which type fits a piece of data.
+
+            A spreadsheet is a table made of **cells**. Each cell has an address made of its column and row: B2 is the cell in column B, row 2.
 
             **Selin:** I typed Ben's notes into the spreadsheet. Now there is a sign in front of each value: # or Abc.
 
@@ -75,8 +79,8 @@ blocks:
           - text: { de: "1,5", en: "1.5" }
             correct: false
             info:
-              de: Vor 1,5 steht #. Das ist eine Zahl, mit ihr kann man rechnen.
-              en: 1.5 has # in front of it. That is a number, and you can do sums with it.
+              de: "Vor 1,5 steht #. Das ist eine Zahl, mit ihr kann man rechnen."
+              en: "1.5 has # in front of it. That is a number, and you can do sums with it."
           - text: { de: FALSCH, en: "FALSE" }
             correct: false
             info:
@@ -127,11 +131,11 @@ blocks:
           de: |-
             Das Rechenblatt speichert ganze Zahlen und Kommazahlen gleich, als **Zahl**. Ob eine Angabe eine ganze Zahl sein muss, entscheidest du nach ihrer Bedeutung: Waffeln zählt man im Ganzen, ein Preis hat Cent. In Programmiersprachen sind ganze Zahl und Kommazahl zwei verschiedene Typen.
 
-            Nicht alles mit Ziffern ist eine Zahl. Tippe in eine Zelle die Postleitzahl 01067. Das Blatt macht daraus die Zahl 1067, die 0 vorne ist weg. Mit einer Postleitzahl rechnet man nie, darum ist sie ein Text.
+            Nicht alles mit Ziffern ist eine Zahl. Tippe in eine Zelle die Postleitzahl der Schule, 01067. Das Blatt macht daraus die Zahl 1067, die 0 vorne ist weg. Mit einer Postleitzahl rechnet man nie, darum ist sie ein Text.
           en: |-
             The spreadsheet stores whole numbers and decimal numbers in the same way, as a **number**. You decide by its meaning whether a piece of data has to be a whole number: you count waffles in whole numbers, a price has cents. In programming languages, whole numbers (integers) and decimal numbers (reals) are two different types.
 
-            Not everything with digits is a number. Type the postcode 01067 into a cell. The sheet turns it into the number 1067, and the 0 at the front is gone. You never do sums with a postcode, so it is text.
+            Not everything with digits is a number. The school in the story is in Germany, and its postcode is 01067. Type it into a cell. The sheet turns it into the number 1067, and the 0 at the front is gone. You never do sums with a postcode, so it is text. A UK postcode like SW1A 1AA even has letters in it.
   - type: section
     id: uebung
     title:
@@ -150,7 +154,7 @@ blocks:
             right: { de: Kommazahl, en: decimal number }
           - left: { de: "Name des Stands: Kuchen", en: "Name of the stall: Cake" }
             right: { de: Text, en: text }
-          - left: { de: "Hat Ben bezahlt? ja", en: "Has Ben paid? yes" }
+          - left: { de: "Ist der Kuchen ausverkauft? ja", en: "Is the cake sold out? yes" }
             right: { de: Wahrheitswert, en: Boolean value }
         explanation:
           de: Lose zählt man im Ganzen, ein Preis hat Cent, ein Name ist Text, und eine Ja-Nein-Frage hat einen Wahrheitswert als Antwort.
@@ -181,7 +185,7 @@ blocks:
         id: postleitzahl-zahl
         text:
           de: Die Postleitzahl 01067 sollte im Rechenblatt eine ganze Zahl sein.
-          en: The postcode 01067 should be a whole number in the spreadsheet.
+          en: The German postcode 01067 should be a whole number in the spreadsheet.
         answer: false
         explanation:
           de: Mit einer Postleitzahl rechnet man nicht. Als Zahl verliert 01067 die 0 vorne. Darum ist sie ein Text.

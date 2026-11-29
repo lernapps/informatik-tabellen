@@ -158,9 +158,14 @@ blocks:
       - type: text
         text:
           de: |-
-            Das \$ kann auch nur vor einem Teil stehen. Dann ist der Bezug **gemischt**: Bei B\$1 bleibt die Zeile 1 fest, die Spalte wandert. Bei \$B1 bleibt die Spalte B fest, die Zeile wandert. Die Tabelle zeigt, was beim Kopieren aus B2 passiert.
+            Das \$ kann auch nur vor einem Teil stehen: Bei B\$1 bleibt die Zeile 1 fest, die Spalte wandert. Bei \$B1 bleibt die Spalte B fest, die Zeile wandert. Die Tabelle zeigt, was beim Kopieren aus B2 passiert.
           en: |-
-            The \$ can also stand before just one part. Then the reference is **mixed**: in B\$1 row 1 stays fixed and the column moves. In \$B1 column B stays fixed and the row moves. The table shows what happens when you copy from B2.
+            The \$ can also stand before just one part: in B\$1 row 1 stays fixed and the column moves. In \$B1 column B stays fixed and the row moves. The table shows what happens when you copy from B2.
+      - type: definition
+        term: { de: gemischter Bezug, en: mixed reference }
+        explanation:
+          de: Ein Zellbezug mit nur einem \$, vor der Spalte oder vor der Zeile. Beim Kopieren bleibt nur dieser Teil fest.
+          en: A cell reference with only one \$, before the column or before the row. When you copy it, only that part stays fixed.
       - type: table
         caption:
           de: Eine Formel in B2 liest aus A1. So sieht sie nach dem Kopieren aus.
@@ -249,8 +254,8 @@ blocks:
       - type: matching
         id: zwei-runter-eins-rechts
         text:
-          de: "Eine Formel steht in B2. Ali kopiert sie nach C4: eine Spalte nach rechts und zwei Zeilen nach unten. Beides wandert also zugleich. Was wird aus jedem Bezug?"
-          en: "A formula is in B2. Ali copies it to C4: one column to the right and two rows down. So both move at once. What does each reference become?"
+          de: "Eine Formel steht in B2. Selin kopiert sie nach C4: eine Spalte nach rechts und zwei Zeilen nach unten. Beides wandert also zugleich. Was wird aus jedem Bezug?"
+          en: "A formula is in B2. Selin copies it to C4: one column to the right and two rows down. So both move at once. What does each reference become?"
         pairs:
           - left: { de: "=A1", en: "=A1" }
             right: { de: "=B3", en: "=B3" }

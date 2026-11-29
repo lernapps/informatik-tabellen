@@ -88,6 +88,15 @@ https://www.mnu.de/images/fachbereiche/Informatik/Bildungsstandards_Sek_I_2025__
 gängigen Programmen nach Fachprüfer (ungeprüft gegen Hersteller-Hilfe).
 
 
+
+Ganz-App-Prüfung und fachliche Prüfung (Subagenten), behoben: YAML-Kommentar schnitt eine Rückmeldung ab; Figuren
+Frau Berg und Ben eingeführt; Zelle/Adresse auf datentypen erklärt; Formel ab rechnen-und-vergleichen benannt; keine
+Antwort vor der Übung; doppelte Regel entfernt; UND/ODER/NICHT als Funktionen; Waffelpreis nur hypothetisch; Diagramm
+mit C2 = 42; Regel „eine Zelle, ein Pfeil“; Rechenschritt-Kästen nicht mehr grün; „erstes/zweites Bild“; Glossar
+Argument, Bereich, gemischter Bezug; englische Beispiele (UK-Postleitzahl, Telefonnummer); Typanzeige nur „Zahl“; Pfeile
+für Bereiche; Fehlerwert erklärt; NICHT-Tafel; WENN Dann/Sonst; verlangte Funktionen; gemischter Bezug in zwei
+Richtungen; stimmige Zahlen (Festtag 215 € Waffeln); Überläufe bei 360 px.
+
 ## Explore
 
 <!--
@@ -246,7 +255,7 @@ Neues Kapitel: Seite mit drei Abschnitten, Chat, Rechenblatt-Props aus Zellenlis
 <!-- tasks: pages (4 added): the other pages or screens, after the pattern -->
 - [x] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [x] Run `npx --no -- lernapps check` until it passes.
-- [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
+- [x] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.
 - [ ] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds and write under "Notes" what you
       fixed.

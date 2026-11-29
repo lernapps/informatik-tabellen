@@ -12,13 +12,18 @@
   warum:
     de: Ein Preis hat oft Cent, also Stellen nach dem Komma.
     en: A price often has cents, so it has digits after the decimal point.
-- angabe: { de: "die Postleitzahl der Schule, zum Beispiel 01067", en: "the postcode of the school, for example 01067" }
+- angabe:
+    { de: "die Postleitzahl der Schule, zum Beispiel 01067", en: "the postcode of the school, for example SW1A 1AA" }
   typ: { de: Text, en: text }
   falsch: { de: ganze Zahl, en: whole number }
   warum:
     de: Mit einer Postleitzahl rechnet man nicht. Als Zahl würde aus 01067 die Zahl 1067, die 0 vorne ginge verloren.
-    en: You never do sums with a postcode. As a number, 01067 would become 1067 and lose the 0 at the front.
-- angabe: { de: "ob der Kuchen ausverkauft ist", en: "whether the cake is sold out" }
+    en: You never do sums with a postcode. It can have letters and spaces, like SW1A 1AA.
+- angabe:
+    {
+      de: "die Antwort auf die Frage „Ist der Kuchen ausverkauft?“",
+      en: "the answer to the question “Is the cake sold out?”",
+    }
   typ: { de: Wahrheitswert, en: Boolean value }
   falsch: { de: Text, en: text }
   warum:
@@ -27,7 +32,7 @@
 - angabe:
     {
       de: "die Telefonnummer des Hausmeisters, zum Beispiel 0351 4471 22",
-      en: "the caretaker's phone number, for example 0351 4471 22",
+      en: "the caretaker's phone number, for example 0161 496 0123",
     }
   typ: { de: Text, en: text }
   falsch: { de: ganze Zahl, en: whole number }
@@ -44,7 +49,11 @@
   warum:
     de: Eine Temperatur kann Stellen nach dem Komma haben, wie 21,5.
     en: A temperature can have digits after the decimal point, like 21.5.
-- angabe: { de: "ob Ben schon bezahlt hat", en: "whether Ben has paid yet" }
+- angabe:
+    {
+      de: "die Antwort auf die Frage „Hat der Hausmeister seine Waffel bezahlt?“",
+      en: "the answer to the question “Has the caretaker paid for his waffle?”",
+    }
   typ: { de: Wahrheitswert, en: Boolean value }
   falsch: { de: Text, en: text }
   warum:

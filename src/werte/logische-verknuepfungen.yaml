@@ -50,13 +50,13 @@ blocks:
       - type: text
         text:
           de: |-
-            Im Rechenblatt verknüpfst du Bedingungen mit UND, ODER und NICHT. Die Bedingungen stehen in Klammern, getrennt durch ein Semikolon: =UND(12>0;17<18).
+            Im Rechenblatt sind UND, ODER und NICHT **Funktionen**: Die Bedingungen stehen in Klammern, getrennt durch ein Semikolon, nicht durch ein Komma. Das Komma gehört zu Kommazahlen. Beispiel: =UND(12>0;17<18).
 
             - **UND** ist WAHR, wenn beide Bedingungen WAHR sind.
             - **ODER** ist WAHR, wenn mindestens eine WAHR ist, auch wenn es beide sind.
             - **NICHT** dreht eine Bedingung um: =NICHT(12>0) ergibt FALSCH.
           en: |-
-            In the spreadsheet you combine conditions with AND, OR and NOT. The conditions go in brackets, separated by a comma: =AND(12>0,17<18).
+            In the spreadsheet, AND, OR and NOT are **functions**: the conditions go in brackets, separated by a comma, not a semicolon. Example: =AND(12>0,17<18).
 
             - **AND** is TRUE when both conditions are TRUE.
             - **OR** is TRUE when at least one is TRUE, even when both are.

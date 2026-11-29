@@ -19,7 +19,7 @@ const props = defineProps<{
 const emit = defineEmits<{ waehle: [string] }>();
 
 const huelle = ref<HTMLElement | null>(null);
-const linien = ref<{ x1: number; y1: number; x2: number; y2: number; fest: boolean }[]>([]);
+const linien = ref<{ x1: number; y1: number; x2: number; y2: number; fest: boolean; lx: number; ly: number }[]>([]);
 const flaeche = ref({ w: 0, h: 0 });
 let stop: (() => void) | undefined;
 const spitze = "spitze-" + useId();
@@ -57,7 +57,12 @@ function messe(): void {
     const ta = rand(a, dx, dy);
     const tb = rand(b, dx, dy) + 2;
     if (!Number.isFinite(ta) || !Number.isFinite(tb)) return [];
-    return [{ x1: a.x + dx * ta, y1: a.y + dy * ta, x2: b.x - dx * tb, y2: b.y - dy * tb, fest: p.fest }];
+    const x1 = a.x + dx * ta;
+    const y1 = a.y + dy * ta;
+    const x2 = b.x - dx * tb;
+    const y2 = b.y - dy * tb;
+    // das $ neben die Mitte des Pfeils, quer zu ihm versetzt
+    return [{ x1, y1, x2, y2, fest: p.fest, lx: (x1 + x2) / 2 - dy * 11 - 4, ly: (y1 + y2) / 2 + dx * 11 + 5 }];
   });
 }
 
@@ -101,7 +106,7 @@ const fokus = (z: string) => (props.auswahl ?? props.zellen[0]?.z) === z;
 
 <template>
   <div ref="huelle" :class="['gitter', { eng: spalten.length >= 4 }]">
-    <table :aria-label="name" :style="{ minWidth: `${2 + spalten.length * 4.2}rem` }">
+    <table :aria-label="name" :style="{ minWidth: `${1.5 + spalten.length * (spalten.length >= 4 ? 3.8 : 4.2)}rem` }">
       <thead>
         <tr>
           <th aria-hidden="true"></th>
@@ -153,7 +158,7 @@ const fokus = (z: string) => (props.auswahl ?? props.zellen[0]?.z) === z;
       </defs>
       <g v-for="(l, i) in linien" :key="i">
         <line :x1="l.x1" :y1="l.y1" :x2="l.x2" :y2="l.y2" :class="{ fest: l.fest }" :marker-end="`url(#${spitze})`" />
-        <text v-if="l.fest" :x="(l.x1 + l.x2) / 2 + 6" :y="(l.y1 + l.y2) / 2 - 6" class="dollar">$</text>
+        <text v-if="l.fest" :x="l.lx" :y="l.ly" class="dollar">$</text>
       </g>
     </svg>
   </div>
@@ -268,6 +273,9 @@ td {
 }
 .art-fehler .wert {
   font-size: 0.85rem;
+}
+.eng table {
+  border-spacing: 4px 3px;
 }
 .eng .zelle {
   font-size: 0.82rem;
