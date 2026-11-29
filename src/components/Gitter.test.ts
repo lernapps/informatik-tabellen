@@ -3,7 +3,7 @@ import { baue, rechner } from "./Formel.ts";
 import { anzeige, kopf, pfeile } from "./Gitter.ts";
 
 const texte = [
-  { id: "typ-ganz", text: "Zahl (ganze Zahl)" },
+  { id: "typ-zahl", text: "Zahl" },
   { id: "typ-text", text: "Text" },
   { id: "zelle", text: "– {z}, {typ}" },
   { id: "zelle-formel", text: "– {z}, {typ}, Formel {f}" },
@@ -25,12 +25,14 @@ test("Zellen mit Wert, Symbol und Namen; Pfeile von den Quellen zur Formel", () 
     text: "9",
     art: "ganz",
     symbol: "#",
-    label: "– B2, Zahl (ganze Zahl), Formel =B1*$B$1",
+    label: "– B2, Zahl, Formel =B1*$B$1",
   });
   expect(pfeile(blatt, "B2")).toEqual([
     { von: "B1", nach: "B2", fest: false },
     { von: "B1", nach: "B2", fest: true },
   ]);
   expect(pfeile(blatt, "A1")).toEqual([]);
+  const summe = baue([{ z: "A5", f: "=SUM(A1:A3)" }], "de");
+  expect(pfeile(summe, "A5").map((p) => p.von)).toEqual(["A1", "A2", "A3"]);
   expect(kopf(3)).toEqual(["A", "B", "C"]);
 });

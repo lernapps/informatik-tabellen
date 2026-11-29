@@ -51,8 +51,8 @@ blocks:
       - type: definition
         term: { de: Operator, en: operator }
         explanation:
-          de: Ein Zeichen, das zwei Werte verknüpft. Rechenoperatoren rechnen, Vergleichsoperatoren vergleichen.
-          en: A sign that combines two values. Arithmetic operators calculate, comparison operators compare.
+          de: Ein Zeichen, das mit Werten rechnet oder sie vergleicht, zum Beispiel + oder <. Rechenoperatoren rechnen, Vergleichsoperatoren vergleichen.
+          en: A sign that calculates with values or compares them, for example + or <. Arithmetic operators calculate, comparison operators compare.
       - type: table
         caption:
           de: Die Operatoren im Rechenblatt und was sie ergeben
@@ -114,12 +114,17 @@ blocks:
             A spreadsheet with four formulas: A1 =2+3\*4 gives 14 (number). B1 =(2+3)\*4 gives 20 (number). A2 =2.5\*4=10 gives TRUE (Boolean value). B2 =40>62 gives FALSE (Boolean value).
 
             With JavaScript you can change the formulas and type your own.
+      - type: definition
+        term: { de: Fehlerwert, en: error value }
+        explanation:
+          de: "Was eine Zelle zeigt, wenn die Rechnung nicht geht. #WERT! heißt: falscher Typ, zum Beispiel Text in einer Rechnung. #DIV/0! heißt: geteilt durch 0."
+          en: "What a cell shows when the calculation is not possible. #VALUE! means the wrong type, for example text in a sum. #DIV/0! means divided by 0."
       - type: text
         text:
           de: |-
-            ="Waffel"+2 ergibt den Fehlerwert #WERT!, denn mit Text kann man nicht rechnen. Die meisten Tabellenkalkulationen wandeln Text, der wie eine Zahl aussieht, still in eine Zahl um: ="3"+2 ergibt dort 5. ="Hallo"+2 ergibt auch dort #WERT!. Unser Blatt wandelt bewusst nicht um, damit der Typ sichtbar bleibt.
+            ="Waffel"+2 ergibt #WERT!, denn mit Text kann man nicht rechnen. Die meisten Tabellenkalkulationen wandeln Text, der wie eine Zahl aussieht, still in eine Zahl um: ="3"+2 ergibt dort 5. ="Hallo"+2 ergibt auch dort #WERT!. Unser Blatt wandelt bewusst nicht um, damit der Typ sichtbar bleibt. Aus demselben Grund vergleicht es nur Werte vom selben Typ: ="Saft"<3 ergibt bei uns #WERT!, viele Programme geben dafür WAHR oder FALSCH aus.
           en: |-
-            ="Waffle"+2 gives the error value #VALUE!, because you cannot do sums with text. Most spreadsheet programs quietly turn text that looks like a number into a number: ="3"+2 gives 5 there. ="Hello"+2 gives #VALUE! there too. Our sheet deliberately does not turn it into a number, so that you can still see the type.
+            ="Waffle"+2 gives #VALUE!, because you cannot do sums with text. Most spreadsheet programs quietly turn text that looks like a number into a number: ="3"+2 gives 5 there. ="Hello"+2 gives #VALUE! there too. Our sheet deliberately does not turn it into a number, so that you can still see the type. For the same reason it only compares values of the same type: ="Juice"<3 gives #VALUE! in our sheet, while many programs give TRUE or FALSE for it.
   - type: section
     id: uebung
     title:

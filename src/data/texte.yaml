@@ -1,8 +1,6 @@
 # Texte der Komponenten Rechenblatt und FormelAufgabe: Oberfläche und Gründe für Fehler. {name} wird ausgefüllt.
-- id: typ-ganz
-  text: { de: "Zahl (ganze Zahl)", en: "number (whole number)" }
-- id: typ-komma
-  text: { de: "Zahl (Kommazahl)", en: "number (decimal number)" }
+- id: typ-zahl
+  text: { de: Zahl, en: number }
 - id: typ-text
   text: { de: Text, en: text }
 - id: typ-bool
@@ -25,8 +23,8 @@
     en: "The arrows show which cells {z} reads from."
 - id: pfeile-fest
   text:
-    de: "Die Pfeile zeigen, aus welchen Zellen {z} liest. Der gestrichelte Pfeil mit $ gehört zu einem Bezug, der beim Kopieren fest bleibt."
-    en: "The arrows show which cells {z} reads from. The dashed arrow with $ belongs to a reference that stays fixed when you copy."
+    de: "Die Pfeile zeigen, aus welchen Zellen {z} liest. Der gestrichelte Pfeil mit $ gehört zu einem Bezug mit $: Der Teil mit $ bleibt beim Kopieren fest."
+    en: "The arrows show which cells {z} reads from. The dashed arrow with $ belongs to a reference with $: the part with $ stays fixed when you copy."
 - id: legende-zahl
   text: { de: Zahl, en: number }
 - id: legende-text
@@ -61,8 +59,8 @@
   text: { de: "Nach dem = fehlt die Rechnung.", en: "The calculation after the = is missing." }
 - id: lesen-zeichen
   text:
-    de: "Das Blatt kann „{info}“ nicht lesen. Kommazahlen schreibst du mit Komma (2,5), Bezüge wie B2 oder $B$8."
-    en: "The sheet cannot read “{info}”. Write decimal numbers with a point (2.5) and references like B2 or $B$8."
+    de: "Das Blatt kann „{info}“ nicht lesen. Es kennt Zahlen (Kommazahlen mit Komma: 2,5), Bezüge wie B2, die Zeichen + - * / = < > und Funktionen. Prozente schreibst du als Kommazahl: 10 % ist 0,1."
+    en: "The sheet cannot read “{info}”. It knows numbers (decimals with a point: 2.5), references like B2, the signs + - * / = < > and functions. Write percentages as decimals: 10% is 0.1."
 - id: lesen-klammer-zu
   text:
     {
@@ -133,8 +131,12 @@
     en: "{code}: when copying, a reference slid off the sheet."
 - id: fehler-zirkel
   text:
-    de: "{code}: Die Formel liest aus ihrer eigenen Zelle. So kommt die Rechnung nie zu einem Ende."
-    en: "{code}: the formula reads from its own cell. That way the calculation never ends."
+    de: "{code}: Die Formel liest aus ihrer eigenen Zelle. So kommt die Rechnung nie zu einem Ende. Viele Programme zeigen dafür eine Warnung statt eines Fehlerwerts."
+    en: "{code}: the formula reads from its own cell. That way the calculation never ends. Many programs show a warning for this instead of an error value."
+- id: fehler-bereich
+  text:
+    de: "{code}: Ein Bereich wie D2:D5 braucht eine Funktion drumherum, zum Beispiel SUMME(D2:D5)."
+    en: "{code}: a range like D2:D5 needs a function around it, for example SUM(D2:D5)."
 - id: ohne-bezug
   text:
     de: "Deine Formel rechnet nur mit festen Zahlen. Ändert sich ein Wert im Blatt, stimmt sie nicht mehr. Nimm Zellbezüge wie B2."
@@ -145,8 +147,12 @@
     en: "Your formula is right for these numbers, but not when the numbers change. Is there a fixed number in it where a reference should be?"
 - id: dollar-fehlt
   text:
-    de: "In der ersten Zelle stimmt deine Formel. Beim Kopieren wandert aber {ref} mit. Dieser Bezug muss fest bleiben."
-    en: "Your formula is right in the first cell. But when it is copied, {ref} moves too. This reference has to stay fixed."
+    de: "In der ersten Zelle stimmt deine Formel. Beim Kopieren wandert aber {ref} ganz mit. Ein Teil dieses Bezugs oder der ganze muss fest bleiben."
+    en: "Your formula is right in the first cell. But when it is copied, {ref} moves completely. Part of this reference, or all of it, has to stay fixed."
+- id: funktion-fehlt
+  text:
+    de: "Die Aufgabe verlangt eine Formel mit {fn}. Deine Formel enthält diese Funktion nicht."
+    en: "The task asks for a formula with {fn}. Your formula does not contain this function."
 - id: dollar-zu-viel
   text:
     de: "In der ersten Zelle stimmt deine Formel. Beim Kopieren bleibt aber ein Bezug fest, der mitwandern muss. Schau, wo du $ gesetzt hast."

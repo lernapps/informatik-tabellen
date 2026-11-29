@@ -258,8 +258,8 @@ blocks:
             right: { de: "=$A3", en: "=$A3" }
           - left: { de: "=A$1", en: "=A$1" }
             right: { de: "=B$1", en: "=B$1" }
-          - left: { de: "=B2", en: "=B2" }
-            right: { de: "=C4", en: "=C4" }
+          - left: { de: "=C1", en: "=C1" }
+            right: { de: "=D3", en: "=D3" }
         distractors:
           - { de: "=A3", en: "=A3" }
           - { de: "=B1", en: "=B1" }
@@ -281,7 +281,7 @@ blocks:
                 - { z: B1, t: { de: Einnahmen, en: Takings } }
                 - { z: C1, t: { de: SV, en: Council } }
                 - { z: A2, t: { de: Waffeln, en: Waffles } }
-                - { z: B2, w: 340 }
+                - { z: B2, w: 215 }
                 - { z: A3, t: { de: Saft, en: Juice } }
                 - { z: B3, w: 180 }
                 - { z: A4, t: { de: Kuchen, en: Cake } }
@@ -321,18 +321,40 @@ blocks:
               tests:
                 - { w: [2, 15, 28, 33, 9] }
                 - { w: [1, 50, 12, 7, 26] }
+            - text:
+                de: "Saft gibt es klein und groß. Die Preise stehen in A2 und A3, die Anzahl der Becher in B1 bis D1. Schreib in B2 eine Formel für den Betrag: Preis mal Anzahl. Sie wird nach rechts und nach unten kopiert, bis D3."
+                en: "Juice comes in small and large. The prices are in A2 and A3, the number of cups in B1 to D1. Write a formula in B2 for the amount: price times number. It is copied to the right and down, as far as D3."
+              zellen:
+                - { z: A1, t: { de: "Preis ↓ Becher →", en: "Price ↓ cups →" } }
+                - { z: B1, w: 1 }
+                - { z: C1, w: 2 }
+                - { z: D1, w: 3 }
+                - { z: A2, w: 1.5 }
+                - { z: A3, w: 2.5 }
+              ziel: B2
+              nach: [C2, D2, B3, C3, D3]
+              muster: "=$A2*B$1"
+              variabel: [A2, A3, B1, C1, D1]
+              tests:
+                - { w: [2, 3, 1, 4, 6] }
+                - { w: [1, 1.5, 2, 5, 10] }
         examples:
           accepted:
             - { answer: { f: "=B2*$B$7", l: de }, seed: 1 }
             - { answer: { f: "=$B$7*B2", l: de }, seed: 1 }
             - { answer: { f: "=B2*B$7", l: de }, seed: 1 }
             - { answer: { f: "=B3*$B$1", l: de }, seed: 2 }
+            - { answer: { f: "=$A2*B$1", l: de }, seed: 3 }
+            - { answer: { f: "=B$1*$A2", l: de }, seed: 3 }
           rejected:
             - { answer: { f: "=B2*B7", l: de }, seed: 1 }
             - { answer: { f: "=B2*0,1", l: de }, seed: 1 }
             - { answer: { f: "=34", l: de }, seed: 1 }
             - { answer: { f: "B2*$B$7", l: de }, seed: 1 }
             - { answer: { f: "=B3*B1", l: de }, seed: 2 }
+            - { answer: { f: "=A2*B1", l: de }, seed: 3 }
+            - { answer: { f: "=$A$2*B$1", l: de }, seed: 3 }
+            - { answer: { f: "=$A2*$B$1", l: de }, seed: 3 }
       - type: text
         text:
           de: |-

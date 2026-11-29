@@ -31,6 +31,8 @@ const props = defineProps<{
     muster: string;
     mt?: string;
     /** @verbatim */
+    fn?: string[];
+    /** @verbatim */
     variabel: string[];
     tests: { w: number[] }[];
   }[];

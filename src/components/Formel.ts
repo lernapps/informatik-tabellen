@@ -20,6 +20,7 @@ export type Grund =
   | "name-unbekannt"
   | "name-sprache"
   | "bezug-ausserhalb"
+  | "bereich"
   | "zirkel";
 
 export type Wert =
@@ -563,7 +564,7 @@ export function rechner(blatt: Blatt, lang: Lang): Rechner {
       case "ref":
         return wert(zelle(k.r.col, k.r.row));
       case "bereich":
-        return F("wert", "text-argument");
+        return F("wert", "bereich");
       case "klammer":
         return rechne(k.x);
       case "minus": {

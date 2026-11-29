@@ -8,6 +8,7 @@ import {
   bezuege,
   bezugText,
   FEHLERCODE,
+  NAMEN,
   formelInhalt,
   gleich,
   kopiere,
@@ -35,6 +36,8 @@ export interface Aufgabe {
   muster: string;
   /** Eine richtige Formel in der Sprache der Seite, für Formeln mit Text; ersetzt `muster`. */
   mt?: string;
+  /** Funktionen, die die Formel enthalten muss (englische Namen, z. B. SUM). */
+  fn?: string[];
   /** Die Zellen, deren Zahlen sich in den Testblättern ändern. */
   variabel: string[];
   /** Die verdeckten Testblätter: je eine Zahl für jede Zelle aus `variabel`. */
@@ -107,6 +110,7 @@ export function check(task: Task, answer: Answer | undefined): boolean {
   if (!answer || sprache(answer.l) !== task.l) return false;
   const g = lies(answer.f, task.l);
   if (!g.ok) return false;
+  if (fehlendeFunktionen(task, g.baum).length > 0) return false;
   return vergleiche(task, g.baum).every((zeile) => zeile.every(Boolean));
 }
 
@@ -147,6 +151,11 @@ export function reason(task: Task, answer: Answer, props: Props, _lang?: string)
   if (shown?.t === "fehler")
     return t("fehler-" + shown.grund, { code: FEHLERCODE[task.l][shown.v], info: shown.info ?? "" });
   if (quellen(g.baum).length === 0) return t("ohne-bezug");
+  const fehlt = fehlendeFunktionen(task, g.baum);
+  if (fehlt.length > 0) {
+    const namen = fehlt.map((f) => (f in NAMEN[task.l] ? NAMEN[task.l][f as keyof (typeof NAMEN)["de"]] : f));
+    return t("funktion-fehlt", { fn: namen.join(", ") });
+  }
   const v = vergleiche(task, g.baum);
   const zielOk = v.every((zeile) => zeile[0]);
   if (!zielOk && v[0]?.[0]) return t("nur-diese-zahlen");
@@ -163,6 +172,24 @@ export function reason(task: Task, answer: Answer, props: Props, _lang?: string)
   if (soll?.t === "text" && shown?.t === "text") return t("text-anders");
   if (hatZahl(g.baum)) return t("zahl-statt-bezug");
   return t("andere-zellen", { zellen: quellen(g.baum).join(", ") });
+}
+
+/** Die Funktionen der Formel. */
+function funktionen(k: Knoten, out: string[] = []): string[] {
+  if (k.k === "fn") out.push(k.name);
+  if (k.k === "minus" || k.k === "klammer") funktionen(k.x, out);
+  if (k.k === "op") {
+    funktionen(k.a, out);
+    funktionen(k.b, out);
+  }
+  if (k.k === "fn" || k.k === "unbekannt") k.args.forEach((a) => funktionen(a, out));
+  return out;
+}
+
+/** Die verlangten Funktionen, die in der Formel fehlen. */
+function fehlendeFunktionen(task: Task, k: Knoten): string[] {
+  const da = funktionen(k);
+  return (task.fn ?? []).filter((f) => !da.includes(f));
 }
 
 /** Ob in der Formel eine feste Zahl steht. */

@@ -104,11 +104,11 @@ blocks:
       - type: text
         text:
           de: |-
-            Ein Pfeil sagt nicht, was zuerst passiert ist. Er sagt: Hier fließen Daten hin. Die Pfeilspitze zeigt immer auf die Zelle, die rechnet.
+            Ein Pfeil sagt nicht, wann jemand etwas eingetippt hat. Er sagt: Diese Zelle braucht den Wert von jener. Die Pfeilspitze zeigt immer auf die Zelle, die rechnet. Darum rechnet das Blatt in Pfeilrichtung neu.
 
             So zeichnest du das Diagramm: Schreib für jede Zelle einen Kasten. Lies jede Formel und zieh von jeder Zelle darin einen Pfeil zur Formelzelle. Feste Zahlen in der Formel bekommen keinen Pfeil.
           en: |-
-            An arrow does not say what happened first. It says: data flows here. The arrowhead always points at the cell that does the calculation.
+            An arrow does not say when someone typed something in. It says: this cell needs the value from that one. The arrowhead always points at the cell that does the calculation. That is why the sheet works things out again in the direction of the arrows.
 
             This is how you draw the diagram: make a box for each cell. Read each formula and draw an arrow from each cell in it to the formula cell. Fixed numbers in the formula get no arrow.
   - type: section
@@ -156,8 +156,8 @@ blocks:
           - text: { de: D2 → E4, en: D2 → E4 }
             correct: false
             info:
-              de: E4 liest nicht selbst aus D2. Die Daten von D2 kommen über D4 an, dafür gibt es schon den Pfeil D2 → D4.
-              en: E4 does not read from D2 itself. The data from D2 arrives through D4; there is already the arrow D2 → D4 for that.
+              de: D2 steht nicht in der Formel von E4. Einen Pfeil zu E4 bekommen nur die Zellen, die direkt in ihrer Formel stehen.
+              en: D2 is not in the formula of E4. Only the cells that are directly in its formula get an arrow to E4.
         explanation:
           de: Ein Pfeil führt nur von den Zellen, die direkt in der Formel stehen, zur Formelzelle.
           en: An arrow only goes from the cells that are directly in the formula to the formula cell.

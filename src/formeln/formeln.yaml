@@ -18,13 +18,13 @@ blocks:
           de: |-
             Du kannst schon mit Zahlen rechnen, zum Beispiel =2,5\*40. Auf dieser Seite lernst du Formeln, die ihre Werte aus anderen Zellen holen. Dann rechnet das Blatt von selbst neu.
 
-            **Selin:** In D2 steht =2,5\*40 für die Einnahmen der Waffeln. 100 €, passt.
+            **Selin:** Ich hab Bens Zahlen vom Probelauf eingetippt. In D2 steht =2,5\*40 für die Einnahmen der Waffeln. 100 €, passt.
 
             **Jona:** Moment, ich hab mich verzählt. Es waren 42 Waffeln, nicht 40. Ich ändere C2 auf 42.
           en: |-
             You can already calculate with numbers, for example =2.5\*40. On this page you learn formulas that get their values from other cells. Then the sheet works things out again by itself.
 
-            **Selin:** D2 holds =2.5\*40 for the takings from the waffles. €100, fine.
+            **Selin:** I typed in Ben's numbers from the trial run. D2 holds =2.5\*40 for the takings from the waffles. €100, fine.
 
             **Jona:** Wait, I miscounted. It was 42 waffles, not 40. I'll change C2 to 42.
       - type: single-choice

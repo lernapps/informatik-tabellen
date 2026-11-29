@@ -74,6 +74,16 @@ blocks:
           - [{ de: "WAHR, FALSCH", en: "TRUE, FALSE" }, { de: FALSCH, en: "FALSE" }, { de: WAHR, en: "TRUE" }]
           - [{ de: "FALSCH, WAHR", en: "FALSE, TRUE" }, { de: FALSCH, en: "FALSE" }, { de: WAHR, en: "TRUE" }]
           - [{ de: "FALSCH, FALSCH", en: "FALSE, FALSE" }, { de: FALSCH, en: "FALSE" }, { de: FALSCH, en: "FALSE" }]
+      - type: table
+        caption:
+          de: "Wahrheitstafel für NICHT: Es dreht den Wahrheitswert um."
+          en: "Truth table for NOT: it turns the Boolean value round."
+        header:
+          - { de: Bedingung, en: Condition }
+          - { de: NICHT, en: NOT }
+        rows:
+          - [{ de: WAHR, en: "TRUE" }, { de: FALSCH, en: "FALSE" }]
+          - [{ de: FALSCH, en: "FALSE" }, { de: WAHR, en: "TRUE" }]
       - type: text
         text:
           de: Probier es aus. Ändere die Zahlen in den Formeln und schau, wann aus WAHR ein FALSCH wird.
@@ -82,7 +92,7 @@ blocks:
         component: Rechenblatt
         props:
           sprache: { de: de, en: en }
-          name: { de: Rechenblatt mit Verknüpfungen, en: Spreadsheet with logical operators }
+          name: { de: "Rechenblatt mit UND, ODER und NICHT", en: "Spreadsheet with AND, OR and NOT" }
           start: A1
           bearbeiten: true
           zellen:
