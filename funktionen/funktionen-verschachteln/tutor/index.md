@@ -151,5 +151,5 @@ Du kannst jetzt mit Datentypen rechnen und vergleichen, Formeln mit relativen un
 Nr. | task | Lösung | F1 | F3
 1 | Schreib in D7 eine Formel mit einer Funktion, die die Einnahmen in D2 bis D5 zusammenzählt. | =SUMME(D2:D5) | =423 | SUM(D2:D5)
 2 | Schreib in D7 eine Formel, die den Mittelwert der Einnahmen in D2 bis D5 ausrechnet. | =MITTELWERT(D2:D5) | =105,75 | AVERAGE(D2:D5)
-3 | Schreib in D7 eine verschachtelte Formel: Sie zeigt „Ziel erreicht“, wenn die Summe von D2 bis D5 mindestens 300 ist, sonst „weiter“. | =WENN(SUMME(D2:D5)>=300;"Ziel erreicht";"weiter") | ="Ziel erreicht" | IF(SUM(D2:D5)>=300,"Ziel erreicht","weiter")
+3 | Schreib in D7 eine verschachtelte Formel: Sie zeigt „Ziel erreicht“, wenn die Summe von D2 bis D5 mindestens 300 ist, sonst „weiter“. | =WENN(SUMME(D2:D5)>=300; "Ziel erreicht"; "weiter") | ="Ziel erreicht" | IF(SUM(D2:D5)>=300,"Ziel erreicht","weiter")
 ```

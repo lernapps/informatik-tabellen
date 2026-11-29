@@ -151,5 +151,5 @@ You can now calculate and compare with data types, write and copy formulas with 
 No. | task | Solution | F1 | F3
 1 | Write a formula in D7 with a function that adds up the takings in D2 to D5. | =SUM(D2:D5) | =423 | SUM(D2:D5)
 2 | Write a formula in D7 that works out the average of the takings in D2 to D5. | =AVERAGE(D2:D5) | =105.75 | AVERAGE(D2:D5)
-3 | Write a nested formula in D7: it shows “goal reached” if the total of D2 to D5 is at least 300, otherwise “not yet”. | =IF(SUM(D2:D5)>=300,"goal reached","not yet") | ="goal reached" | IF(SUM(D2:D5)>=300,"goal reached","not yet")
+3 | Write a nested formula in D7: it shows “goal reached” if the total of D2 to D5 is at least 300, otherwise “not yet”. | =IF(SUM(D2:D5)>=300, "goal reached", "not yet") | ="goal reached" | IF(SUM(D2:D5)>=300,"goal reached","not yet")
 ```

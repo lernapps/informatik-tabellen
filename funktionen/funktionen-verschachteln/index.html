@@ -3,15 +3,15 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <script type="module" crossorigin src="../../assets/index-D9tlBDYd.js"></script>
+    <script type="module" crossorigin src="../../assets/index-BRNVYBYR.js"></script>
     <link rel="modulepreload" crossorigin href="../../assets/tasks-CBGadfPz-g2Z2Af0S.js">
-    <link rel="stylesheet" crossorigin href="../../assets/index-CydRFVLg.css">
+    <link rel="stylesheet" crossorigin href="../../assets/index-DUdSgVfk.css">
     <title>Funktionen nutzen und verschachteln – Rechnen mit Tabellen</title>
     <meta name="description" content="SUMME, MITTELWERT und WENN nutzen und ineinander verschachteln, erst im Datenflussdiagramm, dann im Rechenblatt." />
     <meta name="lernapps-archetype" content="explainer" />
     <link rel="alternate" hreflang="de" href="../../funktionen/funktionen-verschachteln/" />
     <link rel="alternate" hreflang="en" href="../../en/funktionen/funktionen-verschachteln/" />
-    <script type="module" crossorigin src="../../assets/islands-eBxH3ycM.js"></script>
+    <script type="module" crossorigin src="../../assets/islands-B_bAsu1m.js"></script>
   </head>
   <body>
     <div class="explainer-progress" role="progressbar" aria-valuenow="8" aria-valuemin="1" aria-valuemax="8" aria-label="Seite 8 von 8"><span class="explainer-progress-fill" style="width: 100%"></span></div>
@@ -243,7 +243,7 @@
 </ul></div><details class="explainer-solution"><summary>Lösung</summary><p>=SUMME(D2:D5)</p></details></div></div>
 <p class="question-feedback" data-right="Richtig!" data-wrong="Leider nicht richtig." data-incomplete="Schreibe zuerst eine Formel in das Feld."></p>
 <div class="explainer-component-solution" hidden tabindex="-1"><p class="explainer-component-solution-label">Lösung</p><div class="explainer-component-solution-text"></div></div>
-<template class="explainer-component-solutions"><div data-number="1"><p>=SUMME(D2:D5)</p></div><div data-number="2"><p>=MITTELWERT(D2:D5)</p></div><div data-number="3"><p>=WENN(SUMME(D2:D5)&gt;=300;&quot;Ziel erreicht&quot;;&quot;weiter&quot;)</p></div></template>
+<template class="explainer-component-solutions"><div data-number="1"><p>=SUMME(D2:D5)</p></div><div data-number="2"><p>=MITTELWERT(D2:D5)</p></div><div data-number="3"><p>=WENN(SUMME(D2:D5)&gt;=300; &quot;Ziel erreicht&quot;; &quot;weiter&quot;)</p></div></template>
 <script type="application/json" class="explainer-component-props">{"texts":[{"id":"sheet","text":"Rechenblatt der Kasse"},{"id":"error-bool-arithmetic","text":"{code}: WAHR und FALSCH sind Wahrheitswerte. Mit ihnen rechnet unser Blatt nicht."},{"id":"error-condition","text":"{code}: Die Bedingung muss WAHR oder FALSCH ergeben, zum Beispiel D6>=300."}],"tasks":[{"task":"Schreib in D7 eine Formel mit einer Funktion, die die Einnahmen in D2 bis D5 zusammenzählt.","cells":[{"cell":"C2","text":"Waffeln"},{"cell":"D2","value":215},{"cell":"C3","text":"Saft"},{"cell":"D3","value":93},{"cell":"C4","text":"Kuchen"},{"cell":"D4","value":70},{"cell":"C5","text":"Lose"},{"cell":"D5","value":45},{"cell":"C7","text":"zusammen"}],"target":"D7","solution":"=SUM(D2:D5)","require":["SUM"],"vary":["D2","D3","D4","D5"],"hidden":[{"values":[120,60,85,30]},{"values":[90,110,40,75]}]},{"task":"Schreib in D7 eine Formel, die den Mittelwert der Einnahmen in D2 bis D5 ausrechnet.","cells":[{"cell":"C2","text":"Waffeln"},{"cell":"D2","value":215},{"cell":"C3","text":"Saft"},{"cell":"D3","value":93},{"cell":"C4","text":"Kuchen"},{"cell":"D4","value":70},{"cell":"C5","text":"Lose"},{"cell":"D5","value":45},{"cell":"C7","text":"Mittelwert"}],"target":"D7","solution":"=AVERAGE(D2:D5)","require":["AVERAGE"],"vary":["D2","D3","D4","D5"],"hidden":[{"values":[120,60,85,30]},{"values":[90,110,40,76]}]},{"task":"Schreib in D7 eine verschachtelte Formel: Sie zeigt „Ziel erreicht“, wenn die Summe von D2 bis D5 mindestens 300 ist, sonst „weiter“.","cells":[{"cell":"C2","text":"Waffeln"},{"cell":"D2","value":215},{"cell":"C3","text":"Saft"},{"cell":"D3","value":93},{"cell":"C4","text":"Kuchen"},{"cell":"D4","value":70},{"cell":"C5","text":"Lose"},{"cell":"D5","value":45},{"cell":"C7","text":"Ziel?"}],"target":"D7","solution":"=IF(SUM(D2:D5)>=300, \"goal reached\", \"not yet\")","solutionText":"=IF(SUM(D2:D5)>=300, \"Ziel erreicht\", \"weiter\")","vary":["D2","D3","D4","D5"],"hidden":[{"values":[50,60,70,80]},{"values":[120,90,80,40]},{"values":[75,75,75,75]}]}]}</script>
 </div>
 </div>
@@ -295,7 +295,7 @@
 <span class="explainer-feedback-local">Nur in diesem Browser gespeichert</span>
 <button type="button" class="explainer-feedback-off">Beenden</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-tabellen","app":"Rechnen mit Tabellen","root":"../../","repository":"lernapps/informatik-tabellen","revision":"20186f3","page":{"title":"Funktionen nutzen und verschachteln","order":7}}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-tabellen","app":"Rechnen mit Tabellen","root":"../../","repository":"lernapps/informatik-tabellen","revision":"982a75e","page":{"title":"Funktionen nutzen und verschachteln","order":7}}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>Eine Erklär-App auf lernapps.net · <a href="https://lernapps.net/imprint/">Impressum</a> · <a href="https://lernapps.net/privacy/">Datenschutz</a></p></footer>

@@ -75,7 +75,7 @@ Truth table for NOT: it turns the Boolean value round.:
 
 Try it. Change the numbers in the formulas and watch when TRUE turns into FALSE.
 
-Interactive: A spreadsheet with three formulas: B1 =AND(12>0,17&lt;18) gives TRUE. B2 =OR(0>0,17&lt;18) gives TRUE. B3 =NOT(0>0) gives TRUE. With JavaScript you can change the numbers and see how the Boolean value changes.
+Interactive: A spreadsheet with three formulas: A1 =AND(12>0,17&lt;18) gives TRUE. A2 =OR(0>0,17&lt;18) gives TRUE. A3 =NOT(0>0) gives TRUE. With JavaScript you can change the numbers and see how the Boolean value changes.
 
 ### Practice
 
