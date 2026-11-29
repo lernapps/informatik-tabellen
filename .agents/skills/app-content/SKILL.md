@@ -142,9 +142,10 @@ Die Selbsteinschätzung je Kapitel steht in `chapter.yaml` (`selfAssessment`), j
 
 ## Rules learned from mistakes
 
-- `$` in Übungstexten (Frage, Option, info, explanation, generated): zwei `$` in einem Text werden zur Formel, `\$`
-  hilft dort nicht. Höchstens ein `$` je Text, sonst „Dollarzeichen“ schreiben; Stellen mit `TODO(app-templates $)`
-  markiert. In Markdown-Text (Text-Block, nojs, Tabelle, Definition) `\$` schreiben, in doppelten Anführungszeichen `\\$`.
+- `$` immer als `\$` schreiben (in doppelten Anführungszeichen `\\$`), in Text-Blöcken wie in Übungstexten
+  (app-templates ab 0.29.4); ein ungeschütztes Paar `$…$` wird zur Formel. Ausnahme: die rechte Seite von `matching`
+  erscheint in einer Auswahlliste roh, dort `$` ungeschützt und höchstens eins je Text (TODO(app-templates $) in
+  `formeln/bezuege`).
 - `*` in Markdown-Text zwischen Zeichen wird kursiv: in Text-Blöcken, nojs und Definitionen `\*` schreiben
   (=B2\*C2). In Übungstexten bleibt `*` wie es ist.
 - Lange Formeln ohne Leerzeichen sprengen 360 px: nach `;` bzw. `,` ein Leerzeichen setzen, Tabellen höchstens drei Spalten.

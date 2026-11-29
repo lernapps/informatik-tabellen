@@ -189,7 +189,6 @@ blocks:
       de: Übung
       en: Practice
     blocks:
-      # TODO(app-templates $): nach dem Fix die Formel =B{{r}}*$B$1 wieder ausschreiben
       - type: generated
         id: zeile-nach-kopieren
         given:
@@ -198,59 +197,59 @@ blocks:
         where: ["n != r"]
         task:
           text:
-            de: "In C{{r}} steht eine Formel mit dem Bezug B{{r}}. Vor B{{r}} steht kein $. Selin kopiert die Formel {{n}} Zeilen nach unten. Aus welcher Zeile liest der Bezug jetzt? Gib die Nummer der Zeile ein."
-            en: "C{{r}} holds a formula with the reference B{{r}}. There is no $ in B{{r}}. Selin copies the formula {{n}} rows down. Which row does the reference read from now? Type the number of the row."
+            de: "In C{{r}} steht =B{{r}}*\\$B\\$1. Selin kopiert die Formel {{n}} Zeilen nach unten. Aus welcher Zeile von Spalte B liest der erste Bezug der neuen Formel? Gib die Nummer der Zeile ein."
+            en: "C{{r}} holds =B{{r}}*\\$B\\$1. Selin copies the formula {{n}} rows down. Which row of column B does the first reference of the new formula read from? Type the number of the row."
         answer: { value: "r + n", compare: { number: { format: integer } } }
         mistakes:
           - value: "r"
             message:
-              de: "B{{r}} hat kein $. Darum bleibt der Bezug nicht stehen, sondern wandert {{n}} Zeilen mit."
-              en: "B{{r}} has no $. So the reference does not stay put but moves {{n}} rows along."
+              de: "B{{r}} hat kein \\$. Darum bleibt der Bezug nicht stehen, sondern wandert {{n}} Zeilen mit."
+              en: "B{{r}} has no \\$. So the reference does not stay put but moves {{n}} rows along."
+          - value: "1"
+            message:
+              de: "Zeile 1 gehört zu \\$B\\$1, dem zweiten Bezug. Gefragt ist der erste, B{{r}}."
+              en: "Row 1 belongs to \\$B\\$1, the second reference. The question is about the first one, B{{r}}."
           - value: "n"
             message:
               de: "{{n}} ist nur, um wie viele Zeilen kopiert wird. Zähl das zur Zeile {{r}} dazu."
               en: "{{n}} is only how many rows it is copied by. Add it to row {{r}}."
-          - value: "r - 1 + n"
-            message:
-              de: "Fast: Zähl genau. Von Zeile {{r}} aus {{n}} Zeilen nach unten."
-              en: "Nearly: count carefully. From row {{r}}, go {{n}} rows down."
         hint:
-          de: Ein Bezug ohne $ wandert genauso weit wie die Formel.
-          en: A reference without $ moves just as far as the formula.
+          de: Ein Bezug ohne \$ wandert genauso weit wie die Formel.
+          en: A reference without \$ moves just as far as the formula.
         steps:
           - de: "B{{r}} ist relativ. Die Formel rutscht {{n}} Zeilen nach unten, also auch der Bezug: Zeile {{r}} + {{n}} = {{answer}}."
             en: "B{{r}} is relative. The formula slides {{n}} rows down, so the reference does too: row {{r}} + {{n}} = {{answer}}."
-      # TODO(app-templates $): nach dem Fix in Übungstexten wieder $D$4 statt „Dollarzeichen“ schreiben
       - type: single-choice
         id: gemischt-fest
         text:
-          de: In einer Formel steht der Bezug D$4. Was bleibt beim Kopieren fest?
-          en: A formula holds the reference D$4. What stays fixed when you copy it?
+          de: In einer Formel steht der Bezug D\$4. Was bleibt beim Kopieren fest?
+          en: A formula holds the reference D\$4. What stays fixed when you copy it?
         options:
           - text: { de: nur die Zeile 4, en: only row 4 }
             correct: true
             info:
-              de: Das $ steht vor der 4. Es hält die Zeile fest, die Spalte D wandert.
-              en: The $ stands before the 4. It keeps the row fixed, and column D moves.
+              de: Das \$ steht vor der 4. Es hält die Zeile fest, die Spalte D wandert.
+              en: The \$ stands before the 4. It keeps the row fixed, and column D moves.
           - text: { de: nur die Spalte D, en: only column D }
             correct: false
             info:
-              de: "Für eine feste Spalte müsste das Dollarzeichen vor dem D stehen: $D4."
-              en: "For a fixed column the dollar sign would have to stand before the D: $D4."
+              de: Für eine feste Spalte müsste das \$ vor dem D stehen, also \$D4.
+              en: For a fixed column the \$ would have to stand before the D, as in \$D4.
           - text: { de: Spalte und Zeile, en: column and row }
             correct: false
             info:
-              de: Dafür bräuchte es ein $ vor dem D und eins vor der 4.
-              en: That would need one $ before the D and one before the 4.
+              de: Dafür bräuchte es zwei \$, also \$D\$4.
+              en: That would need two \$ signs, as in \$D\$4.
           - text: { de: nichts, en: nothing }
             correct: false
             info:
-              de: Das $ hält immer den Teil fest, vor dem es steht.
-              en: The $ always keeps the part fixed that it stands before.
+              de: Das \$ hält immer den Teil fest, vor dem es steht.
+              en: The \$ always keeps the part fixed that it stands before.
         explanation:
-          de: Ein Dollarzeichen hält genau den Teil fest, vor dem es steht. D$4 ist ein gemischter Bezug.
-          en: A dollar sign keeps exactly the part fixed that it stands before. D$4 is a mixed reference.
-      # TODO(app-templates $): nach dem Fix das Paar =$A$1 → =$A$1 wieder aufnehmen
+          de: Ein \$ hält genau den Teil fest, vor dem es steht. D\$4 ist ein gemischter Bezug.
+          en: A \$ keeps exactly the part fixed that it stands before. D\$4 is a mixed reference.
+      # TODO(app-templates $): im matching zeigt die Auswahlliste \$ roh, die Lösungszeile setzt $…$ als Formel;
+      # nach dem Fix das Paar =$A$1 → =$A$1 wieder aufnehmen
       - type: matching
         id: zwei-runter-eins-rechts
         text:
@@ -259,9 +258,9 @@ blocks:
         pairs:
           - left: { de: "=A1", en: "=A1" }
             right: { de: "=B3", en: "=B3" }
-          - left: { de: "=$A1", en: "=$A1" }
+          - left: { de: "=\\$A1", en: "=\\$A1" }
             right: { de: "=$A3", en: "=$A3" }
-          - left: { de: "=A$1", en: "=A$1" }
+          - left: { de: "=A\\$1", en: "=A\\$1" }
             right: { de: "=B$1", en: "=B$1" }
           - left: { de: "=C1", en: "=C1" }
             right: { de: "=D3", en: "=D3" }
@@ -269,8 +268,8 @@ blocks:
           - { de: "=A3", en: "=A3" }
           - { de: "=B1", en: "=B1" }
         explanation:
-          de: Ohne $ wandert ein Teil mit (Spalte +1, Zeile +2). Mit Dollarzeichen bleibt er stehen.
-          en: A part without $ moves along (column +1, row +2). A part with a dollar sign stays put.
+          de: Ohne \$ wandert ein Teil mit (Spalte +1, Zeile +2). Mit \$ bleibt er stehen.
+          en: A part without \$ moves along (column +1, row +2). A part with \$ stays put.
       - type: vue-component
         id: anteil-formel
         component: FormelAufgabe
