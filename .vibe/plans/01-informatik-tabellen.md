@@ -301,12 +301,18 @@ Neues Kapitel: Seite mit drei Abschnitten, Chat, Rechenblatt-Props aus Zellenlis
 
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+code; Checkpoints Recherche, Plan, Musterseite bestätigt; Veröffentlichen gemeldet, Freigabe offen.
+
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+Auftraggeber ist der Orchestrator. Nach dem Plan 4 Nachrichten: Musterseite angenommen (mit Ablenker und $-Umgehung), Wiederaufnahme nach Nutzungslimit, Checkpoint Veröffentlichen erhalten mit Auftrag zum Update auf den $-Fix. Mensch: Freigabe von npx.
+
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, messages or answers, and your choice. "None" if none. -->
+- `init` war im Auto-Modus gesperrt, bis der Mensch npx erlaubte.
+- `tasks: { start: first }` gewählt (guess).
+- Vorlage: `$…$` in Übungstexten (bis app-templates 0.29.4), in matching weiter (Auswahlliste roh, Lösung als Formel); Ausdrücke in `generated` können keinen Wahrheitswert auswählen (Umgehung über Datensätze); `*` in Markdown wird kursiv.
+- `lernapps update` (tooling 0.20.5) hebt app-templates nur auf ^0.27; 0.30.1 per npm install.
+
