@@ -45,6 +45,8 @@ Ganze Zahl, Kommazahl, Text und Wahrheitswert unterscheiden und für eine Angabe
 
 Du weißt schon: Daten brauchen einen Zusammenhang. Auf dieser Seite lernst du, welchen **Typ** ein Wert hat und welcher Typ zu einer Angabe passt.
 
+Ein Rechenblatt ist eine Tabelle aus **Zellen**. Jede Zelle hat eine Adresse aus Spalte und Zeile: B2 ist die Zelle in Spalte B, Zeile 2.
+
 **Selin:** Ich hab Bens Zettel ins Rechenblatt getippt. Vor jedem Wert steht jetzt ein Zeichen: # oder Abc.
 
 **Jona:** Und bei „ausverkauft“ steht ein Haken oder ein Kreuz. Was soll das?
@@ -68,7 +70,7 @@ Die vier Datentypen der Kasse:
 
 Das Rechenblatt speichert ganze Zahlen und Kommazahlen gleich, als **Zahl**. Ob eine Angabe eine ganze Zahl sein muss, entscheidest du nach ihrer Bedeutung: Waffeln zählt man im Ganzen, ein Preis hat Cent. In Programmiersprachen sind ganze Zahl und Kommazahl zwei verschiedene Typen.
 
-Nicht alles mit Ziffern ist eine Zahl. Tippe in eine Zelle die Postleitzahl 01067. Das Blatt macht daraus die Zahl 1067, die 0 vorne ist weg. Mit einer Postleitzahl rechnet man nie, darum ist sie ein Text.
+Nicht alles mit Ziffern ist eine Zahl. Tippe in eine Zelle die Postleitzahl der Schule, 01067. Das Blatt macht daraus die Zahl 1067, die 0 vorne ist weg. Mit einer Postleitzahl rechnet man nie, darum ist sie ein Text.
 
 ### Übung
 
@@ -90,7 +92,7 @@ Nicht alles mit Ziffern ist eine Zahl. Tippe in eine Zelle die Postleitzahl 0106
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Saft – Vor „Saft“ steht Abc. Das Blatt zeigt den Typ Text.
-  - ✗ 1,5 – Vor 1,5 steht
+  - ✗ 1,5 – Vor 1,5 steht #. Das ist eine Zahl, mit ihr kann man rechnen.
   - ✗ FALSCH – FALSCH ist kein Wort wie andere. Das Blatt zeigt den Typ Wahrheitswert.
 - Lösung: Saft
 - Erklärung: Saft ist ein Wort. Im Blatt steht davor Abc, das Zeichen für Text.
@@ -100,7 +102,7 @@ Nicht alles mit Ziffern ist eine Zahl. Tippe in eine Zelle die Postleitzahl 0106
 
 - Aufgabe: Selin plant vier Spalten. Welcher Datentyp passt zu welcher Angabe?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Lose im Topf: 200 – ganze Zahl; Preis eines Safts: 1,50 € – Kommazahl; Name des Stands: Kuchen – Text; Hat Ben bezahlt? ja – Wahrheitswert
+- Lösung: Lose im Topf: 200 – ganze Zahl; Preis eines Safts: 1,50 € – Kommazahl; Name des Stands: Kuchen – Text; Ist der Kuchen ausverkauft? ja – Wahrheitswert
 - Erklärung: Lose zählt man im Ganzen, ein Preis hat Cent, ein Name ist Text, und eine Ja-Nein-Frage hat einen Wahrheitswert als Antwort.
 - Link: [../?via=tutor#typ-zuordnen](../?via=tutor#typ-zuordnen)
 
@@ -118,12 +120,12 @@ Nicht alles mit Ziffern ist eine Zahl. Tippe in eine Zelle die Postleitzahl 0106
 Nr. | e.angabe | e.warum | Zur Wahl | Lösung | F1
 1 | die Telefonnummer des Hausmeisters, zum Beispiel 0351 4471 22 | Eine Telefonnummer hat Leerzeichen und eine 0 vorne, und man rechnet nie mit ihr. | ganze Zahl; Kommazahl; Text; Wahrheitswert | Text | ganze Zahl
 2 | die Zahl der Lose im Topf, zum Beispiel 200 | Lose zählt man im Ganzen. Ein halbes Los gibt es nicht. | ganze Zahl; Kommazahl; Text; Wahrheitswert | ganze Zahl | Kommazahl
-3 | ob Ben schon bezahlt hat | Es gibt nur zwei Antworten: ja oder nein. Das ist ein Wahrheitswert. | ganze Zahl; Kommazahl; Text; Wahrheitswert | Wahrheitswert | Text
+3 | die Antwort auf die Frage „Hat der Hausmeister seine Waffel bezahlt?“ | Es gibt nur zwei Antworten: ja oder nein. Das ist ein Wahrheitswert. | ganze Zahl; Kommazahl; Text; Wahrheitswert | Wahrheitswert | Text
 4 | die Temperatur am Nachmittag, zum Beispiel 21,5 °C | Eine Temperatur kann Stellen nach dem Komma haben, wie 21,5. | ganze Zahl; Kommazahl; Text; Wahrheitswert | Kommazahl | ganze Zahl
 5 | den Namen eines Stands, zum Beispiel Waffeln | Ein Name ist eine Folge von Zeichen. Er ist nicht nur ja oder nein. | ganze Zahl; Kommazahl; Text; Wahrheitswert | Text | Wahrheitswert
 6 | den Preis einer Waffel, zum Beispiel 2,50 € | Ein Preis hat oft Cent, also Stellen nach dem Komma. | ganze Zahl; Kommazahl; Text; Wahrheitswert | Kommazahl | ganze Zahl
 7 | die Zahl der verkauften Waffeln, zum Beispiel 40 | Waffeln zählt man im Ganzen. Eine halbe verkaufte Waffel gibt es in der Kasse nicht. | ganze Zahl; Kommazahl; Text; Wahrheitswert | ganze Zahl | Kommazahl
-8 | ob der Kuchen ausverkauft ist | Die Antwort ist nur ja oder nein. Dafür gibt es einen eigenen Typ mit genau zwei Werten. | ganze Zahl; Kommazahl; Text; Wahrheitswert | Wahrheitswert | Text
+8 | die Antwort auf die Frage „Ist der Kuchen ausverkauft?“ | Die Antwort ist nur ja oder nein. Dafür gibt es einen eigenen Typ mit genau zwei Werten. | ganze Zahl; Kommazahl; Text; Wahrheitswert | Wahrheitswert | Text
 9 | die Postleitzahl der Schule, zum Beispiel 01067 | Mit einer Postleitzahl rechnet man nicht. Als Zahl würde aus 01067 die Zahl 1067, die 0 vorne ginge verloren. | ganze Zahl; Kommazahl; Text; Wahrheitswert | Text | ganze Zahl
 ```
 

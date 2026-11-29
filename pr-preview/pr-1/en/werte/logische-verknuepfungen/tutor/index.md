@@ -55,7 +55,7 @@ You can already compare: 17&lt;18 gives TRUE. On this page you combine two compa
 
 - **condition**: An expression that gives TRUE or FALSE, for example a comparison like 17&lt;18.
 
-In the spreadsheet you combine conditions with AND, OR and NOT. The conditions go in brackets, separated by a comma: =AND(12>0,17&lt;18).
+In the spreadsheet, AND, OR and NOT are **functions**: the conditions go in brackets, separated by a comma, not a semicolon. Example: =AND(12>0,17&lt;18).
 
 - **AND** is TRUE when both conditions are TRUE.
 - **OR** is TRUE when at least one is TRUE, even when both are.

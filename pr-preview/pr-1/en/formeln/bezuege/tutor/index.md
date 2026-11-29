@@ -73,7 +73,9 @@ Interactive: The same waffle stall. C3 holds =B3*\$B\$1, which gives 45. Copied 
 
 - **absolute reference**: A cell reference with \$ before the column and the row, for example \$B\$1. When you copy it, it stays the same. The \$ has nothing to do with money.
 
-The \$ can also stand before just one part. Then the reference is **mixed**: in B\$1 row 1 stays fixed and the column moves. In \$B1 column B stays fixed and the row moves. The table shows what happens when you copy from B2.
+The \$ can also stand before just one part: in B\$1 row 1 stays fixed and the column moves. In \$B1 column B stays fixed and the row moves. The table shows what happens when you copy from B2.
+
+- **mixed reference**: A cell reference with only one \$, before the column or before the row. When you copy it, only that part stays fixed.
 
 A formula in B2 reads from A1. This is how it looks after copying.:
 - Formula in B2 | to C2 (right) | to B3 (down)
@@ -156,7 +158,7 @@ No. | r | n | Solution | F1 | F2 | F3
 
 ### Exercise zwei-runter-eins-rechts
 
-- Task: A formula is in B2. Ali copies it to C4: one column to the right and two rows down. So both move at once. What does each reference become?
+- Task: A formula is in B2. Selin copies it to C4: one column to the right and two rows down. So both move at once. What does each reference become?
 - Answer format: match each item on the left with one on the right
 - Solution: =A1 – =B3; =$A1 – =$A3; =A$1 – =B$1; =C1 – =D3
 - Explanation: A part without $ moves along (column +1, row +2). A part with a dollar sign stays put.

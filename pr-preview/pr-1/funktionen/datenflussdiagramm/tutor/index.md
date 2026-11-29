@@ -43,11 +43,11 @@ Aus den Formeln eines Rechenblatts ein Datenflussdiagramm zeichnen: ein Kasten j
 
 ### Was rechnet alles neu?
 
-Du kannst Formeln mit Zellbezügen schreiben. Auf dieser Seite zeichnest du, wie die Daten von Zelle zu Zelle fließen.
+Du kannst Formeln schreiben und kopieren. Auf dieser Seite zeichnest du, wie die Daten von Zelle zu Zelle fließen. Damit beantwortest du Mias Frage.
 
-**Frau Berg:** Der Waffelpreis steigt auf 3 €.
+**Frau Berg:** Stellt euch vor, beim nächsten Fest kostet eine Waffel mehr.
 
-**Mia:** Dann ändere ich B2. Aber welche Zellen rechnen danach alle neu?
+**Mia:** Dann ändere ich nur B2. Welche Zellen muss ich danach prüfen?
 
 - Aufgabe `was-rechnet-neu` (unten)
 
@@ -57,11 +57,11 @@ Du kannst Formeln mit Zellbezügen schreiben. Auf dieser Seite zeichnest du, wie
 
 Oben stehen die Zellen mit festen Werten, darunter die Formeln, ganz unten die Summe. Folge den Pfeilen von B2 aus. Du kommst zu D2 und dann zu D4. Genau diese Zellen rechnen neu.
 
-Interaktiv: Ein Datenflussdiagramm mit sieben Kästen. Oben: B2 (Preis Waffel 2,5), C2 (Waffeln 40), B3 (Preis Saft 1,5), C3 (Saft 62). Darunter: D2 =B2\*C2 und D3 =B3\*C3. Ganz unten: D4 =D2+D3. Die Pfeile: B2 und C2 → D2. B3 und C3 → D3. D2 und D3 → D4.
+Interaktiv: Ein Datenflussdiagramm mit sieben Kästen. Oben: B2 (Preis Waffel 2,5), C2 (Waffeln 42), B3 (Preis Saft 1,5), C3 (Saft 62). Darunter: D2 =B2\*C2 und D3 =B3\*C3. Ganz unten: D4 =D2+D3. Die Pfeile: B2 und C2 → D2. B3 und C3 → D3. D2 und D3 → D4.
 
 Ein Pfeil sagt nicht, wann jemand etwas eingetippt hat. Er sagt: Diese Zelle braucht den Wert von jener. Die Pfeilspitze zeigt immer auf die Zelle, die rechnet. Darum rechnet das Blatt in Pfeilrichtung neu.
 
-So zeichnest du das Diagramm: Schreib für jede Zelle einen Kasten. Lies jede Formel und zieh von jeder Zelle darin einen Pfeil zur Formelzelle. Feste Zahlen in der Formel bekommen keinen Pfeil.
+So zeichnest du das Diagramm: Schreib für jede Zelle einen Kasten. Lies jede Formel und zieh von jeder Zelle darin einen Pfeil zur Formelzelle. Steht eine Zelle zweimal in der Formel, bekommt sie trotzdem nur einen Pfeil. Feste Zahlen in der Formel bekommen in diesem Bild keinen Kasten und keinen Pfeil.
 
 ### Übung
 
@@ -73,7 +73,7 @@ So zeichnest du das Diagramm: Schreib für jede Zelle einen Kasten. Lies jede Fo
 
 - Aufgabe `formel-zu-pfeilen` (unten)
 
-**Selin:** Für die Summe aller Stände wird meine Formel lang: =D2+D3+D4+D5.
+**Selin:** Am Festtag haben wir vier Stände: Waffeln, Saft, Kuchen, Lose. Die Formel für die Summe wird lang.
 
 **Frau Berg:** Dafür gibt es Funktionen. Und ich will sofort sehen, ob wir die 300 € geschafft haben.
 

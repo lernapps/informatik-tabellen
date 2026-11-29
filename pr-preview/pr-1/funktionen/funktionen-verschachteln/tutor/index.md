@@ -53,21 +53,25 @@ Du kannst Formeln schreiben, Bedingungen verknüpfen und Datenflüsse zeichnen. 
 
 ### Funktionen, erst im Diagramm, dann im Blatt
 
-- **Funktion**: Eine fertige Rechnung mit einem Namen, zum Beispiel SUMME. In den Klammern stehen ihre Argumente, getrennt durch ein Semikolon.
+- **Funktion**: Eine fertige Rechnung mit einem Namen, zum Beispiel SUMME. Du kennst schon UND, ODER und NICHT. In den Klammern stehen ihre Argumente, getrennt durch ein Semikolon.
 
-Drei Funktionen der Kasse. D2:D5 heißt „D2 bis D5“.:
+- **Argument**: Ein Wert, den eine Funktion in ihren Klammern bekommt: eine Zahl, ein Bezug, ein Bereich oder eine Bedingung.
+
+- **Bereich**: Mehrere Zellen in einem Rechteck, geschrieben mit Doppelpunkt: D2:D5 heißt D2, D3, D4 und D5.
+
+Drei Funktionen der Kasse:
 - Funktion | Was sie tut
 - SUMME | zählt alle Zahlen zusammen: =SUMME(D2:D5)
-- MITTELWERT | Summe geteilt durch die Zahl der Werte, leere Zellen zählen nicht: =MITTELWERT(D2:D5)
+- MITTEL­WERT | Summe geteilt durch die Zahl der Werte, leere Zellen zählen nicht: =MITTELWERT(D2:D5)
 - WENN | prüft eine Bedingung und gibt bei WAHR den Dann-Wert, bei FALSCH den Sonst-Wert: =WENN(Bedingung; Dann-Wert; Sonst-Wert)
 
 - **verschachteln**: Eine Funktion steht in den Klammern einer anderen, zum Beispiel in ihrer Bedingung. Gerechnet wird von innen nach außen.
 
-Frau Berg will in D7 lesen: „Ziel erreicht“, wenn die Summe mindestens 300 € ist, sonst „weiter“. Selin plant die Formel erst im Datenflussdiagramm. Links siehst du die Zellen, rechts dieselbe Formel aufgeklappt in ihre Rechenschritte.
+Frau Berg will in D7 lesen: „Ziel erreicht“, wenn die Summe mindestens 300 € ist, sonst „weiter“. Selin plant die Formel erst im Datenflussdiagramm. Das erste Bild zeigt die Zellen, das zweite dieselbe Formel aufgeklappt in ihre Rechenschritte.
 
-Interaktiv: Zwei Datenflussdiagramme derselben Formel. Links je Zelle ein Kasten: D2 (215), D3 (93), D4 (70) und D5 (45) haben je einen Pfeil zu D7 mit der Formel =WENN(SUMME(D2:D5)>=300; "Ziel erreicht"; "weiter"). Rechts dieselbe Formel je Rechenschritt: Der Bereich D2:D5 führt zu SUMME (423). SUMME und die Zahl 300 führen zu >= (WAHR). >=, der Text „Ziel erreicht“ und der Text „weiter“ führen zu WENN („Ziel erreicht“). WENN führt zu D7.
+Interaktiv: Zwei Datenflussdiagramme derselben Formel. Im ersten je Zelle ein Kasten: D2 (215), D3 (93), D4 (70) und D5 (45) haben je einen Pfeil zu D7 mit der Formel =WENN(SUMME(D2:D5)>=300; "Ziel erreicht"; "weiter"). Im zweiten dieselbe Formel je Rechenschritt: Der Bereich D2:D5 führt zu SUMME (423). SUMME und die Zahl 300 führen zu >= (WAHR). >=, der Text „Ziel erreicht“ und der Text „weiter“ führen zu WENN („Ziel erreicht“). WENN führt zu D7.
 
-Beide Bilder zeigen denselben Fluss. Rechts siehst du die Reihenfolge von innen nach außen. Erst rechnet SUMME, dann vergleicht >= mit 300, dann wählt WENN einen der beiden Texte. Jetzt steht die Formel im Blatt. Ändere eine Zahl, bis die Summe unter 300 fällt.
+Beide Bilder zeigen denselben Fluss. Im zweiten bekommt jeder Rechenschritt einen Kasten, auch feste Werte wie 300 und die beiden Texte, weil ein Schritt sie braucht. Dort siehst du die Reihenfolge von innen nach außen. Erst rechnet SUMME, dann vergleicht >= mit 300, dann wählt WENN einen der beiden Texte. Jetzt steht die Formel im Blatt. Ändere eine Zahl, bis die Summe unter 300 fällt.
 
 Interaktiv: Die Kasse im Rechenblatt: D2 215, D3 93, D4 70, D5 45. In D7 steht =WENN(SUMME(D2:D5)>=300; "Ziel erreicht"; "weiter") und zeigt „Ziel erreicht“. Sinkt die Summe unter 300, zeigt D7 „weiter“.
 

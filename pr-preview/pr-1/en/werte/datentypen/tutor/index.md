@@ -45,6 +45,8 @@ Tell whole numbers, decimal numbers, text and Boolean values apart and choose th
 
 You already know that data needs context. On this page you learn what **type** a value has and which type fits a piece of data.
 
+A spreadsheet is a table made of **cells**. Each cell has an address made of its column and row: B2 is the cell in column B, row 2.
+
 **Selin:** I typed Ben's notes into the spreadsheet. Now there is a sign in front of each value: # or Abc.
 
 **Jona:** And next to “sold out” there is a tick or a cross. What is that about?
@@ -68,7 +70,7 @@ The four data types in the till:
 
 The spreadsheet stores whole numbers and decimal numbers in the same way, as a **number**. You decide by its meaning whether a piece of data has to be a whole number: you count waffles in whole numbers, a price has cents. In programming languages, whole numbers (integers) and decimal numbers (reals) are two different types.
 
-Not everything with digits is a number. Type the postcode 01067 into a cell. The sheet turns it into the number 1067, and the 0 at the front is gone. You never do sums with a postcode, so it is text.
+Not everything with digits is a number. The school in the story is in Germany, and its postcode is 01067. Type it into a cell. The sheet turns it into the number 1067, and the 0 at the front is gone. You never do sums with a postcode, so it is text. A UK postcode like SW1A 1AA even has letters in it.
 
 ### Practice
 
@@ -90,7 +92,7 @@ Not everything with digits is a number. Type the postcode 01067 into a cell. The
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ Juice – “Juice” has Abc in front of it. The sheet shows the type text.
-  - ✗ 1.5 – 1.5 has
+  - ✗ 1.5 – 1.5 has # in front of it. That is a number, and you can do sums with it.
   - ✗ FALSE – FALSE is not a word like any other. The sheet shows the type Boolean value.
 - Solution: Juice
 - Explanation: Juice is a word. In the sheet it has Abc in front of it, the sign for text.
@@ -100,7 +102,7 @@ Not everything with digits is a number. Type the postcode 01067 into a cell. The
 
 - Task: Selin is planning four columns. Which data type fits which piece of data?
 - Answer format: match each item on the left with one on the right
-- Solution: Raffle tickets in the pot: 200 – whole number; Price of a juice: €1.50 – decimal number; Name of the stall: Cake – text; Has Ben paid? yes – Boolean value
+- Solution: Raffle tickets in the pot: 200 – whole number; Price of a juice: €1.50 – decimal number; Name of the stall: Cake – text; Is the cake sold out? yes – Boolean value
 - Explanation: You count tickets in whole numbers, a price has cents, a name is text, and a yes-no question has a Boolean value as its answer.
 - Link: [../?via=tutor#typ-zuordnen](../?via=tutor#typ-zuordnen)
 
@@ -116,20 +118,20 @@ Not everything with digits is a number. Type the postcode 01067 into a cell. The
 
 ```
 No. | e.angabe | e.warum | Choices | Solution | F1
-1 | the caretaker's phone number, for example 0351 4471 22 | A phone number has spaces and a 0 at the front, and you never do sums with it. | whole number; decimal number; text; Boolean value | text | whole number
+1 | the caretaker's phone number, for example 0161 496 0123 | A phone number has spaces and a 0 at the front, and you never do sums with it. | whole number; decimal number; text; Boolean value | text | whole number
 2 | the number of raffle tickets in the pot, for example 200 | You count tickets in whole numbers. There is no such thing as half a ticket. | whole number; decimal number; text; Boolean value | whole number | decimal number
-3 | whether Ben has paid yet | There are only two answers: yes or no. That is a Boolean value. | whole number; decimal number; text; Boolean value | Boolean value | text
+3 | the answer to the question “Has the caretaker paid for his waffle?” | There are only two answers: yes or no. That is a Boolean value. | whole number; decimal number; text; Boolean value | Boolean value | text
 4 | the temperature in the afternoon, for example 21.5 °C | A temperature can have digits after the decimal point, like 21.5. | whole number; decimal number; text; Boolean value | decimal number | whole number
 5 | the name of a stall, for example Waffles | A name is a row of characters. It is not just yes or no. | whole number; decimal number; text; Boolean value | text | Boolean value
 6 | the price of a waffle, for example €2.50 | A price often has cents, so it has digits after the decimal point. | whole number; decimal number; text; Boolean value | decimal number | whole number
 7 | the number of waffles sold, for example 40 | You count waffles in whole numbers. Half a waffle sold does not exist in the till. | whole number; decimal number; text; Boolean value | whole number | decimal number
-8 | whether the cake is sold out | The answer is only yes or no. There is a type of its own for that, with exactly two values. | whole number; decimal number; text; Boolean value | Boolean value | text
-9 | the postcode of the school, for example 01067 | You never do sums with a postcode. As a number, 01067 would become 1067 and lose the 0 at the front. | whole number; decimal number; text; Boolean value | text | whole number
+8 | the answer to the question “Is the cake sold out?” | The answer is only yes or no. There is a type of its own for that, with exactly two values. | whole number; decimal number; text; Boolean value | Boolean value | text
+9 | the postcode of the school, for example SW1A 1AA | You never do sums with a postcode. It can have letters and spaces, like SW1A 1AA. | whole number; decimal number; text; Boolean value | text | whole number
 ```
 
 ### Exercise postleitzahl-zahl
 
-- Task: The postcode 01067 should be a whole number in the spreadsheet.
+- Task: The German postcode 01067 should be a whole number in the spreadsheet.
 - Answer format: choose “true” or “false”
 - Solution: The statement is false.
 - Explanation: You do not do sums with a postcode. As a number, 01067 loses the 0 at the front. So it is text.

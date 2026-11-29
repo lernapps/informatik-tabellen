@@ -43,11 +43,11 @@ Mit Rechenzeichen rechnen, mit Vergleichszeichen vergleichen, und sehen, welchen
 
 ### Mia rechnet nach
 
-Du kennst jetzt die vier Datentypen. Auf dieser Seite rechnest du mit Zahlen und vergleichst Werte. Im Rechenblatt beginnt jede Rechnung mit =.
+Du kennst jetzt die vier Datentypen. Auf dieser Seite rechnest du mit Zahlen und vergleichst Werte. Im Rechenblatt beginnt jede Rechnung mit =. So eine Rechnung in einer Zelle heißt **Formel**.
 
-**Mia:** Ich teste Selins Blatt und tippe =2+3\*4. Das Blatt sagt 14. Muss da nicht 20 rauskommen?
+**Mia:** Ich teste Selins Blatt und tippe =2+3\*4. Da kommt doch 20 raus, oder?
 
-**Jona:** Rechne mal im Kopf nach, was zuerst kommt.
+**Jona:** Überleg erst, was zuerst gerechnet wird.
 
 - Aufgabe `punkt-vor-strich` (unten)
 
@@ -58,9 +58,9 @@ Du kennst jetzt die vier Datentypen. Auf dieser Seite rechnest du mit Zahlen und
 Die Operatoren im Rechenblatt und was sie ergeben:
 - Zeichen | Bedeutung | Ergebnis
 - + - * / | plus, minus, mal, geteilt | Zahl
-- = &lt;> | gleich, ungleich | Wahrheitswert
-- &lt; > | kleiner, größer | Wahrheitswert
-- &lt;= >= | kleiner oder gleich, größer oder gleich | Wahrheitswert
+- = &lt;> | gleich, ungleich | Wahrheits­wert
+- &lt; > | kleiner, größer | Wahrheits­wert
+- &lt;= >= | höchstens, mindestens | Wahrheits­wert
 
 Ein Vergleich ergibt keine Zahl, sondern WAHR oder FALSCH. Nur das erste = startet die Formel. Jedes weitere = vergleicht: =2,5\*4=10 ergibt WAHR.
 
@@ -82,9 +82,9 @@ Interaktiv: Ein Rechenblatt mit vier Formeln: A1 =2+3\*4 ergibt 14 (Zahl). B1 =(
 
 - Aufgabe `text-plus-zahl` (unten)
 
-**Frau Berg:** Kleine Regel für den Stand: Er bleibt offen, solange noch Waffeln da sind und es vor 18 Uhr ist.
+**Frau Berg:** Ich hab noch eine Regel für den Stand. Sie hat zwei Bedingungen auf einmal.
 
-**Selin:** Das sind zwei Bedingungen auf einmal. Wie bring ich die ins Blatt?
+**Selin:** Zwei Vergleiche zusammen? Wie bring ich die ins Blatt?
 
 ### Aufgabe punkt-vor-strich
 

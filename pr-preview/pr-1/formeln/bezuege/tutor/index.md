@@ -73,7 +73,9 @@ Interaktiv: Derselbe Waffelstand. In C3 steht =B3*\$B\$1 und ergibt 45. Kopiert 
 
 - **absoluter Bezug**: Ein Zellbezug mit \$ vor Spalte und Zeile, zum Beispiel \$B\$1. Beim Kopieren bleibt er gleich. Das \$ hat nichts mit Geld zu tun.
 
-Das \$ kann auch nur vor einem Teil stehen. Dann ist der Bezug **gemischt**: Bei B\$1 bleibt die Zeile 1 fest, die Spalte wandert. Bei \$B1 bleibt die Spalte B fest, die Zeile wandert. Die Tabelle zeigt, was beim Kopieren aus B2 passiert.
+Das \$ kann auch nur vor einem Teil stehen: Bei B\$1 bleibt die Zeile 1 fest, die Spalte wandert. Bei \$B1 bleibt die Spalte B fest, die Zeile wandert. Die Tabelle zeigt, was beim Kopieren aus B2 passiert.
+
+- **gemischter Bezug**: Ein Zellbezug mit nur einem \$, vor der Spalte oder vor der Zeile. Beim Kopieren bleibt nur dieser Teil fest.
 
 Eine Formel in B2 liest aus A1. So sieht sie nach dem Kopieren aus.:
 - Formel in B2 | nach C2 (rechts) | nach B3 (unten)
@@ -156,7 +158,7 @@ Nr. | r | n | Lösung | F1 | F2 | F3
 
 ### Aufgabe zwei-runter-eins-rechts
 
-- Aufgabe: Eine Formel steht in B2. Ali kopiert sie nach C4: eine Spalte nach rechts und zwei Zeilen nach unten. Beides wandert also zugleich. Was wird aus jedem Bezug?
+- Aufgabe: Eine Formel steht in B2. Selin kopiert sie nach C4: eine Spalte nach rechts und zwei Zeilen nach unten. Beides wandert also zugleich. Was wird aus jedem Bezug?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: =A1 – =B3; =$A1 – =$A3; =A$1 – =B$1; =C1 – =D3
 - Erklärung: Ohne $ wandert ein Teil mit (Spalte +1, Zeile +2). Mit Dollarzeichen bleibt er stehen.

@@ -55,7 +55,7 @@ Du kannst schon vergleichen: 17&lt;18 ergibt WAHR. Auf dieser Seite verknüpfst 
 
 - **Bedingung**: Ein Ausdruck, der WAHR oder FALSCH ergibt, zum Beispiel ein Vergleich wie 17&lt;18.
 
-Im Rechenblatt verknüpfst du Bedingungen mit UND, ODER und NICHT. Die Bedingungen stehen in Klammern, getrennt durch ein Semikolon: =UND(12>0;17&lt;18).
+Im Rechenblatt sind UND, ODER und NICHT **Funktionen**: Die Bedingungen stehen in Klammern, getrennt durch ein Semikolon, nicht durch ein Komma. Das Komma gehört zu Kommazahlen. Beispiel: =UND(12>0;17&lt;18).
 
 - **UND** ist WAHR, wenn beide Bedingungen WAHR sind.
 - **ODER** ist WAHR, wenn mindestens eine WAHR ist, auch wenn es beide sind.

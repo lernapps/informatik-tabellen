@@ -69,7 +69,10 @@
 <ul>
 <li><strong>absoluter Bezug</strong>: Ein Zellbezug mit $ vor Spalte und Zeile, zum Beispiel $B$1. Beim Kopieren bleibt er gleich. Das $ hat nichts mit Geld zu tun.</li>
 </ul>
-<p>Das $ kann auch nur vor einem Teil stehen. Dann ist der Bezug <strong>gemischt</strong>: Bei B$1 bleibt die Zeile 1 fest, die Spalte wandert. Bei $B1 bleibt die Spalte B fest, die Zeile wandert. Die Tabelle zeigt, was beim Kopieren aus B2 passiert.</p>
+<p>Das $ kann auch nur vor einem Teil stehen: Bei B$1 bleibt die Zeile 1 fest, die Spalte wandert. Bei $B1 bleibt die Spalte B fest, die Zeile wandert. Die Tabelle zeigt, was beim Kopieren aus B2 passiert.</p>
+<ul>
+<li><strong>gemischter Bezug</strong>: Ein Zellbezug mit nur einem $, vor der Spalte oder vor der Zeile. Beim Kopieren bleibt nur dieser Teil fest.</li>
+</ul>
 <p>Eine Formel in B2 liest aus A1. So sieht sie nach dem Kopieren aus.:</p>
 <ul>
 <li>Formel in B2 | nach C2 (rechts) | nach B3 (unten)</li>
@@ -156,7 +159,7 @@
 </ul>
 <h3>Aufgabe zwei-runter-eins-rechts</h3>
 <ul>
-<li>Aufgabe: Eine Formel steht in B2. Ali kopiert sie nach C4: eine Spalte nach rechts und zwei Zeilen nach unten. Beides wandert also zugleich. Was wird aus jedem Bezug?</li>
+<li>Aufgabe: Eine Formel steht in B2. Selin kopiert sie nach C4: eine Spalte nach rechts und zwei Zeilen nach unten. Beides wandert also zugleich. Was wird aus jedem Bezug?</li>
 <li>Antwortformat: jedem Eintrag links den passenden rechts zuordnen</li>
 <li>Lösung: =A1 – =B3; =$A1 – =$A3; =A$1 – =B$1; =C1 – =D3</li>
 <li>Erklärung: Ohne $ wandert ein Teil mit (Spalte +1, Zeile +2). Mit Dollarzeichen bleibt er stehen.</li>

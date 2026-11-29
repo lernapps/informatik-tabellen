@@ -53,9 +53,13 @@ You can write formulas, combine conditions and draw data flows. On this page you
 
 ### Functions, first in the diagram, then in the sheet
 
-- **function**: A ready-made calculation with a name, for example SUM. Its arguments go in the brackets, separated by commas.
+- **function**: A ready-made calculation with a name, for example SUM. You already know AND, OR and NOT. Its arguments go in the brackets, separated by commas.
 
-Three functions for the till. D2:D5 means “D2 to D5”.:
+- **argument**: A value a function gets in its brackets: a number, a reference, a range or a condition.
+
+- **range**: Several cells in a rectangle, written with a colon: D2:D5 means D2, D3, D4 and D5.
+
+Three functions for the till:
 - Function | What it does
 - SUM | adds up all the numbers: =SUM(D2:D5)
 - AVERAGE | total divided by the number of values, empty cells do not count: =AVERAGE(D2:D5)
@@ -63,11 +67,11 @@ Three functions for the till. D2:D5 means “D2 to D5”.:
 
 - **nest**: One function is inside the brackets of another, for example in its condition. The calculation goes from the inside out.
 
-Frau Berg wants to read in D7: “goal reached” if the total is at least €300, otherwise “not yet”. Selin plans the formula in the data flow diagram first. On the left you see the cells, on the right the same formula opened up into its steps.
+Frau Berg wants to read in D7: “goal reached” if the total is at least €300, otherwise “not yet”. Selin plans the formula in the data flow diagram first. The first picture shows the cells, the second the same formula opened up into its steps.
 
-Interactive: Two data flow diagrams of the same formula. On the left, one box per cell: D2 (215), D3 (93), D4 (70) and D5 (45) each have an arrow to D7 with the formula =IF(SUM(D2:D5)>=300, "goal reached", "not yet"). On the right, the same formula step by step: the range D2:D5 leads to SUM (423). SUM and the number 300 lead to >= (TRUE). >=, the text “goal reached” and the text “not yet” lead to IF (“goal reached”). IF leads to D7.
+Interactive: Two data flow diagrams of the same formula. In the first, one box per cell: D2 (215), D3 (93), D4 (70) and D5 (45) each have an arrow to D7 with the formula =IF(SUM(D2:D5)>=300, "goal reached", "not yet"). In the second, the same formula step by step: the range D2:D5 leads to SUM (423). SUM and the number 300 lead to >= (TRUE). >=, the text “goal reached” and the text “not yet” lead to IF (“goal reached”). IF leads to D7.
 
-Both pictures show the same flow. On the right you see the order from the inside out. First SUM works out the total, then >= compares it with 300, then IF chooses one of the two texts. Now the formula is in the sheet. Change a number until the total drops below 300.
+Both pictures show the same flow. In the second, every step gets a box, and so do fixed values like 300 and the two texts, because a step needs them. There you see the order from the inside out. First SUM works out the total, then >= compares it with 300, then IF chooses one of the two texts. Now the formula is in the sheet. Change a number until the total drops below 300.
 
 Interactive: The till in the spreadsheet: D2 215, D3 93, D4 70, D5 45. D7 holds =IF(SUM(D2:D5)>=300, "goal reached", "not yet") and shows “goal reached”. If the total drops below 300, D7 shows “not yet”.
 

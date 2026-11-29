@@ -43,11 +43,11 @@ Draw a data flow diagram from the formulas of a spreadsheet: one box per cell, a
 
 ### What works itself out again?
 
-You can write formulas with cell references. On this page you draw how the data flows from cell to cell.
+You can write and copy formulas. On this page you draw how the data flows from cell to cell. That answers Mia's question.
 
-**Frau Berg:** The price of a waffle is going up to €3.
+**Frau Berg:** Imagine that at the next fair a waffle costs more.
 
-**Mia:** Then I'll change B2. But which cells all work themselves out again after that?
+**Mia:** Then I only change B2. Which cells do I have to check after that?
 
 - Exercise `was-rechnet-neu` (below)
 
@@ -57,11 +57,11 @@ You can write formulas with cell references. On this page you draw how the data 
 
 At the top are the cells with fixed values, below them the formulas, and at the bottom the total. Follow the arrows from B2. You get to D2 and then to D4. Exactly these cells work themselves out again.
 
-Interactive: A data flow diagram with seven boxes. At the top: B2 (waffle price 2.5), C2 (waffles 40), B3 (juice price 1.5), C3 (juices 62). Below: D2 =B2\*C2 and D3 =B3\*C3. At the bottom: D4 =D2+D3. The arrows: B2 and C2 → D2. B3 and C3 → D3. D2 and D3 → D4.
+Interactive: A data flow diagram with seven boxes. At the top: B2 (waffle price 2.5), C2 (waffles 42), B3 (juice price 1.5), C3 (juices 62). Below: D2 =B2\*C2 and D3 =B3\*C3. At the bottom: D4 =D2+D3. The arrows: B2 and C2 → D2. B3 and C3 → D3. D2 and D3 → D4.
 
 An arrow does not say when someone typed something in. It says: this cell needs the value from that one. The arrowhead always points at the cell that does the calculation. That is why the sheet works things out again in the direction of the arrows.
 
-This is how you draw the diagram: make a box for each cell. Read each formula and draw an arrow from each cell in it to the formula cell. Fixed numbers in the formula get no arrow.
+This is how you draw the diagram: make a box for each cell. Read each formula and draw an arrow from each cell in it to the formula cell. If a cell appears twice in the formula, it still gets only one arrow. Fixed numbers in the formula get no box and no arrow in this picture.
 
 ### Practice
 
@@ -73,7 +73,7 @@ This is how you draw the diagram: make a box for each cell. Read each formula an
 
 - Exercise `formel-zu-pfeilen` (below)
 
-**Selin:** My formula for the total of all stalls is getting long: =D2+D3+D4+D5.
+**Selin:** On the day of the fair we have four stalls: waffles, juice, cake, raffle. The formula for the total gets long.
 
 **Frau Berg:** There are functions for that. And I want to see straight away whether we have made the €300.
 

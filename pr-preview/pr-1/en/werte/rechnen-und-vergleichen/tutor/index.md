@@ -43,11 +43,11 @@ Calculate with arithmetic operators, compare with comparison operators, and see 
 
 ### Mia checks the sums
 
-You now know the four data types. On this page you calculate with numbers and compare values. In the spreadsheet every calculation starts with =.
+You now know the four data types. On this page you calculate with numbers and compare values. In the spreadsheet every calculation starts with =. A calculation like this in a cell is called a **formula**.
 
-**Mia:** I'm testing Selin's sheet and type =2+3\*4. The sheet says 14. Shouldn't it be 20?
+**Mia:** I'm testing Selin's sheet and type =2+3\*4. That gives 20, doesn't it?
 
-**Jona:** Work out in your head what comes first.
+**Jona:** Think first about what gets worked out first.
 
 - Exercise `punkt-vor-strich` (below)
 
@@ -60,7 +60,7 @@ The operators in the spreadsheet and what they give:
 - + - * / | add, subtract, multiply, divide | number
 - = &lt;> | equal to, not equal to | Boolean value
 - &lt; > | less than, greater than | Boolean value
-- &lt;= >= | less than or equal to, greater than or equal to | Boolean value
+- &lt;= >= | at most, at least | Boolean value
 
 A comparison does not give a number but TRUE or FALSE. Only the first = starts the formula. Every other = compares: =2.5\*4=10 gives TRUE.
 
@@ -82,9 +82,9 @@ Interactive: A spreadsheet with four formulas: A1 =2+3\*4 gives 14 (number). B1 
 
 - Exercise `text-plus-zahl` (below)
 
-**Frau Berg:** A small rule for the stall: it stays open as long as there are waffles left and it is before 6 pm.
+**Frau Berg:** I have one more rule for the stall. It has two conditions at once.
 
-**Selin:** That is two conditions at once. How do I get them into the sheet?
+**Selin:** Two comparisons together? How do I get that into the sheet?
 
 ### Exercise punkt-vor-strich
 
