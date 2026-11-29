@@ -238,7 +238,7 @@ Neues Kapitel: Seite mit drei Abschnitten, Chat, Rechenblatt-Props aus Zellenlis
       change: change the pattern first.
       Creator: Orchestrator: Musterseite bezuege ist angenommen. Die übrigen Seiten folgen nach diesem Muster, mit den Farben und dem Kassenstand wie festgelegt.
 - [x] Kapitel werte: Recap das-brauchst-du, datentypen (Datendatei angaben), rechnen-und-vergleichen, logische-verknuepfungen mit Wahrheitstafel; Bild kassenstand-9b
-- [ ] Seite formeln/formeln: Zellbezüge und Neuberechnung, FormelAufgabe Umsatz
+- [x] Seite formeln/formeln: Zellbezüge und Neuberechnung, FormelAufgabe Umsatz
 - [ ] Kapitel funktionen: Komponente Datenfluss, Seiten datenflussdiagramm und funktionen-verschachteln (aufgeklappte Zelle)
 - [ ] Selbsteinschätzung, Glossar, Text ohne JS und Ansicht aller Seiten bei 360 und 1280 px prüfen
 <!-- tasks: pages (4 added): the other pages or screens, after the pattern -->

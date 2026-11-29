@@ -5,4 +5,4 @@ title:
 summary:
   de: Die Kasse bekommt Formeln. Beim Kopieren wandern Bezüge mit, ein Dollarzeichen hält sie fest.
   en: The till gets formulas. When you copy them, references move along, and a dollar sign keeps them fixed.
-pages: [bezuege]
+pages: [formeln, bezuege]
