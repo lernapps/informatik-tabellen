@@ -43,9 +43,9 @@ When you copy a formula, its references move along. With $ you keep a reference 
 
 ### Selin's formula breaks
 
-You can already write formulas with cell references, for example =B3*B1. On this page you learn to copy a formula so that each reference moves along or stays fixed, whichever is right. In the group chat of class 9b it is about the waffle stall:
+You can already write formulas with cell references, for example =B3\*B1. On this page you learn to copy a formula so that each reference moves along or stays fixed, whichever is right. In the group chat of class 9b it is about the waffle stall:
 
-**Selin:** I wrote =B3*B1 in C3: waffles times price. Now I'll copy the formula down, so I don't have to type it four times.
+**Selin:** I wrote =B3\*B1 in C3: waffles times price. Now I'll copy the formula down, so I don't have to type it four times.
 
 **Jona:** Good idea. Then every hour is right.
 
@@ -55,7 +55,7 @@ You can already write formulas with cell references, for example =B3*B1. On this
 
 Try it. Press “Copy the formula from C3 to C4–C6” and then select C4. The arrows show which cells the formula reads from.
 
-Interactive: A spreadsheet of the waffle stall. B1: price per waffle 2.5 (€). Column A: time 2, 3, 4 and 5 pm. Column B: sold 18, 25, 31, 12. C3 holds =B3*B1, which gives 45. If you copy the formula to C4 to C6, C4 holds =B4*B2, C5 holds =B5*B3 and C6 holds =B6*B4. C4 shows #VALUE!, because B2 holds the text “sold”.
+Interactive: A spreadsheet of the waffle stall. B1: price per waffle 2.5 (€). Column A: time 2, 3, 4 and 5 pm. Column B: sold 18, 25, 31, 12. C3 holds =B3\*B1, which gives 45. If you copy the formula to C4 to C6, C4 holds =B4\*B2, C5 holds =B5\*B3 and C6 holds =B6\*B4. C4 shows #VALUE!, because B2 holds the text “sold”.
 
 **Jona:** C4 shows #VALUE!. And C5 shows 558 euros? We never took that much at 4 pm.
 

@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script type="module" crossorigin src="../../assets/index-D9mjBk7h.js"></script>
+    <link rel="modulepreload" crossorigin href="../../assets/tasks-C8F2Wlxx-cG9osHbD.js">
+    <link rel="stylesheet" crossorigin href="../../assets/index-CtncCkFd.css">
+    <title>Das Datenflussdiagramm – Rechnen mit Tabellen</title>
+    <meta name="description" content="Aus den Formeln eines Rechenblatts ein Datenflussdiagramm zeichnen: ein Kasten je Zelle, Pfeile von der Quelle zum Ziel." />
+    <meta name="lernapps-archetype" content="explainer" />
+    <link rel="alternate" hreflang="de" href="../../funktionen/datenflussdiagramm/" />
+    <link rel="alternate" hreflang="en" href="../../en/funktionen/datenflussdiagramm/" />
+    <script type="module" crossorigin src="../../assets/islands-BtKd8iD7.js"></script>
+    <meta name="robots" content="noindex" />
+  </head>
+  <body>
+    <header class="page-header"><nav class="page-languages" aria-label="Sprache"><ul><li><a href="../../funktionen/datenflussdiagramm/" hreflang="de" lang="de" aria-current="page">Deutsch</a></li><li><a href="../../en/funktionen/datenflussdiagramm/" hreflang="en" lang="en">English</a></li></ul></nav></header>
+<nav class="explainer-breadcrumbs" aria-label="Du bist hier"><ol><li><a href="../../">Start</a></li><li><a href="../../funktionen/">Datenflüsse zeichnen und Funktionen verschachteln</a></li><li aria-current="page">Das Datenflussdiagramm</li></ol></nav>
+<main class="explainer" id="inhalt-der-seite" data-task-start="first">
+<div class="explainer-title-row">
+<h1>Das Datenflussdiagramm</h1>
+<div class="explainer-tutor explainer-tutor-page">
+<details class="explainer-tutor-off">
+<summary>Mit einem KI-Tutor lernen</summary>
+<p>Ein KI-Tutor erklärt dir diese Seite und hilft dir bei den Aufgaben. Wähl deinen Assistenten:</p>
+<p class="explainer-tutor-actions"><span class="explainer-tutor-way" hidden><select class="explainer-tutor-select" aria-label="Assistent"><option value="Claude">Claude</option><option value="ChatGPT">ChatGPT</option><option value="Mistral Vibe" data-hint="Mistral Vibe lädt keine Webseiten, wenn der Link aus einem Knopf kommt. Darum kopieren wir den Satz mit dem Link für dich. Ein Klick auf „Mit Mistral Vibe lernen“ öffnet Mistral Vibe mit einer kurzen Nachricht. Füg danach den kopierten Satz ein (Strg+V, am Mac ⌘+V) und schick ihn ab.">Mistral Vibe</option><option value="copy">Ein anderer: Text kopieren</option></select> <button type="button" class="explainer-tutor-on">Einschalten</button></span> <span class="explainer-tutor-plain"><a class="explainer-tutor-provider" href="https://claude.ai/new" rel="noopener" target="_blank">Mit Claude öffnen</a> <a class="explainer-tutor-provider" href="https://chatgpt.com/" rel="noopener" target="_blank">Mit ChatGPT öffnen</a> <a class="explainer-tutor-provider" href="https://chat.mistral.ai/chat" rel="noopener" target="_blank">Mit Mistral Vibe öffnen</a></span></p>
+<p class="explainer-tutor-hint" role="status" aria-live="polite" hidden></p>
+<p class="explainer-tutor-note">Du nutzt dein eigenes Konto beim Anbieter. Der Assistent ist kein Angebot von lernapps.net: lernapps liefert nur Inhalte und Aufgaben. Die Wahl gilt für alle Seiten, nur auf diesem Gerät.</p>
+<p><a class="explainer-tutor-guide" href="../../funktionen/datenflussdiagramm/tutor/">Ansehen, was dein Tutor zu dieser Seite bekommt</a></p>
+</details>
+<p class="explainer-tutor-bar" hidden><button type="button" class="explainer-tutor-go"></button></p>
+<p class="explainer-tutor-status" role="status" aria-live="polite"></p>
+<script type="application/json" class="explainer-tutor-prompt">{"start":"Lade ⟦base⟧funktionen/datenflussdiagramm/tutor/⟦query⟧ und sei mein Tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../","storage":"informatik-tabellen","page":{"id":"datenflussdiagramm","title":"Das Datenflussdiagramm","exercises":[{"id":"was-rechnet-neu","section":"einstieg","numbered":false},{"id":"pfeile-zaehlen","section":"uebung","numbered":true},{"id":"welche-pfeile","section":"uebung","numbered":false},{"id":"reihenfolge-rechnen","section":"uebung","numbered":false},{"id":"formel-zu-pfeilen","section":"uebung","numbered":false}],"sections":["einstieg","idee","uebung"]},"tutor":"funktionen/datenflussdiagramm/tutor/","markdown":"funktionen/datenflussdiagramm/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"Ich brauche Hilfe bei einer Lern-Einheit. Ich schreibe Dir gleich, worum es geht.","go":"Mit {name} lernen","done":"✓ Kopiert – jetzt in {name} einfügen","copy":"Text kopieren","copied":"Der Prompt ist kopiert. Füg ihn in den Chat deines KI-Assistenten ein.","failed":"Kopieren ging nicht. Versuch es noch einmal."}</script>
+</div>
+</div>
+
+<nav class="explainer-toc" aria-label="Auf dieser Seite"><p class="explainer-toc-title">Auf dieser Seite</p><ol><li><a href="#einstieg">Was rechnet alles neu?</a></li><li><a href="#idee">Kästen und Pfeile</a></li><li><a href="#uebung">Übung</a></li></ol></nav>
+<section class="explainer-section">
+<h2 id="einstieg">Was rechnet alles neu?</h2>
+<div class="explainer-block" data-block="einstieg/1" data-block-id="6bd69e70" data-block-type="text" data-block-order="1">
+<div class="block-text"><p>Du kannst Formeln mit Zellbezügen schreiben. Auf dieser Seite zeichnest du, wie die Daten von Zelle zu Zelle fließen.</p>
+<p><strong>Frau Berg:</strong> Der Waffelpreis steigt auf 3 €.</p>
+<p><strong>Mia:</strong> Dann ändere ich B2. Aber welche Zellen rechnen danach alle neu?</p></div>
+</div>
+<div class="explainer-block" data-block="einstieg/2" data-block-id="f71689e2" data-block-type="multiple-choice" data-block-order="2">
+<div class="explainer-exercise explainer-question" id="was-rechnet-neu">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="question" id="frage-was-rechnet-neu" data-id="was-rechnet-neu" data-type="multiple-choice">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">In D2 steht =B2*C2, in D3 =B3*C3 und in D4 =D2+D3. Mia ändert den Preis in B2. Welche Zellen zeigen danach einen neuen Wert? Wähle alle passenden.</legend>
+<label class="question-option"><input type="checkbox" name="frage-was-rechnet-neu" value="0"> <span>D2</span></label>
+<label class="question-option"><input type="checkbox" name="frage-was-rechnet-neu" value="1"> <span>D4</span></label>
+<label class="question-option"><input type="checkbox" name="frage-was-rechnet-neu" value="2"> <span>D3</span></label>
+<label class="question-option"><input type="checkbox" name="frage-was-rechnet-neu" value="3"> <span>C2</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>D2</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>D2 liest aus B2. Es rechnet sofort neu.</p></li>
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>D4</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>D4 liest aus D2. Ändert sich D2, ändert sich auch D4.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>D3</strong></p><p>D3 liest nur aus B3 und C3, nicht aus B2.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>C2</strong></p><p>In C2 steht eine Zahl, keine Formel. Sie bleibt, wie sie ist.</p></li>
+</ul>
+<p class="question-explanation">Neu rechnen alle Zellen, die aus B2 lesen, und alle, die aus diesen lesen. So wandert die Änderung weiter.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>D2</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>D2 liest aus B2. Es rechnet sofort neu.</p></li>
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>D4</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>D4 liest aus D2. Ändert sich D2, ändert sich auch D4.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>D3</strong></p><p>D3 liest nur aus B3 und C3, nicht aus B2.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>C2</strong></p><p>In C2 steht eine Zahl, keine Formel. Sie bleibt, wie sie ist.</p></li>
+</ul>
+<p class="question-explanation">Neu rechnen alle Zellen, die aus B2 lesen, und alle, die aus diesen lesen. So wandert die Änderung weiter.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"was-rechnet-neu","text":"In D2 steht =B2*C2, in D3 =B3*C3 und in D4 =D2+D3. Mia ändert den Preis in B2. Welche Zellen zeigen danach einen neuen Wert? Wähle alle passenden.","explanation":"Neu rechnen alle Zellen, die aus B2 lesen, und alle, die aus diesen lesen. So wandert die Änderung weiter.","links":[],"type":"multiple-choice","options":[{"text":"D2","correct":true,"info":"D2 liest aus B2. Es rechnet sofort neu."},{"text":"D4","correct":true,"info":"D4 liest aus D2. Ändert sich D2, ändert sich auch D4."},{"text":"D3","correct":false,"info":"D3 liest nur aus B3 und C3, nicht aus B2."},{"text":"C2","correct":false,"info":"In C2 steht eine Zahl, keine Formel. Sie bleibt, wie sie ist."}]},"rendered":{}}</script>
+</div>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="idee">Kästen und Pfeile</h2>
+<div class="explainer-block" data-block="idee/1" data-block-id="132b49b3" data-block-type="definition" data-block-order="3">
+<dl class="explainer-definition"><dt><dfn id="begriff-datenflussdiagramm"><a href="../../glossar/#datenflussdiagramm">Datenflussdiagramm</a></dfn></dt><dd><p>Ein Bild, das zeigt, wie Daten fließen. Hier ist jede Zelle ein Kasten. Ein Pfeil führt von der Zelle, aus der eine Formel liest, zur Zelle mit der Formel.</p></dd></dl>
+</div>
+<div class="explainer-block" data-block="idee/2" data-block-id="9d1552ef" data-block-type="text" data-block-order="4">
+<div class="block-text"><p>Oben stehen die Zellen mit festen Werten, darunter die Formeln, ganz unten die Summe. Folge den Pfeilen von B2 aus. Du kommst zu D2 und dann zu D4. Genau diese Zellen rechnen neu.</p></div>
+</div>
+<div class="explainer-block" data-block="idee/3" data-block-id="e06fbad3" data-block-type="vue-component" data-block-order="5">
+<div class="explainer-component" data-component="Datenfluss">
+<div class="explainer-island" hidden><div class="datenfluss" data-v-a7d218db><!--[--><figure data-v-a7d218db><svg viewBox="-4 -4 342 238" style="max-width:427.5px;" role="img" aria-label="Datenfluss der Kasse, je Zelle ein Kasten: B2, C2 → D2; B3, C3 → D3; D2, D3 → D4" data-v-a7d218db><defs data-v-a7d218db><marker id="fluss-v-00" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto" data-v-a7d218db><path d="M0 0 L10 5 L0 10 z" class="spitze" data-v-a7d218db></path></marker></defs><!--[--><path d="M38 54 C38 69.5 124 69.5 124 85" class="linie" marker-end="url(#fluss-v-00)" data-v-a7d218db></path><path d="M124 54 C124 69.5 124 69.5 124 85" class="linie" marker-end="url(#fluss-v-00)" data-v-a7d218db></path><path d="M210 54 C210 69.5 210 69.5 210 85" class="linie" marker-end="url(#fluss-v-00)" data-v-a7d218db></path><path d="M296 54 C296 69.5 210 69.5 210 85" class="linie" marker-end="url(#fluss-v-00)" data-v-a7d218db></path><path d="M124 142 C124 157.5 167 157.5 167 173" class="linie" marker-end="url(#fluss-v-00)" data-v-a7d218db></path><path d="M210 142 C210 157.5 167 157.5 167 173" class="linie" marker-end="url(#fluss-v-00)" data-v-a7d218db></path><!--]--><!--[--><g class="kasten art-wert" data-v-a7d218db><rect x="0" y="0" width="76" height="54" rx="6" data-v-a7d218db></rect><text x="38" y="16" class="titel" data-v-a7d218db>B2</text><text x="38" y="31" class="klein" data-v-a7d218db>Preis Waffel</text><text x="38" y="46" class="klein" data-v-a7d218db>2,5</text></g><g class="kasten art-wert" data-v-a7d218db><rect x="86" y="0" width="76" height="54" rx="6" data-v-a7d218db></rect><text x="124" y="16" class="titel" data-v-a7d218db>C2</text><text x="124" y="31" class="klein" data-v-a7d218db>Waffeln</text><text x="124" y="46" class="klein" data-v-a7d218db>40</text></g><g class="kasten art-wert" data-v-a7d218db><rect x="172" y="0" width="76" height="54" rx="6" data-v-a7d218db></rect><text x="210" y="16" class="titel" data-v-a7d218db>B3</text><text x="210" y="31" class="klein" data-v-a7d218db>Preis Saft</text><text x="210" y="46" class="klein" data-v-a7d218db>1,5</text></g><g class="kasten art-wert" data-v-a7d218db><rect x="258" y="0" width="76" height="54" rx="6" data-v-a7d218db></rect><text x="296" y="16" class="titel" data-v-a7d218db>C3</text><text x="296" y="31" class="klein" data-v-a7d218db>Saft</text><text x="296" y="46" class="klein" data-v-a7d218db>62</text></g><g class="kasten art-formel" data-v-a7d218db><rect x="86" y="88" width="76" height="54" rx="6" data-v-a7d218db></rect><text x="124" y="104" class="titel" data-v-a7d218db>D2</text><text x="124" y="119" class="klein" data-v-a7d218db>Waffeln €</text><text x="124" y="134" class="klein" data-v-a7d218db>=B2*C2</text></g><g class="kasten art-formel" data-v-a7d218db><rect x="172" y="88" width="76" height="54" rx="6" data-v-a7d218db></rect><text x="210" y="104" class="titel" data-v-a7d218db>D3</text><text x="210" y="119" class="klein" data-v-a7d218db>Saft €</text><text x="210" y="134" class="klein" data-v-a7d218db>=B3*C3</text></g><g class="kasten art-formel" data-v-a7d218db><rect x="129" y="176" width="76" height="54" rx="6" data-v-a7d218db></rect><text x="167" y="192" class="titel" data-v-a7d218db>D4</text><text x="167" y="207" class="klein" data-v-a7d218db>zusammen</text><text x="167" y="222" class="klein" data-v-a7d218db>=D2+D3</text></g><!--]--></svg><figcaption data-v-a7d218db>Datenfluss der Kasse, je Zelle ein Kasten</figcaption></figure><!--]--></div></div>
+<div class="explainer-nojs"><p>Ein Datenflussdiagramm mit sieben Kästen. Oben: B2 (Preis Waffel 2,5), C2 (Waffeln 40), B3 (Preis Saft 1,5), C3 (Saft 62). Darunter: D2 =B2*C2 und D3 =B3*C3. Ganz unten: D4 =D2+D3.</p>
+<p>Die Pfeile: B2 und C2 → D2. B3 und C3 → D3. D2 und D3 → D4.</p></div>
+<script type="application/json" class="explainer-component-props">{"sprache":"de","name":"Datenfluss der Kasse, je Zelle ein Kasten","namen":[{"z":"B2","text":"Preis Waffel"},{"z":"C2","text":"Waffeln"},{"z":"B3","text":"Preis Saft"},{"z":"C3","text":"Saft"},{"z":"D2","text":"Waffeln €"},{"z":"D3","text":"Saft €"},{"z":"D4","text":"zusammen"}],"zellen":[{"z":"B2","w":2.5},{"z":"C2","w":40},{"z":"B3","w":1.5},{"z":"C3","w":62},{"z":"D2","f":"=B2*C2"},{"z":"D3","f":"=B3*C3"},{"z":"D4","f":"=D2+D3"}]}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="idee/4" data-block-id="75da351d" data-block-type="text" data-block-order="6">
+<div class="block-text"><p>Ein Pfeil sagt nicht, was zuerst passiert ist. Er sagt: Hier fließen Daten hin. Die Pfeilspitze zeigt immer auf die Zelle, die rechnet.</p>
+<p>So zeichnest du das Diagramm: Schreib für jede Zelle einen Kasten. Lies jede Formel und zieh von jeder Zelle darin einen Pfeil zur Formelzelle. Feste Zahlen in der Formel bekommen keinen Pfeil.</p></div>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="uebung">Übung</h2>
+<div class="explainer-block" data-block="uebung/1" data-block-id="dcf495db" data-block-type="generated" data-block-order="7">
+<div class="explainer-exercise explainer-generated" id="pfeile-zaehlen">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="explainer-live" hidden></div>
+<p class="explainer-worked-intro">Drei Beispielaufgaben, jede mit ihrer Lösung:</p>
+<ol class="explainer-worked"><li class="explainer-worked-task"><p class="explainer-task-number">Aufgabe Nr. 1</p><p class="explainer-task">Eine Zelle enthält die Formel =D4*B7. Wie viele Pfeile führen im Datenflussdiagramm in diese Zelle?</p><details class="explainer-hint"><summary>Tipp</summary><p>Zähl die verschiedenen Zellen, aus denen die Formel liest.</p></details><details class="explainer-solution"><summary>Lösung</summary><p><strong>Richtige Antwort:</strong> 2</p></details></li>
+<li class="explainer-worked-task"><p class="explainer-task-number">Aufgabe Nr. 2</p><p class="explainer-task">Eine Zelle enthält die Formel =D2-D3+D2. Wie viele Pfeile führen im Datenflussdiagramm in diese Zelle?</p><details class="explainer-hint"><summary>Tipp</summary><p>Zähl die verschiedenen Zellen, aus denen die Formel liest.</p></details><details class="explainer-solution"><summary>Lösung</summary><p><strong>Richtige Antwort:</strong> 2</p></details></li>
+<li class="explainer-worked-task"><p class="explainer-task-number">Aufgabe Nr. 3</p><p class="explainer-task">Eine Zelle enthält die Formel =B2*B2. Wie viele Pfeile führen im Datenflussdiagramm in diese Zelle?</p><details class="explainer-hint"><summary>Tipp</summary><p>Zähl die verschiedenen Zellen, aus denen die Formel liest.</p></details><details class="explainer-solution"><summary>Lösung</summary><p><strong>Richtige Antwort:</strong> 1</p></details></li></ol>
+<script type="application/json" class="explainer-exercise-data">{"kind":"generated","lang":"de","spec":{"type":"generated","id":"pfeile-zaehlen","given":{"e":{"pick":1,"from":{"data":"datenfluesse"}}},"task":{"text":{"de":"Eine Zelle enthält die Formel {{e.formel}}. Wie viele Pfeile führen im Datenflussdiagramm in diese Zelle?","en":"A cell holds the formula {{e.formel}}. How many arrows lead into this cell in the data flow diagram?"}},"answer":{"value":"e.pfeile","compare":{"number":{"format":"integer"}}},"mistakes":[{"value":"e.falsch","message":{"de":"{{e.warum}}","en":"{{e.warum}}"}}],"hint":{"de":"Zähl die verschiedenen Zellen, aus denen die Formel liest.","en":"Count the different cells the formula reads from."}},"templates":{"de":{"task":"Eine Zelle enthält die Formel ⟦e.formel⟧. Wie viele Pfeile führen im Datenflussdiagramm in diese Zelle?","steps":[],"hint":"Zähl die verschiedenen Zellen, aus denen die Formel liest.","messages":["⟦e.warum⟧"]}},"data":{"datenfluesse":[{"formel":{"de":"=B2*C2","en":"=B2*C2"},"pfeile":2,"falsch":3,"warum":{"de":"Zähl nur die Zellen, aus denen die Formel liest. Die Formelzelle selbst ist das Ziel, nicht die Quelle.","en":"Only count the cells the formula reads from. The formula cell itself is the target, not a source."}},{"formel":{"de":"=D2+D3+D4","en":"=D2+D3+D4"},"pfeile":3,"falsch":4,"warum":{"de":"Zähl nur die Zellen, aus denen die Formel liest. Die Formelzelle selbst ist das Ziel, nicht die Quelle.","en":"Only count the cells the formula reads from. The formula cell itself is the target, not a source."}},{"formel":{"de":"=B2*B2","en":"=B2*B2"},"pfeile":1,"falsch":2,"warum":{"de":"B2 steht zweimal in der Formel, aber es ist nur eine Zelle. Aus einer Zelle kommt ein Pfeil.","en":"B2 appears twice in the formula, but it is only one cell. One cell gives one arrow."}},{"formel":{"de":"=(B3+C3)*B3","en":"=(B3+C3)*B3"},"pfeile":2,"falsch":3,"warum":{"de":"B3 steht zweimal in der Formel, aber es ist nur eine Zelle. Aus einer Zelle kommt ein Pfeil.","en":"B3 appears twice in the formula, but it is only one cell. One cell gives one arrow."}},{"formel":{"de":"=D4*B7","en":"=D4*B7"},"pfeile":2,"falsch":3,"warum":{"de":"Zähl nur die Zellen, aus denen die Formel liest. Die Formelzelle selbst ist das Ziel, nicht die Quelle.","en":"Only count the cells the formula reads from. The formula cell itself is the target, not a source."}},{"formel":{"de":"=C2*2,5","en":"=C2*2.5"},"pfeile":1,"falsch":2,"warum":{"de":"2,5 ist eine feste Zahl, keine Zelle. Pfeile kommen nur aus Zellen.","en":"2.5 is a fixed number, not a cell. Arrows only come from cells."}},{"formel":{"de":"=D2-D3+D2","en":"=D2-D3+D2"},"pfeile":2,"falsch":3,"warum":{"de":"D2 steht zweimal in der Formel, aber es ist nur eine Zelle. Aus einer Zelle kommt ein Pfeil.","en":"D2 appears twice in the formula, but it is only one cell. One cell gives one arrow."}}]},"seeds":[1,2,3,4,5,10,14],"texts":{"newTask":"Neue Aufgabe","practice":"Übe selbst, mit immer neuen Aufgaben:","hint":"Tipp","solution":"Lösung","taskNumber":"Aufgabe Nr. {n}"}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/2" data-block-id="7ea988f3" data-block-type="multiple-choice" data-block-order="8">
+<div class="explainer-exercise explainer-question" id="welche-pfeile">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="question" id="frage-welche-pfeile" data-id="welche-pfeile" data-type="multiple-choice">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Selin schreibt in E4 die Formel =D4*B7 für den Anteil der Schülervertretung. Welche Pfeile kommen dafür ins Datenflussdiagramm? Wähle alle passenden.</legend>
+<label class="question-option"><input type="checkbox" name="frage-welche-pfeile" value="0"> <span>D4 → E4</span></label>
+<label class="question-option"><input type="checkbox" name="frage-welche-pfeile" value="1"> <span>B7 → E4</span></label>
+<label class="question-option"><input type="checkbox" name="frage-welche-pfeile" value="2"> <span>E4 → D4</span></label>
+<label class="question-option"><input type="checkbox" name="frage-welche-pfeile" value="3"> <span>D2 → E4</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>D4 → E4</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>E4 liest aus D4. Der Pfeil führt von D4 zu E4.</p></li>
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>B7 → E4</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>E4 liest auch aus B7. Auch hier führt ein Pfeil zu E4.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>E4 → D4</strong></p><p>Die Richtung stimmt nicht. Die Spitze zeigt auf die Zelle, die rechnet, also auf E4.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>D2 → E4</strong></p><p>E4 liest nicht selbst aus D2. Die Daten von D2 kommen über D4 an, dafür gibt es schon den Pfeil D2 → D4.</p></li>
+</ul>
+<p class="question-explanation">Ein Pfeil führt nur von den Zellen, die direkt in der Formel stehen, zur Formelzelle.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>D4 → E4</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>E4 liest aus D4. Der Pfeil führt von D4 zu E4.</p></li>
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>B7 → E4</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>E4 liest auch aus B7. Auch hier führt ein Pfeil zu E4.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>E4 → D4</strong></p><p>Die Richtung stimmt nicht. Die Spitze zeigt auf die Zelle, die rechnet, also auf E4.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>D2 → E4</strong></p><p>E4 liest nicht selbst aus D2. Die Daten von D2 kommen über D4 an, dafür gibt es schon den Pfeil D2 → D4.</p></li>
+</ul>
+<p class="question-explanation">Ein Pfeil führt nur von den Zellen, die direkt in der Formel stehen, zur Formelzelle.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"welche-pfeile","text":"Selin schreibt in E4 die Formel =D4*B7 für den Anteil der Schülervertretung. Welche Pfeile kommen dafür ins Datenflussdiagramm? Wähle alle passenden.","explanation":"Ein Pfeil führt nur von den Zellen, die direkt in der Formel stehen, zur Formelzelle.","links":[],"type":"multiple-choice","options":[{"text":"D4 → E4","correct":true,"info":"E4 liest aus D4. Der Pfeil führt von D4 zu E4."},{"text":"B7 → E4","correct":true,"info":"E4 liest auch aus B7. Auch hier führt ein Pfeil zu E4."},{"text":"E4 → D4","correct":false,"info":"Die Richtung stimmt nicht. Die Spitze zeigt auf die Zelle, die rechnet, also auf E4."},{"text":"D2 → E4","correct":false,"info":"E4 liest nicht selbst aus D2. Die Daten von D2 kommen über D4 an, dafür gibt es schon den Pfeil D2 → D4."}]},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/3" data-block-id="12c818f1" data-block-type="ordering" data-block-order="9">
+<div class="explainer-exercise explainer-question" id="reihenfolge-rechnen">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="question" id="frage-reihenfolge-rechnen" data-id="reihenfolge-rechnen" data-type="ordering">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Jona ändert C2. In D2 steht =B2*C2, in D4 =D2+D3, in E4 =D4*B7. In welcher Reihenfolge ändern sich die Werte? Ordne von zuerst bis zuletzt.</legend>
+<p class="question-hint">Gib jedem Eintrag seinen Platz: 1 für den ersten.</p>
+<ul class="question-pairs">
+<li><label><span>D4</span> <select name="frage-reihenfolge-rechnen-2" data-item="2"><option value="">bitte wählen</option><option value="0">Platz 1</option><option value="1">Platz 2</option><option value="2">Platz 3</option><option value="3">Platz 4</option></select></label></li>
+<li><label><span>D2</span> <select name="frage-reihenfolge-rechnen-1" data-item="1"><option value="">bitte wählen</option><option value="0">Platz 1</option><option value="1">Platz 2</option><option value="2">Platz 3</option><option value="3">Platz 4</option></select></label></li>
+<li><label><span>C2 (Jona tippt die neue Zahl)</span> <select name="frage-reihenfolge-rechnen-0" data-item="0"><option value="">bitte wählen</option><option value="0">Platz 1</option><option value="1">Platz 2</option><option value="2">Platz 3</option><option value="3">Platz 4</option></select></label></li>
+<li><label><span>E4</span> <select name="frage-reihenfolge-rechnen-3" data-item="3"><option value="">bitte wählen</option><option value="0">Platz 1</option><option value="1">Platz 2</option><option value="2">Platz 3</option><option value="3">Platz 4</option></select></label></li>
+</ul>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<p><strong>Richtige Antwort:</strong> 1. C2 (Jona tippt die neue Zahl), 2. D2, 3. D4, 4. E4</p>
+<p class="question-explanation">Jede Formel braucht erst die Werte, aus denen sie liest. Folge den Pfeilen: C2 → D2 → D4 → E4.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<p><strong>Richtige Antwort:</strong> 1. C2 (Jona tippt die neue Zahl), 2. D2, 3. D4, 4. E4</p>
+<p class="question-explanation">Jede Formel braucht erst die Werte, aus denen sie liest. Folge den Pfeilen: C2 → D2 → D4 → E4.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"reihenfolge-rechnen","text":"Jona ändert C2. In D2 steht =B2*C2, in D4 =D2+D3, in E4 =D4*B7. In welcher Reihenfolge ändern sich die Werte? Ordne von zuerst bis zuletzt.","explanation":"Jede Formel braucht erst die Werte, aus denen sie liest. Folge den Pfeilen: C2 → D2 → D4 → E4.","links":[],"type":"ordering","items":["C2 (Jona tippt die neue Zahl)","D2","D4","E4"]},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/4" data-block-id="fc97ece3" data-block-type="matching" data-block-order="10">
+<div class="explainer-exercise explainer-question" id="formel-zu-pfeilen">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="question" id="frage-formel-zu-pfeilen" data-id="formel-zu-pfeilen" data-type="matching">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Welche Pfeile führen in die Zelle mit dieser Formel?</legend>
+<p class="question-hint">Wähle zu jedem Eintrag das Passende.</p>
+<ul class="question-pairs">
+<li><label><span>=B2*C2</span> <select name="frage-formel-zu-pfeilen-0" data-left="0"><option value="">bitte wählen</option><option value="1">Pfeile aus D2 und D3</option><option value="2">Pfeile aus D4 und B7</option><option value="3">Pfeile aus D4 und E4</option><option value="0">Pfeile aus B2 und C2</option></select></label></li>
+<li><label><span>=D2+D3</span> <select name="frage-formel-zu-pfeilen-1" data-left="1"><option value="">bitte wählen</option><option value="1">Pfeile aus D2 und D3</option><option value="2">Pfeile aus D4 und B7</option><option value="3">Pfeile aus D4 und E4</option><option value="0">Pfeile aus B2 und C2</option></select></label></li>
+<li><label><span>=D4*B7</span> <select name="frage-formel-zu-pfeilen-2" data-left="2"><option value="">bitte wählen</option><option value="1">Pfeile aus D2 und D3</option><option value="2">Pfeile aus D4 und B7</option><option value="3">Pfeile aus D4 und E4</option><option value="0">Pfeile aus B2 und C2</option></select></label></li>
+</ul>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<p><strong>Richtige Antwort:</strong> =B2*C2 – Pfeile aus B2 und C2; =D2+D3 – Pfeile aus D2 und D3; =D4*B7 – Pfeile aus D4 und B7</p>
+<p class="question-explanation">In jede Formelzelle führt ein Pfeil aus jeder Zelle, die in ihrer Formel steht.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<p><strong>Richtige Antwort:</strong> =B2*C2 – Pfeile aus B2 und C2; =D2+D3 – Pfeile aus D2 und D3; =D4*B7 – Pfeile aus D4 und B7</p>
+<p class="question-explanation">In jede Formelzelle führt ein Pfeil aus jeder Zelle, die in ihrer Formel steht.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"formel-zu-pfeilen","text":"Welche Pfeile führen in die Zelle mit dieser Formel?","explanation":"In jede Formelzelle führt ein Pfeil aus jeder Zelle, die in ihrer Formel steht.","links":[],"type":"matching","pairs":[{"left":"=B2*C2","right":"Pfeile aus B2 und C2"},{"left":"=D2+D3","right":"Pfeile aus D2 und D3"},{"left":"=D4*B7","right":"Pfeile aus D4 und B7"}],"distractors":["Pfeile aus D4 und E4"]},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/5" data-block-id="0ed28755" data-block-type="text" data-block-order="11">
+<div class="block-text"><p><strong>Selin:</strong> Für die Summe aller Stände wird meine Formel lang: =D2+D3+D4+D5.</p>
+<p><strong>Frau Berg:</strong> Dafür gibt es Funktionen. Und ich will sofort sehen, ob wir die 300 € geschafft haben.</p></div>
+</div>
+</section>
+<p class="explainer-feedback-invite" hidden><span>Fehler gefunden oder eine Idee für diese App?</span> <button type="button" class="explainer-feedback-switch">Feedback zu „Rechnen mit Tabellen“ geben</button></p>
+</main>
+<template class="explainer-feedback-template">
+<aside class="explainer-feedback" aria-labelledby="feedback-titel" hidden>
+<div class="explainer-feedback-head">
+<h2 id="feedback-titel">Feedback</h2>
+<button type="button" class="explainer-feedback-help-open" aria-expanded="false" aria-controls="feedback-hilfe">Hilfe</button>
+<button type="button" class="explainer-feedback-collapse" aria-expanded="true" aria-controls="feedback-inhalt" aria-label="Leiste einklappen" title="Leiste einklappen"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>
+</div>
+<button type="button" class="explainer-feedback-expand" hidden><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg><span>Feedback-Leiste ausklappen</span></button>
+<div class="explainer-feedback-body" id="feedback-inhalt">
+<section class="explainer-feedback-help" id="feedback-hilfe" aria-labelledby="feedback-hilfe-titel" hidden>
+<h3 id="feedback-hilfe-titel">So gibst du Feedback</h3>
+<ol><li>Geh die Seiten durch. Bei jedem Absatz, jeder Abbildung und jeder Aufgabe erscheint „Notiz“.</li><li>Markierst du vorher Text im Block, steht er als Zitat in der Notiz.</li><li>Bist du fertig, wähl „Issue auf GitHub öffnen“. Die App kopiert dabei deine Notizen, und du fügst sie im Issue ein. Dafür brauchst du ein GitHub-Konto.</li></ol>
+<p class="explainer-feedback-privacy">Deine Notizen bleiben nur in diesem Browser, auf diesem Gerät. Die App sendet nichts. Wenn du die Browserdaten löschst, sind die Notizen weg.</p>
+<p><button type="button" class="explainer-feedback-help-done">Verstanden</button></p>
+</section>
+<form class="explainer-feedback-form" hidden>
+<p class="explainer-feedback-new">Neue Notiz zu</p>
+<p class="explainer-feedback-where"></p>
+<blockquote class="explainer-feedback-quote" hidden></blockquote>
+<label for="feedback-text">Deine Notiz</label>
+<textarea id="feedback-text" class="explainer-feedback-text" rows="5" required></textarea>
+<p class="explainer-feedback-buttons"><button type="submit" class="explainer-feedback-save">Speichern</button> <button type="button" class="explainer-feedback-cancel">Abbrechen</button></p>
+</form>
+<p class="explainer-feedback-status" role="status" aria-live="polite"></p>
+<section class="explainer-feedback-notes" aria-labelledby="feedback-notizen">
+<h3 id="feedback-notizen" class="explainer-feedback-count"></h3>
+<p class="explainer-feedback-actions"><button type="button" class="explainer-feedback-copy">Kopieren</button> <a class="explainer-feedback-issue" href="#" target="_blank" rel="noopener">Issue auf GitHub öffnen</a></p>
+<textarea class="explainer-feedback-export" readonly rows="6" aria-label="Text zum Kopieren" hidden></textarea>
+<div class="explainer-feedback-list"></div>
+</section>
+</div>
+<div class="explainer-feedback-foot">
+<button type="button" class="explainer-feedback-delete-all">Alle löschen …</button>
+<span class="explainer-feedback-local">Nur in diesem Browser gespeichert</span>
+<button type="button" class="explainer-feedback-off">Beenden</button>
+</div>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-tabellen","app":"Rechnen mit Tabellen","root":"../../","repository":"lernapps/informatik-tabellen","revision":"cea5cf6","page":{"title":"Das Datenflussdiagramm","order":6}}</script>
+</aside>
+</template>
+<nav class="explainer-pager" aria-label="Weiterblättern"><a rel="prev" href="../../formeln/bezuege/">Zurück: Formeln kopieren mit relativen und absoluten Bezügen</a><a rel="next" href="../../funktionen/funktionen-verschachteln/">Weiter: Funktionen nutzen und verschachteln</a></nav>
+<footer class="page-footer"><p>Eine Erklär-App auf lernapps.net · <a href="https://lernapps.net/imprint/">Impressum</a> · <a href="https://lernapps.net/privacy/">Datenschutz</a></p></footer>
+  </body>
+</html>

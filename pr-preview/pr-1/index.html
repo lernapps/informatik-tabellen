@@ -15,11 +15,19 @@
   </head>
   <body>
     <header class="page-header"><nav class="page-languages" aria-label="Sprache"><ul><li><a href="./" hreflang="de" lang="de" aria-current="page">Deutsch</a></li><li><a href="en/" hreflang="en" lang="en">English</a></li></ul></nav></header>
-<main class="explainer" id="inhalt-der-seite">
+<main class="explainer" id="inhalt-der-seite" data-task-start="first">
 <h1>Rechnen mit Tabellen</h1>
 <div class="explainer-intro"><p>Die Klasse 9b macht die Kasse des Schulfests. Selin baut dafür ein Rechenblatt, Jona zählt, Mia prüft nach. Du rechnest mit: erst mit Zahlen, Texten und Wahrheitswerten, dann mit Formeln und Bezügen, am Ende mit Funktionen und einem Datenflussdiagramm.</p></div>
-<nav class="explainer-contents" aria-labelledby="inhalt"><h2 id="inhalt">Inhalt</h2><ol class="explainer-pages"><li><a href="formeln/bezuege/">Formeln kopieren mit relativen und absoluten Bezügen</a> <span class="explainer-description">Beim Kopieren wandern Bezüge mit. Mit $ hältst du einen Bezug fest: absolut, relativ oder gemischt.</span></li></ol></nav>
+<template class="explainer-assessment-template">
+<section class="explainer-assessment-offer" aria-labelledby="selbsteinschaetzung" hidden data-key="self-assessment" data-storage="informatik-tabellen">
+<h2 id="selbsteinschaetzung">Was kannst du schon?</h2>
+<p>Freiwillig: Bevor du anfängst, kannst du 18 Aufgaben aus dieser App lösen. Am Ende siehst du für jede Seite, ob du sie dir genauer ansehen solltest.</p>
+<p><a class="explainer-assessment-link" href="einschaetzung/" data-last="Dein letztes Ergebnis ansehen">Selbsteinschätzung starten</a></p>
+</section>
+</template>
+<nav class="explainer-contents" aria-labelledby="inhalt"><h2 id="inhalt">Inhalt</h2><ol class="explainer-chapters"><li><a class="explainer-chapter-link" href="werte/">Zahlen, Texte, Wahrheitswerte</a><p>Die Kasse bekommt ein Rechenblatt. Jede Zelle hat einen Typ, und du rechnest, vergleichst und verknüpfst Bedingungen.</p><ol class="explainer-pages"><li><a href="werte/das-brauchst-du/">Das brauchst du hier</a> <span class="explainer-recap-note">(Wiederholung)</span> <span class="explainer-description">Kurz wiederholt: Daten im Zusammenhang deuten, an den Zetteln der Schulfest-Kasse.</span></li><li><a href="werte/datentypen/">Datentypen</a> <span class="explainer-description">Ganze Zahl, Kommazahl, Text und Wahrheitswert unterscheiden und für eine Angabe den passenden Typ wählen.</span></li><li><a href="werte/rechnen-und-vergleichen/">Rechnen und vergleichen</a> <span class="explainer-description">Mit Rechenzeichen rechnen, mit Vergleichszeichen vergleichen, und sehen, welchen Typ das Ergebnis hat.</span></li><li><a href="werte/logische-verknuepfungen/">Bedingungen verknüpfen mit UND, ODER und NICHT</a> <span class="explainer-description">Zwei Bedingungen mit UND oder ODER verknüpfen, eine mit NICHT umdrehen und den Wahrheitswert bestimmen.</span></li></ol></li><li><a class="explainer-chapter-link" href="formeln/">Formeln und Bezüge</a><p>Die Kasse bekommt Formeln. Beim Kopieren wandern Bezüge mit, ein Dollarzeichen hält sie fest.</p><ol class="explainer-pages"><li><a href="formeln/formeln/">Formeln mit Zellbezügen</a> <span class="explainer-description">Formeln mit Zellbezügen schreiben, damit das Blatt neu rechnet, wenn sich ein Wert ändert.</span></li><li><a href="formeln/bezuege/">Formeln kopieren mit relativen und absoluten Bezügen</a> <span class="explainer-description">Beim Kopieren wandern Bezüge mit. Mit $ hältst du einen Bezug fest: absolut, relativ oder gemischt.</span></li></ol></li><li><a class="explainer-chapter-link" href="funktionen/">Datenflüsse zeichnen und Funktionen verschachteln</a><p>Ein Datenflussdiagramm zeigt, welche Zelle aus welcher entsteht. Dann verschachtelst du WENN und SUMME, erst im Diagramm, dann im Blatt.</p><ol class="explainer-pages"><li><a href="funktionen/datenflussdiagramm/">Das Datenflussdiagramm</a> <span class="explainer-description">Aus den Formeln eines Rechenblatts ein Datenflussdiagramm zeichnen: ein Kasten je Zelle, Pfeile von der Quelle zum Ziel.</span></li><li><a href="funktionen/funktionen-verschachteln/">Funktionen nutzen und verschachteln</a> <span class="explainer-description">SUMME, MITTELWERT und WENN nutzen und ineinander verschachteln, erst im Datenflussdiagramm, dann im Rechenblatt.</span></li></ol></li></ol></nav>
 <p><a href="glossar/">Glossar</a></p>
+<p><a href="medien/">Medienübersicht</a></p>
 <section class="explainer-tutor-about" aria-labelledby="ki-tutor">
 <h2 id="ki-tutor">Mit einem KI-Tutor lernen</h2>
 <p>Ein KI-Tutor ist ein KI-Assistent deiner Wahl, der dich beim Lernen mit dieser App begleitet. Er erklärt dir den Stoff mit den Beispielen der Seiten, gibt dir Aufgaben aus der App und hilft dir, wenn du nicht weiterkommst. Gelöst wird in der App: Sie prüft deine Antworten.</p>
@@ -91,7 +99,7 @@
 <span class="explainer-feedback-local">Nur in diesem Browser gespeichert</span>
 <button type="button" class="explainer-feedback-off">Beenden</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-tabellen","app":"Rechnen mit Tabellen","root":"./","repository":"lernapps/informatik-tabellen","revision":"f61e6d9"}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-tabellen","app":"Rechnen mit Tabellen","root":"./","repository":"lernapps/informatik-tabellen","revision":"cea5cf6"}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>Eine Erklär-App auf lernapps.net · <a href="https://lernapps.net/imprint/">Impressum</a> · <a href="https://lernapps.net/privacy/">Datenschutz</a></p></footer>

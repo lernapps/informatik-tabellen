@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script type="module" crossorigin src="../../../assets/index-D9mjBk7h.js"></script>
+    <link rel="modulepreload" crossorigin href="../../../assets/tasks-C8F2Wlxx-cG9osHbD.js">
+    <link rel="stylesheet" crossorigin href="../../../assets/index-CtncCkFd.css">
+    <title>Calculating and comparing – Calculating with spreadsheets</title>
+    <meta name="description" content="Calculate with arithmetic operators, compare with comparison operators, and see which type the result has." />
+    <meta name="lernapps-archetype" content="explainer" />
+    <link rel="alternate" hreflang="de" href="../../../werte/rechnen-und-vergleichen/" />
+    <link rel="alternate" hreflang="en" href="../../../en/werte/rechnen-und-vergleichen/" />
+    <script type="module" crossorigin src="../../../assets/islands-BtKd8iD7.js"></script>
+    <meta name="robots" content="noindex" />
+  </head>
+  <body>
+    <header class="page-header"><nav class="page-languages" aria-label="Language"><ul><li><a href="../../../werte/rechnen-und-vergleichen/" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../../en/werte/rechnen-und-vergleichen/" hreflang="en" lang="en" aria-current="page">English</a></li></ul></nav></header>
+<nav class="explainer-breadcrumbs" aria-label="You are here"><ol><li><a href="../../../en/">Start</a></li><li><a href="../../../en/werte/">Numbers, text and Boolean values</a></li><li aria-current="page">Calculating and comparing</li></ol></nav>
+<main class="explainer" id="inhalt-der-seite" data-task-start="first">
+<div class="explainer-title-row">
+<h1>Calculating and comparing</h1>
+<div class="explainer-tutor explainer-tutor-page">
+<details class="explainer-tutor-off">
+<summary>Learn with an AI tutor</summary>
+<p>An AI tutor explains this page to you and helps you with the exercises. Choose your assistant:</p>
+<p class="explainer-tutor-actions"><span class="explainer-tutor-way" hidden><select class="explainer-tutor-select" aria-label="Assistant"><option value="Claude">Claude</option><option value="ChatGPT">ChatGPT</option><option value="Mistral Vibe" data-hint="Mistral Vibe does not load web pages when the link comes from a button. So we copy the sentence with the link for you. A click on “Learn with Mistral Vibe” opens Mistral Vibe with a short message. Then paste the copied sentence (Ctrl+V, ⌘+V on a Mac) and send it.">Mistral Vibe</option><option value="copy">Another one: copy the text</option></select> <button type="button" class="explainer-tutor-on">Switch on</button></span> <span class="explainer-tutor-plain"><a class="explainer-tutor-provider" href="https://claude.ai/new" rel="noopener" target="_blank">Open with Claude</a> <a class="explainer-tutor-provider" href="https://chatgpt.com/" rel="noopener" target="_blank">Open with ChatGPT</a> <a class="explainer-tutor-provider" href="https://chat.mistral.ai/chat" rel="noopener" target="_blank">Open with Mistral Vibe</a></span></p>
+<p class="explainer-tutor-hint" role="status" aria-live="polite" hidden></p>
+<p class="explainer-tutor-note">You use your own account with the provider. The assistant is not offered by lernapps.net: lernapps only provides the content and the exercises. The choice holds for all pages, on this device only.</p>
+<p><a class="explainer-tutor-guide" href="../../../en/werte/rechnen-und-vergleichen/tutor/">See what your tutor gets for this page</a></p>
+</details>
+<p class="explainer-tutor-bar" hidden><button type="button" class="explainer-tutor-go"></button></p>
+<p class="explainer-tutor-status" role="status" aria-live="polite"></p>
+<script type="application/json" class="explainer-tutor-prompt">{"start":"Load ⟦base⟧werte/rechnen-und-vergleichen/tutor/⟦query⟧ and be my tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../../en/","storage":"informatik-tabellen","page":{"id":"rechnen-und-vergleichen","title":"Calculating and comparing","exercises":[{"id":"punkt-vor-strich","section":"einstieg","numbered":false},{"id":"rechnen","section":"uebung","numbered":true},{"id":"ergebnistyp","section":"uebung","numbered":true},{"id":"vergleich-kasse","section":"uebung","numbered":false},{"id":"text-plus-zahl","section":"uebung","numbered":false}],"sections":["einstieg","idee","uebung"]},"tutor":"werte/rechnen-und-vergleichen/tutor/","markdown":"werte/rechnen-und-vergleichen/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"I need help with a learning unit. I will tell you in a moment what it is about.","go":"Learn with {name}","done":"✓ Copied – now paste it into {name}","copy":"Copy the text","copied":"The prompt is copied. Paste it into the chat of your AI assistant.","failed":"Copying did not work. Try again."}</script>
+</div>
+</div>
+
+<nav class="explainer-toc" aria-label="On this page"><p class="explainer-toc-title">On this page</p><ol><li><a href="#einstieg">Mia checks the sums</a></li><li><a href="#idee">Arithmetic and comparison operators</a></li><li><a href="#uebung">Practice</a></li></ol></nav>
+<section class="explainer-section">
+<h2 id="einstieg">Mia checks the sums</h2>
+<div class="explainer-block" data-block="einstieg/1" data-block-id="a9a7e6d4" data-block-type="text" data-block-order="1">
+<div class="block-text"><p>You now know the four data types. On this page you calculate with numbers and compare values. In the spreadsheet every calculation starts with =.</p>
+<p><strong>Mia:</strong> I&#39;m testing Selin&#39;s sheet and type =2+3*4. The sheet says 14. Shouldn&#39;t it be 20?</p>
+<p><strong>Jona:</strong> Work out in your head what comes first.</p></div>
+</div>
+<div class="explainer-block" data-block="einstieg/2" data-block-id="0a7534cc" data-block-type="number" data-block-order="2">
+<div class="explainer-exercise explainer-question" id="punkt-vor-strich">
+<p class="explainer-exercise-label">Exercise</p>
+<div class="question" id="frage-punkt-vor-strich" data-id="punkt-vor-strich" data-type="number">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">What does =2+3*4 give?</legend>
+<label class="question-number">Your answer <input type="text" inputmode="decimal" autocomplete="off" name="frage-punkt-vor-strich">  </label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<p><strong>Right answer:</strong> 14</p>
+<p class="question-explanation">* is the multiplication sign. First 3*4 = 12, then 2+12 = 14. With brackets, =(2+3)*4, you would get 20.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Check</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Solution</summary>
+<p><strong>Right answer:</strong> 14</p>
+<p class="question-explanation">* is the multiplication sign. First 3*4 = 12, then 2+12 = 14. With brackets, =(2+3)*4, you would get 20.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"en","question":{"id":"punkt-vor-strich","text":"What does =2+3*4 give?","explanation":"* is the multiplication sign. First 3*4 = 12, then 2+12 = 14. With brackets, =(2+3)*4, you would get 20.","links":[],"type":"number","answer":14,"tolerance":0,"mistakes":[{"answer":20,"message":"You worked from left to right. In the sheet, as in maths, multiplication comes before addition. First 3*4, then add 2."}]},"rendered":{}}</script>
+</div>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="idee">Arithmetic and comparison operators</h2>
+<div class="explainer-block" data-block="idee/1" data-block-id="15f18f17" data-block-type="definition" data-block-order="3">
+<dl class="explainer-definition"><dt><dfn id="begriff-operator"><a href="../../../en/glossar/#operator">operator</a></dfn></dt><dd><p>A sign that combines two values. Arithmetic operators calculate, comparison operators compare.</p></dd></dl>
+</div>
+<div class="explainer-block" data-block="idee/2" data-block-id="b76980c7" data-block-type="table" data-block-order="4">
+<div class="block-table" role="region" aria-label="The operators in the spreadsheet and what they give" tabindex="0"><table><caption>The operators in the spreadsheet and what they give</caption><thead><tr><th scope="col">Sign</th><th scope="col">Meaning</th><th scope="col">Result</th></tr></thead><tbody><tr><td>+ - * /</td><td>add, subtract, multiply, divide</td><td>number</td></tr><tr><td>= &lt;&gt;</td><td>equal to, not equal to</td><td>Boolean value</td></tr><tr><td>&lt; &gt;</td><td>less than, greater than</td><td>Boolean value</td></tr><tr><td>&lt;= &gt;=</td><td>less than or equal to, greater than or equal to</td><td>Boolean value</td></tr></tbody></table></div>
+</div>
+<div class="explainer-block" data-block="idee/3" data-block-id="18abe5c6" data-block-type="text" data-block-order="5">
+<div class="block-text"><p>A comparison does not give a number but TRUE or FALSE. Only the first = starts the formula. Every other = compares: =2.5*4=10 gives TRUE.</p>
+<p>Try it. Select a cell, type a calculation or a comparison and press Enter. Type =&quot;Waffle&quot;+2 too.</p></div>
+</div>
+<div class="explainer-block" data-block="idee/4" data-block-id="1115878c" data-block-type="vue-component" data-block-order="6">
+<div class="explainer-component" data-component="Rechenblatt">
+<div class="explainer-island" hidden><div class="rechenblatt" data-v-3decbecb><div class="gitter" data-v-3decbecb data-v-675bc33e><table aria-label="Spreadsheet to try things out" style="min-width:10.4rem;" data-v-675bc33e><thead data-v-675bc33e><tr data-v-675bc33e><th aria-hidden="true" data-v-675bc33e></th><!--[--><th scope="col" data-v-675bc33e>A</th><th scope="col" data-v-675bc33e>B</th><!--]--></tr></thead><tbody data-v-675bc33e><!--[--><tr data-v-675bc33e><th scope="row" data-v-675bc33e>1</th><!--[--><td data-v-675bc33e><button type="button" data-z="A1" class="zelle art-ganz gewaehlt" tabindex="0" aria-pressed="true" data-v-675bc33e><span class="symbol" aria-hidden="true" data-v-675bc33e>#</span><span class="wert" data-v-675bc33e>14</span><span class="nur-vorlesen" data-v-675bc33e>– A1, number (whole number), formula =2+3*4</span></button></td><td data-v-675bc33e><button type="button" data-z="B1" class="zelle art-ganz" tabindex="-1" aria-pressed="false" data-v-675bc33e><span class="symbol" aria-hidden="true" data-v-675bc33e>#</span><span class="wert" data-v-675bc33e>20</span><span class="nur-vorlesen" data-v-675bc33e>– B1, number (whole number), formula =(2+3)*4</span></button></td><!--]--></tr><tr data-v-675bc33e><th scope="row" data-v-675bc33e>2</th><!--[--><td data-v-675bc33e><button type="button" data-z="A2" class="zelle art-bool" tabindex="-1" aria-pressed="false" data-v-675bc33e><span class="symbol" aria-hidden="true" data-v-675bc33e>✓</span><span class="wert" data-v-675bc33e>TRUE</span><span class="nur-vorlesen" data-v-675bc33e>– A2, Boolean value, formula =2.5*4=10</span></button></td><td data-v-675bc33e><button type="button" data-z="B2" class="zelle art-bool" tabindex="-1" aria-pressed="false" data-v-675bc33e><span class="symbol" aria-hidden="true" data-v-675bc33e>✗</span><span class="wert" data-v-675bc33e>FALSE</span><span class="nur-vorlesen" data-v-675bc33e>– B2, Boolean value, formula =40&gt;62</span></button></td><!--]--></tr><!--]--></tbody></table><ul class="legende" data-v-675bc33e><!--[--><li class="art-ganz" data-v-675bc33e><span class="symbol-legende" aria-hidden="true" data-v-675bc33e>#</span> number</li><li class="art-text" data-v-675bc33e><span class="symbol-legende" aria-hidden="true" data-v-675bc33e>Abc</span> text</li><li class="art-bool" data-v-675bc33e><span class="symbol-legende" aria-hidden="true" data-v-675bc33e>✓ ✗</span> Boolean value</li><li class="art-fehler" data-v-675bc33e><span class="symbol-legende" aria-hidden="true" data-v-675bc33e>!</span> error value</li><li class="art-neu" data-v-675bc33e><span class="symbol-legende" aria-hidden="true" data-v-675bc33e></span> just worked out again</li><!--]--></ul><!----></div><div class="leiste" data-v-3decbecb><label class="feld" data-v-3decbecb><span data-v-3decbecb>Contents of A1:</span><input value="=2+3*4" type="text" spellcheck="false" autocomplete="off" data-v-3decbecb></label><p aria-live="polite" data-v-3decbecb>A1 shows 14. Type: number (whole number). <!----></p><!----></div><!----></div></div>
+<div class="explainer-nojs"><p>A spreadsheet with four formulas: A1 =2+3*4 gives 14 (number). B1 =(2+3)*4 gives 20 (number). A2 =2.5*4=10 gives TRUE (Boolean value). B2 =40&gt;62 gives FALSE (Boolean value).</p>
+<p>With JavaScript you can change the formulas and type your own.</p></div>
+<script type="application/json" class="explainer-component-props">{"sprache":"en","name":"Spreadsheet to try things out","start":"A1","bearbeiten":true,"zellen":[{"z":"A1","f":"=2+3*4"},{"z":"B1","f":"=(2+3)*4"},{"z":"A2","f":"=2.5*4=10"},{"z":"B2","f":"=40>62"}],"texte":[{"id":"typ-ganz","text":"number (whole number)"},{"id":"typ-komma","text":"number (decimal number)"},{"id":"typ-text","text":"text"},{"id":"typ-bool","text":"Boolean value"},{"id":"typ-fehler","text":"error value"},{"id":"typ-leer","text":"empty"},{"id":"zelle","text":"– {z}, {typ}"},{"id":"zelle-formel","text":"– {z}, {typ}, formula {f}"},{"id":"inhalt","text":"Contents of {z}:"},{"id":"ergebnis","text":"{z} shows {wert}. Type: {typ}."},{"id":"pfeile","text":"The arrows show which cells {z} reads from."},{"id":"pfeile-fest","text":"The arrows show which cells {z} reads from. The dashed arrow with $ belongs to a reference that stays fixed when you copy."},{"id":"legende-zahl","text":"number"},{"id":"legende-text","text":"text"},{"id":"legende-bool","text":"Boolean value"},{"id":"legende-fehler","text":"error value"},{"id":"legende-neu","text":"just worked out again"},{"id":"kopieren","text":"Copy the formula from {von} to {bis}"},{"id":"zuruecksetzen","text":"Reset"},{"id":"blatt","text":"Spreadsheet of the till"},{"id":"wird-kopiert","text":"Your formula in {z} is copied to {von} to {bis}."},{"id":"formel-fuer","text":"Formula for {z}:"},{"id":"deine-formel","text":"your formula"},{"id":"kopiert","text":"Copied to {von} to {bis}."},{"id":"lesen-kein-gleich","text":"A formula starts with =. Without = the sheet takes what you typed as text."},{"id":"lesen-leer","text":"The calculation after the = is missing."},{"id":"lesen-zeichen","text":"The sheet cannot read “{info}”. Write decimal numbers with a point (2.5) and references like B2 or $B$8."},{"id":"lesen-klammer-zu","text":"A bracket is not closed. Count the brackets."},{"id":"lesen-klammer-auf","text":"A bracket is closed that was never opened."},{"id":"lesen-erwartet-wert","text":"After an operator there has to be a value or a reference."},{"id":"lesen-zu-viel","text":"An operator is missing between two values, for example *."},{"id":"lesen-argumente","text":"The function {info} has too many or too few arguments."},{"id":"lesen-trenner","text":"Separate the arguments of a function with {sep}."},{"id":"lesen-text-offen","text":"A text in quotation marks is not closed."},{"id":"fehler-text-rechnen","text":"{code}: “{info}” is text. The sheet cannot do sums with text. Use a cell with a number."},{"id":"fehler-wahr-rechnen","text":"{code}: TRUE and FALSE are Boolean values. Our sheet does not do sums with them."},{"id":"fehler-vergleich-typen","text":"{code}: you are comparing values of different types, for example text with a number."},{"id":"fehler-bedingung","text":"{code}: the condition has to give TRUE or FALSE, for example D6>=300."},{"id":"fehler-logik-argument","text":"{code}: AND, OR and NOT need conditions that give TRUE or FALSE."},{"id":"fehler-text-argument","text":"{code}: this function needs numbers, but one argument is text."},{"id":"fehler-div0","text":"{code}: you are dividing by 0. That is not possible."},{"id":"fehler-mittelwert-leer","text":"{code}: there is no number in the range. Without numbers there is no average."},{"id":"fehler-name-unbekannt","text":"{code}: the sheet does not know “{info}”. Check how the function or the reference is written."},{"id":"fehler-name-sprache","text":"{code}: in English this function is called {info}."},{"id":"fehler-bezug-ausserhalb","text":"{code}: when copying, a reference slid off the sheet."},{"id":"fehler-zirkel","text":"{code}: the formula reads from its own cell. That way the calculation never ends."},{"id":"ohne-bezug","text":"Your formula only uses fixed numbers. If a value in the sheet changes, it is wrong. Use cell references like B2."},{"id":"nur-diese-zahlen","text":"Your formula is right for these numbers, but not when the numbers change. Is there a fixed number in it where a reference should be?"},{"id":"dollar-fehlt","text":"Your formula is right in the first cell. But when it is copied, {ref} moves too. This reference has to stay fixed."},{"id":"dollar-zu-viel","text":"Your formula is right in the first cell. But when it is copied, a reference stays fixed that has to move. Look at where you put $."},{"id":"kopie-falsch","text":"Your formula is right in the first cell, but not in the copied cells. Choose a copied cell and follow the arrows."},{"id":"zahl-statt-bezug","text":"Your formula has a fixed number in it. Is that value already in a cell? Then use a reference to that cell."},{"id":"text-anders","text":"Your formula gives a different text from the one asked for. Check the condition and the order: first the text for TRUE, then the one for FALSE, both exactly as in the task."},{"id":"andere-zellen","text":"Your formula reads from {zellen}. Does that fit the task?"}]}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="idee/5" data-block-id="bc6c03c3" data-block-type="text" data-block-order="7">
+<div class="block-text"><p>=&quot;Waffle&quot;+2 gives the error value #VALUE!, because you cannot do sums with text. Most spreadsheet programs quietly turn text that looks like a number into a number: =&quot;3&quot;+2 gives 5 there. =&quot;Hello&quot;+2 gives #VALUE! there too. Our sheet deliberately does not turn it into a number, so that you can still see the type.</p></div>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="uebung">Practice</h2>
+<div class="explainer-block" data-block="uebung/1" data-block-id="a3ff625f" data-block-type="generated" data-block-order="8">
+<div class="explainer-exercise explainer-generated" id="rechnen">
+<p class="explainer-exercise-label">Exercise</p>
+<div class="explainer-live" hidden></div>
+<p class="explainer-worked-intro">Three worked tasks, each with its solution:</p>
+<ol class="explainer-worked"><li class="explainer-worked-task"><p class="explainer-task-number">Task no. 1</p><p class="explainer-task">What does the formula =4+5*8 give?</p><details class="explainer-hint"><summary>Hint</summary><p>Multiplying and dividing come before adding and subtracting.</p></details><details class="explainer-solution"><summary>Solution</summary><ol class="explainer-steps"><li>First 5*8, then add 4: that gives 44.</li></ol><p><strong>Right answer:</strong> 44</p></details></li>
+<li class="explainer-worked-task"><p class="explainer-task-number">Task no. 2</p><p class="explainer-task">What does the formula =16+4*6 give?</p><details class="explainer-hint"><summary>Hint</summary><p>Multiplying and dividing come before adding and subtracting.</p></details><details class="explainer-solution"><summary>Solution</summary><ol class="explainer-steps"><li>First 4*6, then add 16: that gives 40.</li></ol><p><strong>Right answer:</strong> 40</p></details></li>
+<li class="explainer-worked-task"><p class="explainer-task-number">Task no. 3</p><p class="explainer-task">What does the formula =12+7*8 give?</p><details class="explainer-hint"><summary>Hint</summary><p>Multiplying and dividing come before adding and subtracting.</p></details><details class="explainer-solution"><summary>Solution</summary><ol class="explainer-steps"><li>First 7*8, then add 12: that gives 68.</li></ol><p><strong>Right answer:</strong> 68</p></details></li></ol>
+<script type="application/json" class="explainer-exercise-data">{"kind":"generated","lang":"en","spec":{"type":"generated","id":"rechnen","given":{"a":{"int":[1,20]},"b":{"int":[2,9]},"c":{"int":[2,9]}},"task":{"text":{"de":"Was ergibt die Formel ={{a}}+{{b}}*{{c}}?","en":"What does the formula ={{a}}+{{b}}*{{c}} give?"}},"answer":{"value":"a + b * c","compare":{"number":{"format":"integer"}}},"mistakes":[{"value":"(a + b) * c","message":{"de":"Du hast von links nach rechts gerechnet. Punkt vor Strich: Erst {{b}}*{{c}}, dann plus {{a}}.","en":"You worked from left to right. Multiply first: {{b}}*{{c}}, then add {{a}}."}}],"hint":{"de":"Mal und geteilt kommen vor plus und minus.","en":"Multiplying and dividing come before adding and subtracting."},"steps":[{"de":"Erst {{b}}*{{c}}, dann plus {{a}}: Das ergibt {{answer}}.","en":"First {{b}}*{{c}}, then add {{a}}: that gives {{answer}}."}]},"templates":{"en":{"task":"What does the formula =⟦a⟧+⟦b⟧*⟦c⟧ give?","steps":["First ⟦b⟧*⟦c⟧, then add ⟦a⟧: that gives ⟦answer⟧."],"hint":"Multiplying and dividing come before adding and subtracting.","messages":["You worked from left to right. Multiply first: ⟦b⟧*⟦c⟧, then add ⟦a⟧."]}},"data":{},"seeds":[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69],"texts":{"newTask":"New task","practice":"Practise yourself, with new tasks each time:","hint":"Hint","solution":"Solution","taskNumber":"Task no. {n}"}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/2" data-block-id="b6754220" data-block-type="generated" data-block-order="9">
+<div class="explainer-exercise explainer-generated" id="ergebnistyp">
+<p class="explainer-exercise-label">Exercise</p>
+<div class="explainer-live" hidden></div>
+<p class="explainer-worked-intro">Three worked tasks, each with its solution:</p>
+<ol class="explainer-worked"><li class="explainer-worked-task"><p class="explainer-task-number">Task no. 1</p><p class="explainer-task">What type does the result of =5/0 have in our spreadsheet?</p><div class="explainer-worked-entries"><ul><li>number</li><li>text</li><li>Boolean value</li><li>error value</li></ul></div><details class="explainer-hint"><summary>Hint</summary><p>Look at the sign in the formula: an arithmetic operator or a comparison operator? And does it do sums with text?</p></details><details class="explainer-solution"><summary>Solution</summary><p><strong>Right answer:</strong> error value</p></details></li>
+<li class="explainer-worked-task"><p class="explainer-task-number">Task no. 2</p><p class="explainer-task">What type does the result of =7&gt;5 have in our spreadsheet?</p><div class="explainer-worked-entries"><ul><li>number</li><li>text</li><li>Boolean value</li><li>error value</li></ul></div><details class="explainer-hint"><summary>Hint</summary><p>Look at the sign in the formula: an arithmetic operator or a comparison operator? And does it do sums with text?</p></details><details class="explainer-solution"><summary>Solution</summary><p><strong>Right answer:</strong> Boolean value</p></details></li>
+<li class="explainer-worked-task"><p class="explainer-task-number">Task no. 3</p><p class="explainer-task">What type does the result of =&quot;3&quot;+2 have in our spreadsheet?</p><div class="explainer-worked-entries"><ul><li>number</li><li>text</li><li>Boolean value</li><li>error value</li></ul></div><details class="explainer-hint"><summary>Hint</summary><p>Look at the sign in the formula: an arithmetic operator or a comparison operator? And does it do sums with text?</p></details><details class="explainer-solution"><summary>Solution</summary><p><strong>Right answer:</strong> error value</p></details></li></ol>
+<script type="application/json" class="explainer-exercise-data">{"kind":"generated","lang":"en","spec":{"type":"generated","id":"ergebnistyp","given":{"e":{"pick":1,"from":{"data":"ergebnistypen"}}},"task":{"text":{"de":"Welchen Typ hat das Ergebnis von {{e.formel}} in unserem Rechenblatt?","en":"What type does the result of {{e.formel}} have in our spreadsheet?"}},"answer":{"value":"e.typ","compare":{"choice":[{"de":"Zahl","en":"number"},{"de":"Text","en":"text"},{"de":"Wahrheitswert","en":"Boolean value"},{"de":"Fehlerwert","en":"error value"}]}},"mistakes":[{"value":"e.falsch","message":{"de":"{{e.warum}}","en":"{{e.warum}}"}}],"hint":{"de":"Schau, welches Zeichen in der Formel steht: ein Rechenzeichen oder ein Vergleichszeichen? Und rechnet sie mit Text?","en":"Look at the sign in the formula: an arithmetic operator or a comparison operator? And does it do sums with text?"}},"templates":{"en":{"task":"What type does the result of ⟦e.formel⟧ have in our spreadsheet?","steps":[],"hint":"Look at the sign in the formula: an arithmetic operator or a comparison operator? And does it do sums with text?","messages":["⟦e.warum⟧"]}},"data":{"ergebnistypen":[{"formel":{"de":"=3*2,5","en":"=3*2.5"},"typ":{"de":"Zahl","en":"number"},"falsch":{"de":"Wahrheitswert","en":"Boolean value"},"warum":{"de":"In der Formel steht nur ein Rechenzeichen, kein Vergleich. Rechnen ergibt eine Zahl.","en":"The formula only has an arithmetic operator, no comparison. Calculating gives a number."}},{"formel":{"de":"=7>5","en":"=7>5"},"typ":{"de":"Wahrheitswert","en":"Boolean value"},"falsch":{"de":"Zahl","en":"number"},"warum":{"de":"> ist ein Vergleich. Ein Vergleich ergibt keine Zahl, sondern WAHR oder FALSCH.","en":"> is a comparison. A comparison does not give a number but TRUE or FALSE."}},{"formel":{"de":"=\"Saft\"+1","en":"=\"Juice\"+1"},"typ":{"de":"Fehlerwert","en":"error value"},"falsch":{"de":"Text","en":"text"},"warum":{"de":"Mit einem Text kann man nicht rechnen. Das Blatt zeigt dann einen Fehlerwert.","en":"You cannot do sums with text. The sheet then shows an error value."}},{"formel":{"de":"=2,5*4=10","en":"=2.5*4=10"},"typ":{"de":"Wahrheitswert","en":"Boolean value"},"falsch":{"de":"Zahl","en":"number"},"warum":{"de":"Das erste = startet die Formel. Das zweite = vergleicht 2,5*4 mit 10. Ein Vergleich ergibt WAHR oder FALSCH.","en":"The first = starts the formula. The second = compares 2.5*4 with 10. A comparison gives TRUE or FALSE."}},{"formel":{"de":"=10/4","en":"=10/4"},"typ":{"de":"Zahl","en":"number"},"falsch":{"de":"Fehlerwert","en":"error value"},"warum":{"de":"10 geteilt durch 4 geht, auch wenn es keine ganze Zahl ergibt. Ein Fehler kommt nur beim Teilen durch 0.","en":"10 divided by 4 works, even if it does not give a whole number. You only get an error when dividing by 0."}},{"formel":{"de":"=\"3\"+2","en":"=\"3\"+2"},"typ":{"de":"Fehlerwert","en":"error value"},"falsch":{"de":"Zahl","en":"number"},"warum":{"de":"\"3\" in Anführungszeichen ist ein Text. Unser Blatt rechnet nicht mit Text, auch wenn er wie eine Zahl aussieht.","en":"\"3\" in quotation marks is text. Our sheet does not do sums with text, even if it looks like a number."}},{"formel":{"de":"=40\u003c>40","en":"=40\u003c>40"},"typ":{"de":"Wahrheitswert","en":"Boolean value"},"falsch":{"de":"Zahl","en":"number"},"warum":{"de":"\u003c> heißt „ungleich“. Das ist ein Vergleich, und er ergibt WAHR oder FALSCH.","en":"\u003c> means “not equal to”. That is a comparison, and it gives TRUE or FALSE."}},{"formel":{"de":"=5/0","en":"=5/0"},"typ":{"de":"Fehlerwert","en":"error value"},"falsch":{"de":"Zahl","en":"number"},"warum":{"de":"Durch 0 kann man nicht teilen. Das Blatt zeigt einen Fehlerwert.","en":"You cannot divide by 0. The sheet shows an error value."}}]},"seeds":[1,2,3,4,5,6,15,16],"texts":{"newTask":"New task","practice":"Practise yourself, with new tasks each time:","hint":"Hint","solution":"Solution","taskNumber":"Task no. {n}"}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/3" data-block-id="0d5795db" data-block-type="single-choice" data-block-order="10">
+<div class="explainer-exercise explainer-question" id="vergleich-kasse">
+<p class="explainer-exercise-label">Exercise</p>
+<div class="question" id="frage-vergleich-kasse" data-id="vergleich-kasse" data-type="single-choice">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Frau Berg wants to know whether the waffles brought in more than €100: 40 pieces at €2.50. Which formula answers the question with TRUE or FALSE?</legend>
+<label class="question-option"><input type="radio" name="frage-vergleich-kasse" value="0"> <span>=40*2.5&gt;100</span></label>
+<label class="question-option"><input type="radio" name="frage-vergleich-kasse" value="1"> <span>=40*2.5</span></label>
+<label class="question-option"><input type="radio" name="frage-vergleich-kasse" value="2"> <span>=40*2.5&gt;=100</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>=40*2.5&gt;100</strong> <span class="question-badge question-badge-right">right answer</span></p><p>40*2.5 gives 100. Is 100 greater than 100? No, so FALSE. That is exactly what Frau Berg wants to know.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>=40*2.5</strong></p><p>That only works out the takings, 100. There is no comparison, so it does not give TRUE or FALSE.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>=40*2.5&gt;=100</strong></p><p>&gt;= means “greater than or equal to”. The question is “more than”, so only greater than.</p></li>
+</ul>
+<p class="question-explanation">A calculation followed by a comparison gives a Boolean value. “More than” is the sign &gt;.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Check</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Solution</summary>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>=40*2.5&gt;100</strong> <span class="question-badge question-badge-right">right answer</span></p><p>40*2.5 gives 100. Is 100 greater than 100? No, so FALSE. That is exactly what Frau Berg wants to know.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>=40*2.5</strong></p><p>That only works out the takings, 100. There is no comparison, so it does not give TRUE or FALSE.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>=40*2.5&gt;=100</strong></p><p>&gt;= means “greater than or equal to”. The question is “more than”, so only greater than.</p></li>
+</ul>
+<p class="question-explanation">A calculation followed by a comparison gives a Boolean value. “More than” is the sign &gt;.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"en","question":{"id":"vergleich-kasse","text":"Frau Berg wants to know whether the waffles brought in more than €100: 40 pieces at €2.50. Which formula answers the question with TRUE or FALSE?","explanation":"A calculation followed by a comparison gives a Boolean value. “More than” is the sign >.","links":[],"type":"single-choice","options":[{"text":"=40*2.5>100","correct":true,"info":"40*2.5 gives 100. Is 100 greater than 100? No, so FALSE. That is exactly what Frau Berg wants to know."},{"text":"=40*2.5","correct":false,"info":"That only works out the takings, 100. There is no comparison, so it does not give TRUE or FALSE."},{"text":"=40*2.5>=100","correct":false,"info":">= means “greater than or equal to”. The question is “more than”, so only greater than."}]},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/4" data-block-id="84df399b" data-block-type="true-false" data-block-order="11">
+<div class="explainer-exercise explainer-question" id="text-plus-zahl">
+<p class="explainer-exercise-label">Exercise</p>
+<div class="question" id="frage-text-plus-zahl" data-id="text-plus-zahl" data-type="true-false">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">In our spreadsheet, =&quot;3&quot;+2 gives the number 5.</legend>
+<label class="question-option"><input type="radio" name="frage-text-plus-zahl" value="true"> <span>True</span></label>
+<label class="question-option"><input type="radio" name="frage-text-plus-zahl" value="false"> <span>False</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<p><strong>Right answer:</strong> The statement is false.</p>
+<p class="question-explanation">&quot;3&quot; in quotation marks is text. Our sheet does not do sums with text and shows #VALUE!. Many other programs quietly turn &quot;3&quot; into 3.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Check</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Solution</summary>
+<p><strong>Right answer:</strong> The statement is false.</p>
+<p class="question-explanation">&quot;3&quot; in quotation marks is text. Our sheet does not do sums with text and shows #VALUE!. Many other programs quietly turn &quot;3&quot; into 3.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"en","question":{"id":"text-plus-zahl","text":"In our spreadsheet, =\"3\"+2 gives the number 5.","explanation":"\"3\" in quotation marks is text. Our sheet does not do sums with text and shows #VALUE!. Many other programs quietly turn \"3\" into 3.","links":[],"type":"true-false","answer":false},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/5" data-block-id="a889d638" data-block-type="text" data-block-order="12">
+<div class="block-text"><p><strong>Frau Berg:</strong> A small rule for the stall: it stays open as long as there are waffles left and it is before 6 pm.</p>
+<p><strong>Selin:</strong> That is two conditions at once. How do I get them into the sheet?</p></div>
+</div>
+</section>
+<p class="explainer-feedback-invite" hidden><span>Found a mistake or have an idea for this app?</span> <button type="button" class="explainer-feedback-switch">Give feedback on “Calculating with spreadsheets”</button></p>
+</main>
+<template class="explainer-feedback-template">
+<aside class="explainer-feedback" aria-labelledby="feedback-titel" hidden>
+<div class="explainer-feedback-head">
+<h2 id="feedback-titel">Feedback</h2>
+<button type="button" class="explainer-feedback-help-open" aria-expanded="false" aria-controls="feedback-hilfe">Help</button>
+<button type="button" class="explainer-feedback-collapse" aria-expanded="true" aria-controls="feedback-inhalt" aria-label="Collapse the bar" title="Collapse the bar"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>
+</div>
+<button type="button" class="explainer-feedback-expand" hidden><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg><span>Expand the feedback bar</span></button>
+<div class="explainer-feedback-body" id="feedback-inhalt">
+<section class="explainer-feedback-help" id="feedback-hilfe" aria-labelledby="feedback-hilfe-titel" hidden>
+<h3 id="feedback-hilfe-titel">How to give feedback</h3>
+<ol><li>Go through the pages. Every paragraph, figure and exercise shows “Note”.</li><li>If you mark text in the block first, the note quotes it.</li><li>When you are done, choose “Open an issue on GitHub”. The app copies your notes, and you paste them into the issue. You need a GitHub account for this.</li></ol>
+<p class="explainer-feedback-privacy">Your notes stay in this browser on this device only. The app sends nothing. If you clear the browser's data, the notes are gone.</p>
+<p><button type="button" class="explainer-feedback-help-done">Got it</button></p>
+</section>
+<form class="explainer-feedback-form" hidden>
+<p class="explainer-feedback-new">New note on</p>
+<p class="explainer-feedback-where"></p>
+<blockquote class="explainer-feedback-quote" hidden></blockquote>
+<label for="feedback-text">Your note</label>
+<textarea id="feedback-text" class="explainer-feedback-text" rows="5" required></textarea>
+<p class="explainer-feedback-buttons"><button type="submit" class="explainer-feedback-save">Save</button> <button type="button" class="explainer-feedback-cancel">Cancel</button></p>
+</form>
+<p class="explainer-feedback-status" role="status" aria-live="polite"></p>
+<section class="explainer-feedback-notes" aria-labelledby="feedback-notizen">
+<h3 id="feedback-notizen" class="explainer-feedback-count"></h3>
+<p class="explainer-feedback-actions"><button type="button" class="explainer-feedback-copy">Copy</button> <a class="explainer-feedback-issue" href="#" target="_blank" rel="noopener">Open an issue on GitHub</a></p>
+<textarea class="explainer-feedback-export" readonly rows="6" aria-label="Text to copy" hidden></textarea>
+<div class="explainer-feedback-list"></div>
+</section>
+</div>
+<div class="explainer-feedback-foot">
+<button type="button" class="explainer-feedback-delete-all">Delete all …</button>
+<span class="explainer-feedback-local">Kept in this browser only</span>
+<button type="button" class="explainer-feedback-off">End</button>
+</div>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-tabellen","app":"Calculating with spreadsheets","root":"../../../en/","repository":"lernapps/informatik-tabellen","revision":"cea5cf6","page":{"title":"Calculating and comparing","order":2}}</script>
+</aside>
+</template>
+<nav class="explainer-pager" aria-label="Page through"><a rel="prev" href="../../../en/werte/datentypen/">Back: Data types</a><a rel="next" href="../../../en/werte/logische-verknuepfungen/">Next: Combining conditions with AND, OR and NOT</a></nav>
+<footer class="page-footer"><p>An explainer on lernapps.net · <a href="https://lernapps.net/imprint/">Imprint</a> · <a href="https://lernapps.net/privacy/">Privacy</a></p></footer>
+  </body>
+</html>

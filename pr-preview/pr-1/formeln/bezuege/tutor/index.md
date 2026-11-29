@@ -43,9 +43,9 @@ Beim Kopieren wandern Bezüge mit. Mit $ hältst du einen Bezug fest: absolut, r
 
 ### Selins Formel geht kaputt
 
-Du kannst schon Formeln mit Zellbezügen schreiben, zum Beispiel =B3*B1. Auf dieser Seite lernst du, eine Formel so zu kopieren, dass jeder Bezug richtig mitwandert oder fest bleibt. Im Chat der 9b geht es um den Waffelstand:
+Du kannst schon Formeln mit Zellbezügen schreiben, zum Beispiel =B3\*B1. Auf dieser Seite lernst du, eine Formel so zu kopieren, dass jeder Bezug richtig mitwandert oder fest bleibt. Im Chat der 9b geht es um den Waffelstand:
 
-**Selin:** Ich hab in C3 =B3*B1 geschrieben: Waffeln mal Preis. Jetzt kopier ich die Formel nach unten, dann muss ich sie nicht viermal tippen.
+**Selin:** Ich hab in C3 =B3\*B1 geschrieben: Waffeln mal Preis. Jetzt kopier ich die Formel nach unten, dann muss ich sie nicht viermal tippen.
 
 **Jona:** Gute Idee. Dann stimmt jede Stunde.
 
@@ -55,7 +55,7 @@ Du kannst schon Formeln mit Zellbezügen schreiben, zum Beispiel =B3*B1. Auf die
 
 Probier es aus. Drück auf „Formel aus C3 nach C4–C6 kopieren“ und wähl dann C4 an. Die Pfeile zeigen, aus welchen Zellen die Formel liest.
 
-Interaktiv: Ein Rechenblatt des Waffelstands. B1: Preis je Waffel 2,5 (€). Spalte A: Uhrzeit 14, 15, 16 und 17 Uhr. Spalte B: verkauft 18, 25, 31, 12. In C3 steht =B3*B1 und ergibt 45. Kopiert man die Formel nach C4 bis C6, steht in C4 =B4*B2, in C5 =B5*B3 und in C6 =B6*B4. C4 zeigt #WERT!, weil B2 den Text „verkauft“ enthält.
+Interaktiv: Ein Rechenblatt des Waffelstands. B1: Preis je Waffel 2,5 (€). Spalte A: Uhrzeit 14, 15, 16 und 17 Uhr. Spalte B: verkauft 18, 25, 31, 12. In C3 steht =B3\*B1 und ergibt 45. Kopiert man die Formel nach C4 bis C6, steht in C4 =B4\*B2, in C5 =B5\*B3 und in C6 =B6\*B4. C4 zeigt #WERT!, weil B2 den Text „verkauft“ enthält.
 
 **Jona:** In C4 steht #WERT!. Und C5 zeigt 558 Euro? So viel haben wir um 16 Uhr nie eingenommen.
 
