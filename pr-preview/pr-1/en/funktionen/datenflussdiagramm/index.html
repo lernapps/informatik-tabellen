@@ -11,7 +11,7 @@
     <meta name="lernapps-archetype" content="explainer" />
     <link rel="alternate" hreflang="de" href="../../../funktionen/datenflussdiagramm/" />
     <link rel="alternate" hreflang="en" href="../../../en/funktionen/datenflussdiagramm/" />
-    <script type="module" crossorigin src="../../../assets/islands-BtKd8iD7.js"></script>
+    <script type="module" crossorigin src="../../../assets/islands-BxhgQ2S2.js"></script>
     <meta name="robots" content="noindex" />
   </head>
   <body>
@@ -97,8 +97,8 @@
 <script type="application/json" class="explainer-component-props">{"sprache":"en","name":"Data flow of the till, one box per cell","namen":[{"z":"B2","text":"Waffle price"},{"z":"C2","text":"Waffles"},{"z":"B3","text":"Juice price"},{"z":"C3","text":"Juices"},{"z":"D2","text":"Waffles €"},{"z":"D3","text":"Juice €"},{"z":"D4","text":"Total"}],"zellen":[{"z":"B2","w":2.5},{"z":"C2","w":40},{"z":"B3","w":1.5},{"z":"C3","w":62},{"z":"D2","f":"=B2*C2"},{"z":"D3","f":"=B3*C3"},{"z":"D4","f":"=D2+D3"}]}</script>
 </div>
 </div>
-<div class="explainer-block" data-block="idee/4" data-block-id="75da351d" data-block-type="text" data-block-order="6">
-<div class="block-text"><p>An arrow does not say what happened first. It says: data flows here. The arrowhead always points at the cell that does the calculation.</p>
+<div class="explainer-block" data-block="idee/4" data-block-id="6f4cf918" data-block-type="text" data-block-order="6">
+<div class="block-text"><p>An arrow does not say when someone typed something in. It says: this cell needs the value from that one. The arrowhead always points at the cell that does the calculation. That is why the sheet works things out again in the direction of the arrows.</p>
 <p>This is how you draw the diagram: make a box for each cell. Read each formula and draw an arrow from each cell in it to the formula cell. Fixed numbers in the formula get no arrow.</p></div>
 </div>
 </section>
@@ -115,7 +115,7 @@
 <script type="application/json" class="explainer-exercise-data">{"kind":"generated","lang":"en","spec":{"type":"generated","id":"pfeile-zaehlen","given":{"e":{"pick":1,"from":{"data":"datenfluesse"}}},"task":{"text":{"de":"Eine Zelle enthält die Formel {{e.formel}}. Wie viele Pfeile führen im Datenflussdiagramm in diese Zelle?","en":"A cell holds the formula {{e.formel}}. How many arrows lead into this cell in the data flow diagram?"}},"answer":{"value":"e.pfeile","compare":{"number":{"format":"integer"}}},"mistakes":[{"value":"e.falsch","message":{"de":"{{e.warum}}","en":"{{e.warum}}"}}],"hint":{"de":"Zähl die verschiedenen Zellen, aus denen die Formel liest.","en":"Count the different cells the formula reads from."}},"templates":{"en":{"task":"A cell holds the formula ⟦e.formel⟧. How many arrows lead into this cell in the data flow diagram?","steps":[],"hint":"Count the different cells the formula reads from.","messages":["⟦e.warum⟧"]}},"data":{"datenfluesse":[{"formel":{"de":"=B2*C2","en":"=B2*C2"},"pfeile":2,"falsch":3,"warum":{"de":"Zähl nur die Zellen, aus denen die Formel liest. Die Formelzelle selbst ist das Ziel, nicht die Quelle.","en":"Only count the cells the formula reads from. The formula cell itself is the target, not a source."}},{"formel":{"de":"=D2+D3+D4","en":"=D2+D3+D4"},"pfeile":3,"falsch":4,"warum":{"de":"Zähl nur die Zellen, aus denen die Formel liest. Die Formelzelle selbst ist das Ziel, nicht die Quelle.","en":"Only count the cells the formula reads from. The formula cell itself is the target, not a source."}},{"formel":{"de":"=B2*B2","en":"=B2*B2"},"pfeile":1,"falsch":2,"warum":{"de":"B2 steht zweimal in der Formel, aber es ist nur eine Zelle. Aus einer Zelle kommt ein Pfeil.","en":"B2 appears twice in the formula, but it is only one cell. One cell gives one arrow."}},{"formel":{"de":"=(B3+C3)*B3","en":"=(B3+C3)*B3"},"pfeile":2,"falsch":3,"warum":{"de":"B3 steht zweimal in der Formel, aber es ist nur eine Zelle. Aus einer Zelle kommt ein Pfeil.","en":"B3 appears twice in the formula, but it is only one cell. One cell gives one arrow."}},{"formel":{"de":"=D4*B7","en":"=D4*B7"},"pfeile":2,"falsch":3,"warum":{"de":"Zähl nur die Zellen, aus denen die Formel liest. Die Formelzelle selbst ist das Ziel, nicht die Quelle.","en":"Only count the cells the formula reads from. The formula cell itself is the target, not a source."}},{"formel":{"de":"=C2*2,5","en":"=C2*2.5"},"pfeile":1,"falsch":2,"warum":{"de":"2,5 ist eine feste Zahl, keine Zelle. Pfeile kommen nur aus Zellen.","en":"2.5 is a fixed number, not a cell. Arrows only come from cells."}},{"formel":{"de":"=D2-D3+D2","en":"=D2-D3+D2"},"pfeile":2,"falsch":3,"warum":{"de":"D2 steht zweimal in der Formel, aber es ist nur eine Zelle. Aus einer Zelle kommt ein Pfeil.","en":"D2 appears twice in the formula, but it is only one cell. One cell gives one arrow."}}]},"seeds":[1,2,3,4,5,10,14],"texts":{"newTask":"New task","practice":"Practise yourself, with new tasks each time:","hint":"Hint","solution":"Solution","taskNumber":"Task no. {n}"}}</script>
 </div>
 </div>
-<div class="explainer-block" data-block="uebung/2" data-block-id="7ea988f3" data-block-type="multiple-choice" data-block-order="8">
+<div class="explainer-block" data-block="uebung/2" data-block-id="8f505bf9" data-block-type="multiple-choice" data-block-order="8">
 <div class="explainer-exercise explainer-question" id="welche-pfeile">
 <p class="explainer-exercise-label">Exercise</p>
 <div class="question" id="frage-welche-pfeile" data-id="welche-pfeile" data-type="multiple-choice">
@@ -133,7 +133,7 @@
 <li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>D4 → E4</strong> <span class="question-badge question-badge-right">right answer</span></p><p>E4 reads from D4. The arrow goes from D4 to E4.</p></li>
 <li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>B7 → E4</strong> <span class="question-badge question-badge-right">right answer</span></p><p>E4 also reads from B7. An arrow goes to E4 here too.</p></li>
 <li class="question-info" data-option="2"><p class="question-info-head"><strong>E4 → D4</strong></p><p>The direction is wrong. The arrowhead points at the cell that calculates, so at E4.</p></li>
-<li class="question-info" data-option="3"><p class="question-info-head"><strong>D2 → E4</strong></p><p>E4 does not read from D2 itself. The data from D2 arrives through D4; there is already the arrow D2 → D4 for that.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>D2 → E4</strong></p><p>D2 is not in the formula of E4. Only the cells that are directly in its formula get an arrow to E4.</p></li>
 </ul>
 <p class="question-explanation">An arrow only goes from the cells that are directly in the formula to the formula cell.</p>
 </div>
@@ -145,11 +145,11 @@
 <li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>D4 → E4</strong> <span class="question-badge question-badge-right">right answer</span></p><p>E4 reads from D4. The arrow goes from D4 to E4.</p></li>
 <li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>B7 → E4</strong> <span class="question-badge question-badge-right">right answer</span></p><p>E4 also reads from B7. An arrow goes to E4 here too.</p></li>
 <li class="question-info" data-option="2"><p class="question-info-head"><strong>E4 → D4</strong></p><p>The direction is wrong. The arrowhead points at the cell that calculates, so at E4.</p></li>
-<li class="question-info" data-option="3"><p class="question-info-head"><strong>D2 → E4</strong></p><p>E4 does not read from D2 itself. The data from D2 arrives through D4; there is already the arrow D2 → D4 for that.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>D2 → E4</strong></p><p>D2 is not in the formula of E4. Only the cells that are directly in its formula get an arrow to E4.</p></li>
 </ul>
 <p class="question-explanation">An arrow only goes from the cells that are directly in the formula to the formula cell.</p>
 </details>
-<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"en","question":{"id":"welche-pfeile","text":"Selin writes the formula =D4*B7 in E4 for the student council's share. Which arrows go into the data flow diagram for it? Choose all that fit.","explanation":"An arrow only goes from the cells that are directly in the formula to the formula cell.","links":[],"type":"multiple-choice","options":[{"text":"D4 → E4","correct":true,"info":"E4 reads from D4. The arrow goes from D4 to E4."},{"text":"B7 → E4","correct":true,"info":"E4 also reads from B7. An arrow goes to E4 here too."},{"text":"E4 → D4","correct":false,"info":"The direction is wrong. The arrowhead points at the cell that calculates, so at E4."},{"text":"D2 → E4","correct":false,"info":"E4 does not read from D2 itself. The data from D2 arrives through D4; there is already the arrow D2 → D4 for that."}]},"rendered":{}}</script>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"en","question":{"id":"welche-pfeile","text":"Selin writes the formula =D4*B7 in E4 for the student council's share. Which arrows go into the data flow diagram for it? Choose all that fit.","explanation":"An arrow only goes from the cells that are directly in the formula to the formula cell.","links":[],"type":"multiple-choice","options":[{"text":"D4 → E4","correct":true,"info":"E4 reads from D4. The arrow goes from D4 to E4."},{"text":"B7 → E4","correct":true,"info":"E4 also reads from B7. An arrow goes to E4 here too."},{"text":"E4 → D4","correct":false,"info":"The direction is wrong. The arrowhead points at the cell that calculates, so at E4."},{"text":"D2 → E4","correct":false,"info":"D2 is not in the formula of E4. Only the cells that are directly in its formula get an arrow to E4."}]},"rendered":{}}</script>
 </div>
 </div>
 <div class="explainer-block" data-block="uebung/3" data-block-id="12c818f1" data-block-type="ordering" data-block-order="9">
@@ -254,7 +254,7 @@
 <span class="explainer-feedback-local">Kept in this browser only</span>
 <button type="button" class="explainer-feedback-off">End</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-tabellen","app":"Calculating with spreadsheets","root":"../../../en/","repository":"lernapps/informatik-tabellen","revision":"5a2a473","page":{"title":"The data flow diagram","order":6}}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-tabellen","app":"Calculating with spreadsheets","root":"../../../en/","repository":"lernapps/informatik-tabellen","revision":"7e9b515","page":{"title":"The data flow diagram","order":6}}</script>
 </aside>
 </template>
 <nav class="explainer-pager" aria-label="Page through"><a rel="prev" href="../../../en/formeln/bezuege/">Back: Copying formulas with relative and absolute references</a><a rel="next" href="../../../en/funktionen/funktionen-verschachteln/">Next: Using and nesting functions</a></nav>

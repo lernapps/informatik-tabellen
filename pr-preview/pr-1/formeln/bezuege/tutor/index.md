@@ -158,7 +158,7 @@ Nr. | r | n | Lösung | F1 | F2 | F3
 
 - Aufgabe: Eine Formel steht in B2. Ali kopiert sie nach C4: eine Spalte nach rechts und zwei Zeilen nach unten. Beides wandert also zugleich. Was wird aus jedem Bezug?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: =A1 – =B3; =$A1 – =$A3; =A$1 – =B$1; =B2 – =C4
+- Lösung: =A1 – =B3; =$A1 – =$A3; =A$1 – =B$1; =C1 – =D3
 - Erklärung: Ohne $ wandert ein Teil mit (Spalte +1, Zeile +2). Mit Dollarzeichen bleibt er stehen.
 - Link: [../?via=tutor#zwei-runter-eins-rechts](../?via=tutor#zwei-runter-eins-rechts)
 
@@ -177,6 +177,7 @@ Nr. | r | n | Lösung | F1 | F2 | F3
 
 ```
 Nr. | Aufgabe | Lösung | F1 | F2 | F3
-1 | Von den Einnahmen jedes Stands gehen 10 % an die Schülervertretung (SV). Der Anteil steht in B7. Schreib in C2 eine Formel für den Betrag der SV. Sie wird danach nach C3 bis C5 kopiert. | =B2*$B$7 | =34 | =B2*B7 | B2*$B$7
+1 | Von den Einnahmen jedes Stands gehen 10 % an die Schülervertretung (SV). Der Anteil steht in B7. Schreib in C2 eine Formel für den Betrag der SV. Sie wird danach nach C3 bis C5 kopiert. | =B2*$B$7 | =21,5 | =B2*B7 | B2*$B$7
 2 | Ben verkauft Lose. Ein Los kostet so viel, wie in B1 steht. Schreib in C3 eine Formel für die Einnahmen der Stunde. Sie wird danach nach C4 bis C6 kopiert. | =B3*$B$1 | =33 | =B3*B1 | B3*$B$1
+3 | Saft gibt es klein und groß. Die Preise stehen in A2 und A3, die Anzahl der Becher in B1 bis D1. Schreib in B2 eine Formel für den Betrag: Preis mal Anzahl. Sie wird nach rechts und nach unten kopiert, bis D3. | =$A2*B$1 | =1,5 | =A2*B1 | $A2*B$1
 ```

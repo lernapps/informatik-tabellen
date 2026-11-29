@@ -53,7 +53,7 @@ Du kennst jetzt die vier Datentypen. Auf dieser Seite rechnest du mit Zahlen und
 
 ### Rechenzeichen und Vergleichszeichen
 
-- **Operator**: Ein Zeichen, das zwei Werte verknüpft. Rechenoperatoren rechnen, Vergleichsoperatoren vergleichen.
+- **Operator**: Ein Zeichen, das mit Werten rechnet oder sie vergleicht, zum Beispiel + oder &lt;. Rechenoperatoren rechnen, Vergleichsoperatoren vergleichen.
 
 Die Operatoren im Rechenblatt und was sie ergeben:
 - Zeichen | Bedeutung | Ergebnis
@@ -68,7 +68,9 @@ Probier es aus. Wähl eine Zelle, tippe eine Rechnung oder einen Vergleich und d
 
 Interaktiv: Ein Rechenblatt mit vier Formeln: A1 =2+3\*4 ergibt 14 (Zahl). B1 =(2+3)\*4 ergibt 20 (Zahl). A2 =2,5\*4=10 ergibt WAHR (Wahrheitswert). B2 =40>62 ergibt FALSCH (Wahrheitswert). Mit JavaScript kannst du die Formeln ändern und eigene tippen.
 
-="Waffel"+2 ergibt den Fehlerwert #WERT!, denn mit Text kann man nicht rechnen. Die meisten Tabellenkalkulationen wandeln Text, der wie eine Zahl aussieht, still in eine Zahl um: ="3"+2 ergibt dort 5. ="Hallo"+2 ergibt auch dort #WERT!. Unser Blatt wandelt bewusst nicht um, damit der Typ sichtbar bleibt.
+- **Fehlerwert**: Was eine Zelle zeigt, wenn die Rechnung nicht geht. #WERT! heißt: falscher Typ, zum Beispiel Text in einer Rechnung. #DIV/0! heißt: geteilt durch 0.
+
+="Waffel"+2 ergibt #WERT!, denn mit Text kann man nicht rechnen. Die meisten Tabellenkalkulationen wandeln Text, der wie eine Zahl aussieht, still in eine Zahl um: ="3"+2 ergibt dort 5. ="Hallo"+2 ergibt auch dort #WERT!. Unser Blatt wandelt bewusst nicht um, damit der Typ sichtbar bleibt. Aus demselben Grund vergleicht es nur Werte vom selben Typ: ="Saft"&lt;3 ergibt bei uns #WERT!, viele Programme geben dafür WAHR oder FALSCH aus.
 
 ### Übung
 

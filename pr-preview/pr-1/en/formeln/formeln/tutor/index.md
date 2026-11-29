@@ -45,7 +45,7 @@ Write formulas with cell references, so that the sheet works things out again wh
 
 You can already calculate with numbers, for example =2.5\*40. On this page you learn formulas that get their values from other cells. Then the sheet works things out again by itself.
 
-**Selin:** D2 holds =2.5\*40 for the takings from the waffles. €100, fine.
+**Selin:** I typed in Ben's numbers from the trial run. D2 holds =2.5\*40 for the takings from the waffles. €100, fine.
 
 **Jona:** Wait, I miscounted. It was 42 waffles, not 40. I'll change C2 to 42.
 

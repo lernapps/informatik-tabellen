@@ -59,7 +59,7 @@ At the top are the cells with fixed values, below them the formulas, and at the 
 
 Interactive: A data flow diagram with seven boxes. At the top: B2 (waffle price 2.5), C2 (waffles 40), B3 (juice price 1.5), C3 (juices 62). Below: D2 =B2\*C2 and D3 =B3\*C3. At the bottom: D4 =D2+D3. The arrows: B2 and C2 → D2. B3 and C3 → D3. D2 and D3 → D4.
 
-An arrow does not say what happened first. It says: data flows here. The arrowhead always points at the cell that does the calculation.
+An arrow does not say when someone typed something in. It says: this cell needs the value from that one. The arrowhead always points at the cell that does the calculation. That is why the sheet works things out again in the direction of the arrows.
 
 This is how you draw the diagram: make a box for each cell. Read each formula and draw an arrow from each cell in it to the formula cell. Fixed numbers in the formula get no arrow.
 
@@ -119,7 +119,7 @@ No. | e.formel | e.warum | Solution | F1
   - ✓ D4 → E4 – E4 reads from D4. The arrow goes from D4 to E4.
   - ✓ B7 → E4 – E4 also reads from B7. An arrow goes to E4 here too.
   - ✗ E4 → D4 – The direction is wrong. The arrowhead points at the cell that calculates, so at E4.
-  - ✗ D2 → E4 – E4 does not read from D2 itself. The data from D2 arrives through D4; there is already the arrow D2 → D4 for that.
+  - ✗ D2 → E4 – D2 is not in the formula of E4. Only the cells that are directly in its formula get an arrow to E4.
 - Solution: D4 → E4; B7 → E4
 - Explanation: An arrow only goes from the cells that are directly in the formula to the formula cell.
 - Link: [../?via=tutor#welche-pfeile](../?via=tutor#welche-pfeile)

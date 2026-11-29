@@ -158,7 +158,7 @@ No. | r | n | Solution | F1 | F2 | F3
 
 - Task: A formula is in B2. Ali copies it to C4: one column to the right and two rows down. So both move at once. What does each reference become?
 - Answer format: match each item on the left with one on the right
-- Solution: =A1 – =B3; =$A1 – =$A3; =A$1 – =B$1; =B2 – =C4
+- Solution: =A1 – =B3; =$A1 – =$A3; =A$1 – =B$1; =C1 – =D3
 - Explanation: A part without $ moves along (column +1, row +2). A part with a dollar sign stays put.
 - Link: [../?via=tutor#zwei-runter-eins-rechts](../?via=tutor#zwei-runter-eins-rechts)
 
@@ -177,6 +177,7 @@ No. | r | n | Solution | F1 | F2 | F3
 
 ```
 No. | Aufgabe | Solution | F1 | F2 | F3
-1 | 10% of each stall's takings goes to the student council. The share is in B7. Write a formula in C2 for the student council's amount. It is then copied to C3 to C5. | =B2*$B$7 | =34 | =B2*B7 | B2*$B$7
+1 | 10% of each stall's takings goes to the student council. The share is in B7. Write a formula in C2 for the student council's amount. It is then copied to C3 to C5. | =B2*$B$7 | =21.5 | =B2*B7 | B2*$B$7
 2 | Ben sells raffle tickets. A ticket costs what is in B1. Write a formula in C3 for the takings of that hour. It is then copied to C4 to C6. | =B3*$B$1 | =33 | =B3*B1 | B3*$B$1
+3 | Juice comes in small and large. The prices are in A2 and A3, the number of cups in B1 to D1. Write a formula in B2 for the amount: price times number. It is copied to the right and down, as far as D3. | =$A2*B$1 | =1.5 | =A2*B1 | $A2*B$1
 ```

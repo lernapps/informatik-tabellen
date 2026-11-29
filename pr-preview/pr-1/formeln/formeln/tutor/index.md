@@ -45,7 +45,7 @@ Formeln mit Zellbezügen schreiben, damit das Blatt neu rechnet, wenn sich ein W
 
 Du kannst schon mit Zahlen rechnen, zum Beispiel =2,5\*40. Auf dieser Seite lernst du Formeln, die ihre Werte aus anderen Zellen holen. Dann rechnet das Blatt von selbst neu.
 
-**Selin:** In D2 steht =2,5\*40 für die Einnahmen der Waffeln. 100 €, passt.
+**Selin:** Ich hab Bens Zahlen vom Probelauf eingetippt. In D2 steht =2,5\*40 für die Einnahmen der Waffeln. 100 €, passt.
 
 **Jona:** Moment, ich hab mich verzählt. Es waren 42 Waffeln, nicht 40. Ich ändere C2 auf 42.
 

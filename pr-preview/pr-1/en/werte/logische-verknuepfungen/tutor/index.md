@@ -68,6 +68,11 @@ Truth table: what AND and OR give for two conditions:
 - FALSE, TRUE | FALSE | TRUE
 - FALSE, FALSE | FALSE | FALSE
 
+Truth table for NOT: it turns the Boolean value round.:
+- Condition | NOT
+- TRUE | FALSE
+- FALSE | TRUE
+
 Try it. Change the numbers in the formulas and watch when TRUE turns into FALSE.
 
 Interactive: A spreadsheet with three formulas: A1 =AND(12>0,17&lt;18) gives TRUE. A2 =OR(0>0,17&lt;18) gives TRUE. A3 =NOT(0>0) gives TRUE. With JavaScript you can change the numbers and see how the Boolean value changes.

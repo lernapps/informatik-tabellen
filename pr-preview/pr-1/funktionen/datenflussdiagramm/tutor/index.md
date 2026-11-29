@@ -59,7 +59,7 @@ Oben stehen die Zellen mit festen Werten, darunter die Formeln, ganz unten die S
 
 Interaktiv: Ein Datenflussdiagramm mit sieben Kästen. Oben: B2 (Preis Waffel 2,5), C2 (Waffeln 40), B3 (Preis Saft 1,5), C3 (Saft 62). Darunter: D2 =B2\*C2 und D3 =B3\*C3. Ganz unten: D4 =D2+D3. Die Pfeile: B2 und C2 → D2. B3 und C3 → D3. D2 und D3 → D4.
 
-Ein Pfeil sagt nicht, was zuerst passiert ist. Er sagt: Hier fließen Daten hin. Die Pfeilspitze zeigt immer auf die Zelle, die rechnet.
+Ein Pfeil sagt nicht, wann jemand etwas eingetippt hat. Er sagt: Diese Zelle braucht den Wert von jener. Die Pfeilspitze zeigt immer auf die Zelle, die rechnet. Darum rechnet das Blatt in Pfeilrichtung neu.
 
 So zeichnest du das Diagramm: Schreib für jede Zelle einen Kasten. Lies jede Formel und zieh von jeder Zelle darin einen Pfeil zur Formelzelle. Feste Zahlen in der Formel bekommen keinen Pfeil.
 
@@ -119,7 +119,7 @@ Nr. | e.formel | e.warum | Lösung | F1
   - ✓ D4 → E4 – E4 liest aus D4. Der Pfeil führt von D4 zu E4.
   - ✓ B7 → E4 – E4 liest auch aus B7. Auch hier führt ein Pfeil zu E4.
   - ✗ E4 → D4 – Die Richtung stimmt nicht. Die Spitze zeigt auf die Zelle, die rechnet, also auf E4.
-  - ✗ D2 → E4 – E4 liest nicht selbst aus D2. Die Daten von D2 kommen über D4 an, dafür gibt es schon den Pfeil D2 → D4.
+  - ✗ D2 → E4 – D2 steht nicht in der Formel von E4. Einen Pfeil zu E4 bekommen nur die Zellen, die direkt in ihrer Formel stehen.
 - Lösung: D4 → E4; B7 → E4
 - Erklärung: Ein Pfeil führt nur von den Zellen, die direkt in der Formel stehen, zur Formelzelle.
 - Link: [../?via=tutor#welche-pfeile](../?via=tutor#welche-pfeile)

@@ -68,6 +68,11 @@ Wahrheitstafel: was UND und ODER für zwei Bedingungen ergeben:
 - FALSCH, WAHR | FALSCH | WAHR
 - FALSCH, FALSCH | FALSCH | FALSCH
 
+Wahrheitstafel für NICHT: Es dreht den Wahrheitswert um.:
+- Bedingung | NICHT
+- WAHR | FALSCH
+- FALSCH | WAHR
+
 Probier es aus. Ändere die Zahlen in den Formeln und schau, wann aus WAHR ein FALSCH wird.
 
 Interaktiv: Ein Rechenblatt mit drei Formeln: A1 =UND(12>0;17&lt;18) ergibt WAHR. A2 =ODER(0>0;17&lt;18) ergibt WAHR. A3 =NICHT(0>0) ergibt WAHR. Mit JavaScript kannst du die Zahlen ändern und sehen, wie sich der Wahrheitswert ändert.

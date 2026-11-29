@@ -53,7 +53,7 @@ You now know the four data types. On this page you calculate with numbers and co
 
 ### Arithmetic and comparison operators
 
-- **operator**: A sign that combines two values. Arithmetic operators calculate, comparison operators compare.
+- **operator**: A sign that calculates with values or compares them, for example + or &lt;. Arithmetic operators calculate, comparison operators compare.
 
 The operators in the spreadsheet and what they give:
 - Sign | Meaning | Result
@@ -68,7 +68,9 @@ Try it. Select a cell, type a calculation or a comparison and press Enter. Type 
 
 Interactive: A spreadsheet with four formulas: A1 =2+3\*4 gives 14 (number). B1 =(2+3)\*4 gives 20 (number). A2 =2.5\*4=10 gives TRUE (Boolean value). B2 =40>62 gives FALSE (Boolean value). With JavaScript you can change the formulas and type your own.
 
-="Waffle"+2 gives the error value #VALUE!, because you cannot do sums with text. Most spreadsheet programs quietly turn text that looks like a number into a number: ="3"+2 gives 5 there. ="Hello"+2 gives #VALUE! there too. Our sheet deliberately does not turn it into a number, so that you can still see the type.
+- **error value**: What a cell shows when the calculation is not possible. #VALUE! means the wrong type, for example text in a sum. #DIV/0! means divided by 0.
+
+="Waffle"+2 gives #VALUE!, because you cannot do sums with text. Most spreadsheet programs quietly turn text that looks like a number into a number: ="3"+2 gives 5 there. ="Hello"+2 gives #VALUE! there too. Our sheet deliberately does not turn it into a number, so that you can still see the type. For the same reason it only compares values of the same type: ="Juice"&lt;3 gives #VALUE! in our sheet, while many programs give TRUE or FALSE for it.
 
 ### Practice
 

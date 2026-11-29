@@ -11,7 +11,7 @@
     <meta name="lernapps-archetype" content="explainer" />
     <link rel="alternate" hreflang="de" href="../../funktionen/datenflussdiagramm/" />
     <link rel="alternate" hreflang="en" href="../../en/funktionen/datenflussdiagramm/" />
-    <script type="module" crossorigin src="../../assets/islands-BtKd8iD7.js"></script>
+    <script type="module" crossorigin src="../../assets/islands-BxhgQ2S2.js"></script>
     <meta name="robots" content="noindex" />
   </head>
   <body>
@@ -97,8 +97,8 @@
 <script type="application/json" class="explainer-component-props">{"sprache":"de","name":"Datenfluss der Kasse, je Zelle ein Kasten","namen":[{"z":"B2","text":"Preis Waffel"},{"z":"C2","text":"Waffeln"},{"z":"B3","text":"Preis Saft"},{"z":"C3","text":"Saft"},{"z":"D2","text":"Waffeln €"},{"z":"D3","text":"Saft €"},{"z":"D4","text":"zusammen"}],"zellen":[{"z":"B2","w":2.5},{"z":"C2","w":40},{"z":"B3","w":1.5},{"z":"C3","w":62},{"z":"D2","f":"=B2*C2"},{"z":"D3","f":"=B3*C3"},{"z":"D4","f":"=D2+D3"}]}</script>
 </div>
 </div>
-<div class="explainer-block" data-block="idee/4" data-block-id="75da351d" data-block-type="text" data-block-order="6">
-<div class="block-text"><p>Ein Pfeil sagt nicht, was zuerst passiert ist. Er sagt: Hier fließen Daten hin. Die Pfeilspitze zeigt immer auf die Zelle, die rechnet.</p>
+<div class="explainer-block" data-block="idee/4" data-block-id="6f4cf918" data-block-type="text" data-block-order="6">
+<div class="block-text"><p>Ein Pfeil sagt nicht, wann jemand etwas eingetippt hat. Er sagt: Diese Zelle braucht den Wert von jener. Die Pfeilspitze zeigt immer auf die Zelle, die rechnet. Darum rechnet das Blatt in Pfeilrichtung neu.</p>
 <p>So zeichnest du das Diagramm: Schreib für jede Zelle einen Kasten. Lies jede Formel und zieh von jeder Zelle darin einen Pfeil zur Formelzelle. Feste Zahlen in der Formel bekommen keinen Pfeil.</p></div>
 </div>
 </section>
@@ -115,7 +115,7 @@
 <script type="application/json" class="explainer-exercise-data">{"kind":"generated","lang":"de","spec":{"type":"generated","id":"pfeile-zaehlen","given":{"e":{"pick":1,"from":{"data":"datenfluesse"}}},"task":{"text":{"de":"Eine Zelle enthält die Formel {{e.formel}}. Wie viele Pfeile führen im Datenflussdiagramm in diese Zelle?","en":"A cell holds the formula {{e.formel}}. How many arrows lead into this cell in the data flow diagram?"}},"answer":{"value":"e.pfeile","compare":{"number":{"format":"integer"}}},"mistakes":[{"value":"e.falsch","message":{"de":"{{e.warum}}","en":"{{e.warum}}"}}],"hint":{"de":"Zähl die verschiedenen Zellen, aus denen die Formel liest.","en":"Count the different cells the formula reads from."}},"templates":{"de":{"task":"Eine Zelle enthält die Formel ⟦e.formel⟧. Wie viele Pfeile führen im Datenflussdiagramm in diese Zelle?","steps":[],"hint":"Zähl die verschiedenen Zellen, aus denen die Formel liest.","messages":["⟦e.warum⟧"]}},"data":{"datenfluesse":[{"formel":{"de":"=B2*C2","en":"=B2*C2"},"pfeile":2,"falsch":3,"warum":{"de":"Zähl nur die Zellen, aus denen die Formel liest. Die Formelzelle selbst ist das Ziel, nicht die Quelle.","en":"Only count the cells the formula reads from. The formula cell itself is the target, not a source."}},{"formel":{"de":"=D2+D3+D4","en":"=D2+D3+D4"},"pfeile":3,"falsch":4,"warum":{"de":"Zähl nur die Zellen, aus denen die Formel liest. Die Formelzelle selbst ist das Ziel, nicht die Quelle.","en":"Only count the cells the formula reads from. The formula cell itself is the target, not a source."}},{"formel":{"de":"=B2*B2","en":"=B2*B2"},"pfeile":1,"falsch":2,"warum":{"de":"B2 steht zweimal in der Formel, aber es ist nur eine Zelle. Aus einer Zelle kommt ein Pfeil.","en":"B2 appears twice in the formula, but it is only one cell. One cell gives one arrow."}},{"formel":{"de":"=(B3+C3)*B3","en":"=(B3+C3)*B3"},"pfeile":2,"falsch":3,"warum":{"de":"B3 steht zweimal in der Formel, aber es ist nur eine Zelle. Aus einer Zelle kommt ein Pfeil.","en":"B3 appears twice in the formula, but it is only one cell. One cell gives one arrow."}},{"formel":{"de":"=D4*B7","en":"=D4*B7"},"pfeile":2,"falsch":3,"warum":{"de":"Zähl nur die Zellen, aus denen die Formel liest. Die Formelzelle selbst ist das Ziel, nicht die Quelle.","en":"Only count the cells the formula reads from. The formula cell itself is the target, not a source."}},{"formel":{"de":"=C2*2,5","en":"=C2*2.5"},"pfeile":1,"falsch":2,"warum":{"de":"2,5 ist eine feste Zahl, keine Zelle. Pfeile kommen nur aus Zellen.","en":"2.5 is a fixed number, not a cell. Arrows only come from cells."}},{"formel":{"de":"=D2-D3+D2","en":"=D2-D3+D2"},"pfeile":2,"falsch":3,"warum":{"de":"D2 steht zweimal in der Formel, aber es ist nur eine Zelle. Aus einer Zelle kommt ein Pfeil.","en":"D2 appears twice in the formula, but it is only one cell. One cell gives one arrow."}}]},"seeds":[1,2,3,4,5,10,14],"texts":{"newTask":"Neue Aufgabe","practice":"Übe selbst, mit immer neuen Aufgaben:","hint":"Tipp","solution":"Lösung","taskNumber":"Aufgabe Nr. {n}"}}</script>
 </div>
 </div>
-<div class="explainer-block" data-block="uebung/2" data-block-id="7ea988f3" data-block-type="multiple-choice" data-block-order="8">
+<div class="explainer-block" data-block="uebung/2" data-block-id="8f505bf9" data-block-type="multiple-choice" data-block-order="8">
 <div class="explainer-exercise explainer-question" id="welche-pfeile">
 <p class="explainer-exercise-label">Aufgabe</p>
 <div class="question" id="frage-welche-pfeile" data-id="welche-pfeile" data-type="multiple-choice">
@@ -133,7 +133,7 @@
 <li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>D4 → E4</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>E4 liest aus D4. Der Pfeil führt von D4 zu E4.</p></li>
 <li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>B7 → E4</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>E4 liest auch aus B7. Auch hier führt ein Pfeil zu E4.</p></li>
 <li class="question-info" data-option="2"><p class="question-info-head"><strong>E4 → D4</strong></p><p>Die Richtung stimmt nicht. Die Spitze zeigt auf die Zelle, die rechnet, also auf E4.</p></li>
-<li class="question-info" data-option="3"><p class="question-info-head"><strong>D2 → E4</strong></p><p>E4 liest nicht selbst aus D2. Die Daten von D2 kommen über D4 an, dafür gibt es schon den Pfeil D2 → D4.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>D2 → E4</strong></p><p>D2 steht nicht in der Formel von E4. Einen Pfeil zu E4 bekommen nur die Zellen, die direkt in ihrer Formel stehen.</p></li>
 </ul>
 <p class="question-explanation">Ein Pfeil führt nur von den Zellen, die direkt in der Formel stehen, zur Formelzelle.</p>
 </div>
@@ -145,11 +145,11 @@
 <li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>D4 → E4</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>E4 liest aus D4. Der Pfeil führt von D4 zu E4.</p></li>
 <li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>B7 → E4</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>E4 liest auch aus B7. Auch hier führt ein Pfeil zu E4.</p></li>
 <li class="question-info" data-option="2"><p class="question-info-head"><strong>E4 → D4</strong></p><p>Die Richtung stimmt nicht. Die Spitze zeigt auf die Zelle, die rechnet, also auf E4.</p></li>
-<li class="question-info" data-option="3"><p class="question-info-head"><strong>D2 → E4</strong></p><p>E4 liest nicht selbst aus D2. Die Daten von D2 kommen über D4 an, dafür gibt es schon den Pfeil D2 → D4.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>D2 → E4</strong></p><p>D2 steht nicht in der Formel von E4. Einen Pfeil zu E4 bekommen nur die Zellen, die direkt in ihrer Formel stehen.</p></li>
 </ul>
 <p class="question-explanation">Ein Pfeil führt nur von den Zellen, die direkt in der Formel stehen, zur Formelzelle.</p>
 </details>
-<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"welche-pfeile","text":"Selin schreibt in E4 die Formel =D4*B7 für den Anteil der Schülervertretung. Welche Pfeile kommen dafür ins Datenflussdiagramm? Wähle alle passenden.","explanation":"Ein Pfeil führt nur von den Zellen, die direkt in der Formel stehen, zur Formelzelle.","links":[],"type":"multiple-choice","options":[{"text":"D4 → E4","correct":true,"info":"E4 liest aus D4. Der Pfeil führt von D4 zu E4."},{"text":"B7 → E4","correct":true,"info":"E4 liest auch aus B7. Auch hier führt ein Pfeil zu E4."},{"text":"E4 → D4","correct":false,"info":"Die Richtung stimmt nicht. Die Spitze zeigt auf die Zelle, die rechnet, also auf E4."},{"text":"D2 → E4","correct":false,"info":"E4 liest nicht selbst aus D2. Die Daten von D2 kommen über D4 an, dafür gibt es schon den Pfeil D2 → D4."}]},"rendered":{}}</script>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"welche-pfeile","text":"Selin schreibt in E4 die Formel =D4*B7 für den Anteil der Schülervertretung. Welche Pfeile kommen dafür ins Datenflussdiagramm? Wähle alle passenden.","explanation":"Ein Pfeil führt nur von den Zellen, die direkt in der Formel stehen, zur Formelzelle.","links":[],"type":"multiple-choice","options":[{"text":"D4 → E4","correct":true,"info":"E4 liest aus D4. Der Pfeil führt von D4 zu E4."},{"text":"B7 → E4","correct":true,"info":"E4 liest auch aus B7. Auch hier führt ein Pfeil zu E4."},{"text":"E4 → D4","correct":false,"info":"Die Richtung stimmt nicht. Die Spitze zeigt auf die Zelle, die rechnet, also auf E4."},{"text":"D2 → E4","correct":false,"info":"D2 steht nicht in der Formel von E4. Einen Pfeil zu E4 bekommen nur die Zellen, die direkt in ihrer Formel stehen."}]},"rendered":{}}</script>
 </div>
 </div>
 <div class="explainer-block" data-block="uebung/3" data-block-id="12c818f1" data-block-type="ordering" data-block-order="9">
@@ -254,7 +254,7 @@
 <span class="explainer-feedback-local">Nur in diesem Browser gespeichert</span>
 <button type="button" class="explainer-feedback-off">Beenden</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-tabellen","app":"Rechnen mit Tabellen","root":"../../","repository":"lernapps/informatik-tabellen","revision":"5a2a473","page":{"title":"Das Datenflussdiagramm","order":6}}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-tabellen","app":"Rechnen mit Tabellen","root":"../../","repository":"lernapps/informatik-tabellen","revision":"7e9b515","page":{"title":"Das Datenflussdiagramm","order":6}}</script>
 </aside>
 </template>
 <nav class="explainer-pager" aria-label="Weiterblättern"><a rel="prev" href="../../formeln/bezuege/">Zurück: Formeln kopieren mit relativen und absoluten Bezügen</a><a rel="next" href="../../funktionen/funktionen-verschachteln/">Weiter: Funktionen nutzen und verschachteln</a></nav>

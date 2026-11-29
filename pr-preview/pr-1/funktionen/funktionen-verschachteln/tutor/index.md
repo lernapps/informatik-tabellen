@@ -45,7 +45,7 @@ SUMME, MITTELWERT und WENN nutzen und ineinander verschachteln, erst im Datenflu
 
 Du kannst Formeln schreiben, Bedingungen verknüpfen und Datenflüsse zeichnen. Auf dieser Seite nutzt du fertige Funktionen und steckst eine Funktion in eine andere.
 
-**Jona:** Waffeln 100 €, Saft 93 €, Kuchen 70 €, Lose 45 €.
+**Jona:** Das Fest ist vorbei. Waffeln 215 €, Saft 93 €, Kuchen 70 €, Lose 45 €.
 
 **Frau Berg:** Und? Reicht das für die Klassenfahrt?
 
@@ -59,17 +59,17 @@ Drei Funktionen der Kasse. D2:D5 heißt „D2 bis D5“.:
 - Funktion | Was sie tut
 - SUMME | zählt alle Zahlen zusammen: =SUMME(D2:D5)
 - MITTELWERT | Summe geteilt durch die Zahl der Werte, leere Zellen zählen nicht: =MITTELWERT(D2:D5)
-- WENN | prüft eine Bedingung und gibt den ersten Wert bei WAHR, den zweiten bei FALSCH: =WENN(D6>=300; "ja"; "nein")
+- WENN | prüft eine Bedingung und gibt bei WAHR den Dann-Wert, bei FALSCH den Sonst-Wert: =WENN(Bedingung; Dann-Wert; Sonst-Wert)
 
-- **verschachteln**: Eine Funktion steht als Argument in einer anderen. Gerechnet wird von innen nach außen.
+- **verschachteln**: Eine Funktion steht in den Klammern einer anderen, zum Beispiel in ihrer Bedingung. Gerechnet wird von innen nach außen.
 
 Frau Berg will in D7 lesen: „Ziel erreicht“, wenn die Summe mindestens 300 € ist, sonst „weiter“. Selin plant die Formel erst im Datenflussdiagramm. Links siehst du die Zellen, rechts dieselbe Formel aufgeklappt in ihre Rechenschritte.
 
-Interaktiv: Zwei Datenflussdiagramme derselben Formel. Links je Zelle ein Kasten: D2 (100), D3 (93), D4 (70) und D5 (45) haben je einen Pfeil zu D7 mit der Formel =WENN(SUMME(D2:D5)>=300; "Ziel erreicht"; "weiter"). Rechts dieselbe Formel je Rechenschritt: Der Bereich D2:D5 führt zu SUMME (308). SUMME und die Zahl 300 führen zu >= (WAHR). >=, der Text „Ziel erreicht“ und der Text „weiter“ führen zu WENN („Ziel erreicht“). WENN führt zu D7.
+Interaktiv: Zwei Datenflussdiagramme derselben Formel. Links je Zelle ein Kasten: D2 (215), D3 (93), D4 (70) und D5 (45) haben je einen Pfeil zu D7 mit der Formel =WENN(SUMME(D2:D5)>=300; "Ziel erreicht"; "weiter"). Rechts dieselbe Formel je Rechenschritt: Der Bereich D2:D5 führt zu SUMME (423). SUMME und die Zahl 300 führen zu >= (WAHR). >=, der Text „Ziel erreicht“ und der Text „weiter“ führen zu WENN („Ziel erreicht“). WENN führt zu D7.
 
 Beide Bilder zeigen denselben Fluss. Rechts siehst du die Reihenfolge von innen nach außen. Erst rechnet SUMME, dann vergleicht >= mit 300, dann wählt WENN einen der beiden Texte. Jetzt steht die Formel im Blatt. Ändere eine Zahl, bis die Summe unter 300 fällt.
 
-Interaktiv: Die Kasse im Rechenblatt: D2 100, D3 93, D4 70, D5 45. In D7 steht =WENN(SUMME(D2:D5)>=300; "Ziel erreicht"; "weiter") und zeigt „Ziel erreicht“. Sinkt die Summe unter 300, zeigt D7 „weiter“.
+Interaktiv: Die Kasse im Rechenblatt: D2 215, D3 93, D4 70, D5 45. In D7 steht =WENN(SUMME(D2:D5)>=300; "Ziel erreicht"; "weiter") und zeigt „Ziel erreicht“. Sinkt die Summe unter 300, zeigt D7 „weiter“.
 
 ### Übung
 
@@ -91,10 +91,10 @@ Du kannst jetzt mit Datentypen rechnen und vergleichen, Formeln mit relativen un
 
 ### Aufgabe dreihundert-geschafft
 
-- Aufgabe: Waffeln 100 €, Saft 93 €, Kuchen 70 € und Lose 45 € sind zusammen mindestens 300 €.
+- Aufgabe: Waffeln 215 €, Saft 93 €, Kuchen 70 € und Lose 45 € sind zusammen mindestens 300 €.
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
 - Lösung: Die Aussage stimmt.
-- Erklärung: 100 + 93 + 70 + 45 = 308. Das ist mehr als 300. Gleich prüft das Blatt das selbst.
+- Erklärung: 215 + 93 + 70 + 45 = 423. Das ist mehr als 300. Gleich prüft das Blatt das selbst.
 - Link: [../?via=tutor#dreihundert-geschafft](../?via=tutor#dreihundert-geschafft)
 
 ### Aufgabe innen-nach-aussen
@@ -122,8 +122,8 @@ Du kannst jetzt mit Datentypen rechnen und vergleichen, Formeln mit relativen un
 - Aufgabe: Welche dieser Formeln sind verschachtelt? Wähle alle passenden.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ =WENN(SUMME(D2:D5)>=300; "ja"; "nein") – SUMME steht als Argument in WENN.
-  - ✓ =WENN(UND(D2>0; D3>0); 1; 0) – UND steht als Argument in WENN.
+  - ✓ =WENN(SUMME(D2:D5)>=300; "ja"; "nein") – SUMME steht in der Bedingung von WENN.
+  - ✓ =WENN(UND(D2>0; D3>0); 1; 0) – UND ist die Bedingung von WENN.
   - ✗ =SUMME(D2:D5) – Hier steht nur eine Funktion. In ihr steckt keine andere.
   - ✗ =D2+D3+D4+D5 – Hier steht gar keine Funktion, nur Rechenzeichen.
 - Lösung: =WENN(SUMME(D2:D5)>=300; "ja"; "nein"); =WENN(UND(D2>0; D3>0); 1; 0)
@@ -145,7 +145,7 @@ Du kannst jetzt mit Datentypen rechnen und vergleichen, Formeln mit relativen un
 
 ```
 Nr. | Aufgabe | Lösung | F1 | F3
-1 | Schreib in D7 eine Formel mit einer Funktion, die die Einnahmen in D2 bis D5 zusammenzählt. | =SUMME(D2:D5) | =308 | SUMME(D2:D5)
-2 | Schreib in D7 eine Formel, die den Mittelwert der Einnahmen in D2 bis D5 ausrechnet. | =MITTELWERT(D2:D5) | =77 | MITTELWERT(D2:D5)
+1 | Schreib in D7 eine Formel mit einer Funktion, die die Einnahmen in D2 bis D5 zusammenzählt. | =SUMME(D2:D5) | =423 | SUMME(D2:D5)
+2 | Schreib in D7 eine Formel, die den Mittelwert der Einnahmen in D2 bis D5 ausrechnet. | =MITTELWERT(D2:D5) | =105,75 | MITTELWERT(D2:D5)
 3 | Schreib in D7 eine verschachtelte Formel: Sie zeigt „Ziel erreicht“, wenn die Summe von D2 bis D5 mindestens 300 ist, sonst „weiter“. | =WENN(SUMME(D2:D5)>=300;"Ziel erreicht";"weiter") | =Ziel erreicht | WENN(SUMME(D2:D5)>=300;"Ziel erreicht";"weiter")
 ```

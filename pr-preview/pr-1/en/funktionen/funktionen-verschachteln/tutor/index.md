@@ -45,7 +45,7 @@ Use SUM, AVERAGE and IF and nest them inside each other, first in the data flow 
 
 You can write formulas, combine conditions and draw data flows. On this page you use ready-made functions and put one function inside another.
 
-**Jona:** Waffles €100, juice €93, cake €70, raffle €45.
+**Jona:** The fair is over. Waffles €215, juice €93, cake €70, raffle €45.
 
 **Frau Berg:** So? Is that enough for the class trip?
 
@@ -59,17 +59,17 @@ Three functions for the till. D2:D5 means “D2 to D5”.:
 - Function | What it does
 - SUM | adds up all the numbers: =SUM(D2:D5)
 - AVERAGE | total divided by the number of values, empty cells do not count: =AVERAGE(D2:D5)
-- IF | checks a condition and gives the first value if TRUE, the second if FALSE: =IF(D6>=300, "yes", "no")
+- IF | checks a condition and gives the value if true when TRUE, the value if false when FALSE: =IF(condition, value if true, value if false)
 
-- **nest**: One function is an argument inside another. The calculation goes from the inside out.
+- **nest**: One function is inside the brackets of another, for example in its condition. The calculation goes from the inside out.
 
 Frau Berg wants to read in D7: “goal reached” if the total is at least €300, otherwise “not yet”. Selin plans the formula in the data flow diagram first. On the left you see the cells, on the right the same formula opened up into its steps.
 
-Interactive: Two data flow diagrams of the same formula. On the left, one box per cell: D2 (100), D3 (93), D4 (70) and D5 (45) each have an arrow to D7 with the formula =IF(SUM(D2:D5)>=300, "goal reached", "not yet"). On the right, the same formula step by step: the range D2:D5 leads to SUM (308). SUM and the number 300 lead to >= (TRUE). >=, the text “goal reached” and the text “not yet” lead to IF (“goal reached”). IF leads to D7.
+Interactive: Two data flow diagrams of the same formula. On the left, one box per cell: D2 (215), D3 (93), D4 (70) and D5 (45) each have an arrow to D7 with the formula =IF(SUM(D2:D5)>=300, "goal reached", "not yet"). On the right, the same formula step by step: the range D2:D5 leads to SUM (423). SUM and the number 300 lead to >= (TRUE). >=, the text “goal reached” and the text “not yet” lead to IF (“goal reached”). IF leads to D7.
 
 Both pictures show the same flow. On the right you see the order from the inside out. First SUM works out the total, then >= compares it with 300, then IF chooses one of the two texts. Now the formula is in the sheet. Change a number until the total drops below 300.
 
-Interactive: The till in the spreadsheet: D2 100, D3 93, D4 70, D5 45. D7 holds =IF(SUM(D2:D5)>=300, "goal reached", "not yet") and shows “goal reached”. If the total drops below 300, D7 shows “not yet”.
+Interactive: The till in the spreadsheet: D2 215, D3 93, D4 70, D5 45. D7 holds =IF(SUM(D2:D5)>=300, "goal reached", "not yet") and shows “goal reached”. If the total drops below 300, D7 shows “not yet”.
 
 ### Practice
 
@@ -91,10 +91,10 @@ You can now calculate and compare with data types, write and copy formulas with 
 
 ### Exercise dreihundert-geschafft
 
-- Task: Waffles €100, juice €93, cake €70 and raffle €45 add up to at least €300.
+- Task: Waffles €215, juice €93, cake €70 and raffle €45 add up to at least €300.
 - Answer format: choose “true” or “false”
 - Solution: The statement is true.
-- Explanation: 100 + 93 + 70 + 45 = 308. That is more than 300. In a moment the sheet checks this by itself.
+- Explanation: 215 + 93 + 70 + 45 = 423. That is more than 300. In a moment the sheet checks this by itself.
 - Link: [../?via=tutor#dreihundert-geschafft](../?via=tutor#dreihundert-geschafft)
 
 ### Exercise innen-nach-aussen
@@ -122,8 +122,8 @@ You can now calculate and compare with data types, write and copy formulas with 
 - Task: Which of these formulas are nested? Choose all that fit.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ =IF(SUM(D2:D5)>=300, "yes", "no") – SUM is an argument inside IF.
-  - ✓ =IF(AND(D2>0, D3>0), 1, 0) – AND is an argument inside IF.
+  - ✓ =IF(SUM(D2:D5)>=300, "yes", "no") – SUM is inside the condition of IF.
+  - ✓ =IF(AND(D2>0, D3>0), 1, 0) – AND is the condition of IF.
   - ✗ =SUM(D2:D5) – There is only one function here. No other one is inside it.
   - ✗ =D2+D3+D4+D5 – There is no function here at all, just operators.
 - Solution: =IF(SUM(D2:D5)>=300, "yes", "no"); =IF(AND(D2>0, D3>0), 1, 0)
@@ -145,7 +145,7 @@ You can now calculate and compare with data types, write and copy formulas with 
 
 ```
 No. | Aufgabe | Solution | F1 | F3
-1 | Write a formula in D7 with a function that adds up the takings in D2 to D5. | =SUM(D2:D5) | =308 | SUM(D2:D5)
-2 | Write a formula in D7 that works out the average of the takings in D2 to D5. | =AVERAGE(D2:D5) | =77 | AVERAGE(D2:D5)
+1 | Write a formula in D7 with a function that adds up the takings in D2 to D5. | =SUM(D2:D5) | =423 | SUM(D2:D5)
+2 | Write a formula in D7 that works out the average of the takings in D2 to D5. | =AVERAGE(D2:D5) | =105.75 | AVERAGE(D2:D5)
 3 | Write a nested formula in D7: it shows “goal reached” if the total of D2 to D5 is at least 300, otherwise “not yet”. | =IF(SUM(D2:D5)>=300,"goal reached","not yet") | =goal reached | IF(SUM(D2:D5)>=300,"goal reached","not yet")
 ```
