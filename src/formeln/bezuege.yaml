@@ -248,8 +248,6 @@ blocks:
         explanation:
           de: Ein \$ hält genau den Teil fest, vor dem es steht. D\$4 ist ein gemischter Bezug.
           en: A \$ keeps exactly the part fixed that it stands before. D\$4 is a mixed reference.
-      # TODO(app-templates $): im matching zeigt die Auswahlliste \$ roh, die Lösungszeile setzt $…$ als Formel;
-      # nach dem Fix das Paar =$A$1 → =$A$1 wieder aufnehmen
       - type: matching
         id: zwei-runter-eins-rechts
         text:
@@ -259,11 +257,13 @@ blocks:
           - left: { de: "=A1", en: "=A1" }
             right: { de: "=B3", en: "=B3" }
           - left: { de: "=\\$A1", en: "=\\$A1" }
-            right: { de: "=$A3", en: "=$A3" }
+            right: { de: "=\\$A3", en: "=\\$A3" }
           - left: { de: "=A\\$1", en: "=A\\$1" }
-            right: { de: "=B$1", en: "=B$1" }
+            right: { de: "=B\\$1", en: "=B\\$1" }
           - left: { de: "=C1", en: "=C1" }
             right: { de: "=D3", en: "=D3" }
+          - left: { de: "=\\$A\\$1", en: "=\\$A\\$1" }
+            right: { de: "=\\$A\\$1", en: "=\\$A\\$1" }
         distractors:
           - { de: "=A3", en: "=A3" }
           - { de: "=B1", en: "=B1" }
