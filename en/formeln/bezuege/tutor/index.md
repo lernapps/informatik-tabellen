@@ -160,7 +160,7 @@ No. | r | n | Solution | F1 | F2 | F3
 
 - Task: A formula is in B2. Selin copies it to C4: one column to the right and two rows down. So both move at once. What does each reference become?
 - Answer format: match each item on the left with one on the right
-- Solution: =A1 – =B3; =\$A1 – =$A3; =A\$1 – =B$1; =C1 – =D3
+- Solution: =A1 – =B3; =\$A1 – =$A3; =A\$1 – =B$1; =C1 – =D3; =\$A\$1 – =$A$1
 - Explanation: A part without \$ moves along (column +1, row +2). A part with \$ stays put.
 - Link: [../?via=tutor#zwei-runter-eins-rechts](../?via=tutor#zwei-runter-eins-rechts)
 

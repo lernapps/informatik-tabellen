@@ -160,7 +160,7 @@ Nr. | r | n | Lösung | F1 | F2 | F3
 
 - Aufgabe: Eine Formel steht in B2. Selin kopiert sie nach C4: eine Spalte nach rechts und zwei Zeilen nach unten. Beides wandert also zugleich. Was wird aus jedem Bezug?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: =A1 – =B3; =\$A1 – =$A3; =A\$1 – =B$1; =C1 – =D3
+- Lösung: =A1 – =B3; =\$A1 – =$A3; =A\$1 – =B$1; =C1 – =D3; =\$A\$1 – =$A$1
 - Erklärung: Ohne \$ wandert ein Teil mit (Spalte +1, Zeile +2). Mit \$ bleibt er stehen.
 - Link: [../?via=tutor#zwei-runter-eins-rechts](../?via=tutor#zwei-runter-eins-rechts)
 
