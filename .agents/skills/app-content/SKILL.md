@@ -74,8 +74,9 @@ Die Selbsteinschätzung je Kapitel steht in `chapter.yaml` (`selfAssessment`), j
   value.
 - „verschachteln“, nie „verketten“: VERKETTEN ist in deutschen Programmen eine Textfunktion.
 - Formeln: Deutsch mit deutschen Funktionsnamen, `;` und Dezimalkomma (`=WENN(D6>=300;"Ziel";"weiter")`); Englisch
-  mit englischen Namen, `,` und Punkt (`=IF(D6>=300,"goal","not yet")`). In Props stehen Formeln immer englisch; die
-  Komponenten übertragen sie (`uebertrage` in `Formel.ts`).
+  mit englischen Namen, `,` und Punkt (`=IF(D6>=300,"goal","not yet")`). In Props stehen Formeln immer englisch (`formula`,
+  `solution`); stehen Texte darin, als `formulaText`/`solutionText` je Sprache, weiter englisch geschrieben, nur die
+  Texte in der Sprache der Seite. Der Baustein schreibt sie auf der Seite in deren Schreibweise.
 - Fehlerwerte als Beispiele aus verbreiteten Programmen: #WERT!/#VALUE!, #DIV/0!, #NAME?, #BEZUG!/#REF!. Übungen prüfen
   die Fehlerart, nie die Schreibweise.
 - Unser Blatt wandelt Text nie in eine Zahl um ("3"+2 ergibt #WERT!) und rechnet nicht mit WAHR. Die Seite
@@ -93,8 +94,9 @@ Die Selbsteinschätzung je Kapitel steht in `chapter.yaml` (`selfAssessment`), j
   vergessen“. Vergleich als `generated` mit `compare: { choice: [WAHR, FALSCH] }`.
 - **Bedingungen verknüpfen** (logische-verknuepfungen): `generated` mit zwei Bedingungen, Fehler „ODER als
   entweder-oder“, „NICHT übersehen“; Wahrheitstafel als `table`.
-- **Formel schreiben** (formeln, bezuege, funktionen-verschachteln): Komponente `FormelAufgabe` mit `aufgaben` in den
-  Props: gezeigtes Blatt, Zielzellen, Musterformel (englisch) und Testblätter mit anderen Zahlen. `check` rechnet die
+- **Formel schreiben** (formeln, bezuege, funktionen-verschachteln): Komponente `FormelAufgabe` mit `tasks` in den
+  Props: je Aufgabe `task`, `cells`, `target`, `copyTo`, `solution` (englisch), `require` (verlangte Funktionen,
+  englisch), `vary` und `hidden` (verdeckte Blätter mit anderen Zahlen). `check` rechnet die
   Formel der Lernenden in allen Blättern und, beim Kopieren, in allen Zielzellen und vergleicht die Werte mit der
   Musterformel. Beispiel `formeln/bezuege#anteil-formel`.
 - **Kopierte Formel lesen** (bezuege): `generated` mit Zeilenversatz, Antwort ist die Zeilennummer.
@@ -105,18 +107,25 @@ Die Selbsteinschätzung je Kapitel steht in `chapter.yaml` (`selfAssessment`), j
   Darum stehen Formel, Ergebnis, typischer Fehler und Grund als Datensatz in einer Datendatei (`verknuepfungen`,
   `ergebnistypen`, `angaben`), `pick: 1`, Antwort `e.ergebnis` mit `compare: { choice: [...] }`, Fehler `e.falsch`
   mit Nachricht `{{e.grund}}`. In Datendateien `"TRUE"`/`"FALSE"` in Anführungszeichen, sonst liest YAML sie als Wahrheitswert.
-- **Formel mit Text** (WENN): `FormelAufgabe` mit `mt` (Musterformel in der Sprache der Seite), weil Texte im Ergebnis
-  je Sprache verschieden sind. Verdeckte Testblätter so wählen, dass beide Zweige vorkommen.
+- **Formel mit Text** (WENN): `FormelAufgabe` mit `solutionText` je Sprache, weil Texte im Ergebnis je Sprache
+  verschieden sind. Verdeckte Testblätter so wählen, dass beide Zweige vorkommen.
 
 ## Figures
 
+- Die drei Komponenten sind dünne Hüllen um den Baustein Rechenblatt von app-templates (`dec-spreadsheet`):
+  `Rechenblatt` um `Spreadsheet`, `FormelAufgabe` um `SpreadsheetExercise` (Logik `spreadsheetExercise` in
+  `FormelAufgabe.ts`), `Datenfluss` um `SpreadsheetFlow`. Parser, Rechnen, Gitter, Pfeile und Texte sind die des
+  Bausteins. Jede bekommt `texts: { data: texte }`: `src/data/texte.yaml` ersetzt nur die drei Texte des Bausteins, die
+  für diese App besser passen (`sheet`, `error-bool-arithmetic` mit „unser Blatt“, `error-condition` mit D6>=300);
+  `FormelAufgabe.ts` reicht sie auch an die Rückmeldungen weiter. Zellen: `{ cell, value | text | bool | formula |
+  formulaText }`.
 - `Rechenblatt` (Anzeige): Zellen nach Typ gefärbt, immer mit Symbol und Wort im Namen der Zelle: Zahl „#“ (blau
   #2f5fb3), Text „Abc“ (grau-violett), Wahrheitswert „✓/✗“ (grün #23704a), Fehler „!“ (rot). Die Farben mit Text in
   ausreichendem Kontrast, hell und dunkel.
 - Pfeile beim Kopieren: orange #a4500f von der Formelzelle zu jeder Zelle, auf die ein Bezug zeigt; ein $-Bezug hat
   einen Pfeil mit Schloss-Zeichen „$“.
 - `Datenfluss` (Anzeige): ein Kasten je Zelle, Pfeil von der Quelle zum Ziel, in Ebenen (feste Werte oben).
-  `namen` gibt jedem Kasten einen kurzen Namen, `zeigen` wählt Zellen, `aufklappen` zeigt die Formel einer Zelle in
+  `names` gibt jedem Kasten einen kurzen Namen, `show` wählt Zellen, `expand` zeigt die Formel einer Zelle in
   einem zweiten Bild je Rechenschritt (Blätter über dem Schritt, der sie braucht; Ergebnis unten). Höchstens 4 Kästen
   je Reihe, sonst wird es bei 360 px zu klein. Die Seite sagt, dass beide Sichten denselben Fluss zeigen.
 - Jedes Rechenblatt hat unter dem Gitter eine Legende der Zeichen. Bei 4 Spalten wird es kompakter; mehr als 4 Spalten
@@ -135,7 +144,7 @@ Die Selbsteinschätzung je Kapitel steht in `chapter.yaml` (`selfAssessment`), j
 1. Kompetenz aus der Karte wählen, `requires` prüfen; Ordner `src/<kapitel>/` mit `chapter.yaml`, in `src/app.yaml`
    unter `chapters` eintragen.
 2. Je Kompetenz eine Seite mit `einstieg`, `idee`, `uebung`; Chat der 9b weiterführen.
-3. Rechenblätter als `vue-component` `Rechenblatt` mit `zellen` (Formeln englisch) und `nojs`-Tabelle.
+3. Rechenblätter als `vue-component` `Rechenblatt` mit `cells` (Formeln englisch) und `nojs`-Text.
 4. Übungen aus den Mustern oben; Formeln mit `FormelAufgabe` und Testblättern.
 5. 1 bis 3 ihrer Übungen in `selfAssessment` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt.
 6. `npx vp build`, `npx --no -- lernapps check`, Ansicht bei 360 und 1280 px, Commit.
@@ -146,6 +155,9 @@ Die Selbsteinschätzung je Kapitel steht in `chapter.yaml` (`selfAssessment`), j
   (app-templates ab 0.29.4, in `matching` auf beiden Seiten ab 0.30.4); ein ungeschütztes Paar `$…$` wird zur Formel.
 - `*` in Markdown-Text zwischen Zeichen wird kursiv: in Text-Blöcken, nojs und Definitionen `\*` schreiben
   (=B2\*C2). In Übungstexten bleibt `*` wie es ist.
-- Lange Formeln ohne Leerzeichen sprengen 360 px: nach `;` bzw. `,` ein Leerzeichen setzen, Tabellen höchstens drei Spalten.
+- Lange Formeln sprengen 360 px: in Text-Blöcken nach `;` bzw. `,` ein Leerzeichen setzen, Tabellen höchstens drei
+  Spalten. (Im Rechenblatt schreibt der Baustein Formeln ohne Leerzeichen; er bricht sie selbst um.)
+- Ein Rechenblatt braucht mindestens zwei Spalten: In einer Spalte nimmt der Baustein keine Pfeiltaste an
+  (TODO(app-templates Pfeiltasten) in `werte/logische-verknuepfungen`).
 - Übungen nennen ihre Werte selbst („In D2 steht …“), nie „im Blatt oben“: sie stehen auch in der Selbsteinschätzung.
 - In `FormelAufgabe` zeigen die kopierten Zellen ihre Werte erst nach „Prüfen“ (sonst verrät das Blatt die Antwort).

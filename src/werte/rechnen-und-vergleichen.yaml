@@ -95,16 +95,15 @@ blocks:
       - type: vue-component
         component: Rechenblatt
         props:
-          sprache: { de: de, en: en }
+          texts: { data: texte }
           name: { de: Rechenblatt zum Ausprobieren, en: Spreadsheet to try things out }
           start: A1
-          bearbeiten: true
-          zellen:
-            - { z: A1, f: "=2+3*4" }
-            - { z: B1, f: "=(2+3)*4" }
-            - { z: A2, f: "=2.5*4=10" }
-            - { z: B2, f: "=40>62" }
-          texte: { data: texte }
+          editable: true
+          cells:
+            - { cell: A1, formula: "=2+3*4" }
+            - { cell: B1, formula: "=(2+3)*4" }
+            - { cell: A2, formula: "=2.5*4=10" }
+            - { cell: B2, formula: "=40>62" }
         nojs:
           de: |-
             Ein Rechenblatt mit vier Formeln: A1 =2+3\*4 ergibt 14 (Zahl). B1 =(2+3)\*4 ergibt 20 (Zahl). A2 =2,5\*4=10 ergibt WAHR (Wahrheitswert). B2 =40>62 ergibt FALSCH (Wahrheitswert).

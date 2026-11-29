@@ -62,26 +62,25 @@ blocks:
       - type: vue-component
         component: Rechenblatt
         props:
-          sprache: { de: de, en: en }
+          texts: { data: texte }
           name: { de: Waffelstand mit Selins Formel, en: Waffle stall with Selin's formula }
           start: C3
-          kopieren: { von: C3, nach: [C4, C5, C6] }
-          zellen:
-            - { z: A1, t: { de: Preis je Waffel, en: Price per waffle } }
-            - { z: B1, w: 2.5 }
-            - { z: A2, t: { de: Uhrzeit, en: Time } }
-            - { z: B2, t: { de: verkauft, en: sold } }
-            - { z: C2, t: { de: Einnahmen, en: Takings } }
-            - { z: A3, t: { de: 14 Uhr, en: 2 pm } }
-            - { z: B3, w: 18 }
-            - { z: C3, f: "=B3*B1" }
-            - { z: A4, t: { de: 15 Uhr, en: 3 pm } }
-            - { z: B4, w: 25 }
-            - { z: A5, t: { de: 16 Uhr, en: 4 pm } }
-            - { z: B5, w: 31 }
-            - { z: A6, t: { de: 17 Uhr, en: 5 pm } }
-            - { z: B6, w: 12 }
-          texte: { data: texte }
+          copy: { from: C3, to: [C4, C5, C6] }
+          cells:
+            - { cell: A1, text: { de: Preis je Waffel, en: Price per waffle } }
+            - { cell: B1, value: 2.5 }
+            - { cell: A2, text: { de: Uhrzeit, en: Time } }
+            - { cell: B2, text: { de: verkauft, en: sold } }
+            - { cell: C2, text: { de: Einnahmen, en: Takings } }
+            - { cell: A3, text: { de: 14 Uhr, en: 2 pm } }
+            - { cell: B3, value: 18 }
+            - { cell: C3, formula: "=B3*B1" }
+            - { cell: A4, text: { de: 15 Uhr, en: 3 pm } }
+            - { cell: B4, value: 25 }
+            - { cell: A5, text: { de: 16 Uhr, en: 4 pm } }
+            - { cell: B5, value: 31 }
+            - { cell: A6, text: { de: 17 Uhr, en: 5 pm } }
+            - { cell: B6, value: 12 }
         nojs:
           de: |-
             Ein Rechenblatt des Waffelstands. B1: Preis je Waffel 2,5 (€). Spalte A: Uhrzeit 14, 15, 16 und 17 Uhr. Spalte B: verkauft 18, 25, 31, 12. In C3 steht =B3\*B1 und ergibt 45.
@@ -125,26 +124,25 @@ blocks:
       - type: vue-component
         component: Rechenblatt
         props:
-          sprache: { de: de, en: en }
+          texts: { data: texte }
           name: { de: Waffelstand mit festem Preis, en: Waffle stall with a fixed price }
           start: C3
-          kopieren: { von: C3, nach: [C4, C5, C6] }
-          zellen:
-            - { z: A1, t: { de: Preis je Waffel, en: Price per waffle } }
-            - { z: B1, w: 2.5 }
-            - { z: A2, t: { de: Uhrzeit, en: Time } }
-            - { z: B2, t: { de: verkauft, en: sold } }
-            - { z: C2, t: { de: Einnahmen, en: Takings } }
-            - { z: A3, t: { de: 14 Uhr, en: 2 pm } }
-            - { z: B3, w: 18 }
-            - { z: C3, f: "=B3*$B$1" }
-            - { z: A4, t: { de: 15 Uhr, en: 3 pm } }
-            - { z: B4, w: 25 }
-            - { z: A5, t: { de: 16 Uhr, en: 4 pm } }
-            - { z: B5, w: 31 }
-            - { z: A6, t: { de: 17 Uhr, en: 5 pm } }
-            - { z: B6, w: 12 }
-          texte: { data: texte }
+          copy: { from: C3, to: [C4, C5, C6] }
+          cells:
+            - { cell: A1, text: { de: Preis je Waffel, en: Price per waffle } }
+            - { cell: B1, value: 2.5 }
+            - { cell: A2, text: { de: Uhrzeit, en: Time } }
+            - { cell: B2, text: { de: verkauft, en: sold } }
+            - { cell: C2, text: { de: Einnahmen, en: Takings } }
+            - { cell: A3, text: { de: 14 Uhr, en: 2 pm } }
+            - { cell: B3, value: 18 }
+            - { cell: C3, formula: "=B3*$B$1" }
+            - { cell: A4, text: { de: 15 Uhr, en: 3 pm } }
+            - { cell: B4, value: 25 }
+            - { cell: A5, text: { de: 16 Uhr, en: 4 pm } }
+            - { cell: B5, value: 31 }
+            - { cell: A6, text: { de: 17 Uhr, en: 5 pm } }
+            - { cell: B6, value: 12 }
         nojs:
           de: |-
             Derselbe Waffelstand. In C3 steht =B3*\$B\$1 und ergibt 45. Kopiert nach C4 bis C6: C4 =B4*\$B\$1 ergibt 62,5, C5 =B5*\$B\$1 ergibt 77,5, C6 =B6*\$B\$1 ergibt 30. Der Bezug auf B3 wandert mit, \$B\$1 bleibt fest.
@@ -274,91 +272,90 @@ blocks:
         id: anteil-formel
         component: FormelAufgabe
         props:
-          sprache: { de: de, en: en }
-          texte: { data: texte }
-          aufgaben:
-            - text:
+          texts: { data: texte }
+          tasks:
+            - task:
                 de: "Von den Einnahmen jedes Stands gehen 10 % an die Schülervertretung (SV). Der Anteil steht in B7. Schreib in C2 eine Formel für den Betrag der SV. Sie wird danach nach C3 bis C5 kopiert."
                 en: "10% of each stall's takings goes to the student council. The share is in B7. Write a formula in C2 for the student council's amount. It is then copied to C3 to C5."
-              zellen:
-                - { z: A1, t: { de: Stand, en: Stall } }
-                - { z: B1, t: { de: Einnahmen, en: Takings } }
-                - { z: C1, t: { de: SV, en: Council } }
-                - { z: A2, t: { de: Waffeln, en: Waffles } }
-                - { z: B2, w: 215 }
-                - { z: A3, t: { de: Saft, en: Juice } }
-                - { z: B3, w: 180 }
-                - { z: A4, t: { de: Kuchen, en: Cake } }
-                - { z: B4, w: 260 }
-                - { z: A5, t: { de: Lose, en: Raffle } }
-                - { z: B5, w: 120 }
-                - { z: A7, t: { de: Anteil SV, en: Council share } }
-                - { z: B7, w: 0.1 }
-              ziel: C2
-              nach: [C3, C4, C5]
-              muster: "=B2*$B$7"
-              variabel: [B2, B3, B4, B5, B7]
-              tests:
-                - { w: [410, 95, 230, 175, 0.15] }
-                - { w: [120, 300, 80, 45, 0.2] }
-            - text:
+              cells:
+                - { cell: A1, text: { de: Stand, en: Stall } }
+                - { cell: B1, text: { de: Einnahmen, en: Takings } }
+                - { cell: C1, text: { de: SV, en: Council } }
+                - { cell: A2, text: { de: Waffeln, en: Waffles } }
+                - { cell: B2, value: 215 }
+                - { cell: A3, text: { de: Saft, en: Juice } }
+                - { cell: B3, value: 180 }
+                - { cell: A4, text: { de: Kuchen, en: Cake } }
+                - { cell: B4, value: 260 }
+                - { cell: A5, text: { de: Lose, en: Raffle } }
+                - { cell: B5, value: 120 }
+                - { cell: A7, text: { de: Anteil SV, en: Council share } }
+                - { cell: B7, value: 0.1 }
+              target: C2
+              copyTo: [C3, C4, C5]
+              solution: "=B2*$B$7"
+              vary: [B2, B3, B4, B5, B7]
+              hidden:
+                - { values: [410, 95, 230, 175, 0.15] }
+                - { values: [120, 300, 80, 45, 0.2] }
+            - task:
                 de: "Ben verkauft Lose. Ein Los kostet so viel, wie in B1 steht. Schreib in C3 eine Formel für die Einnahmen der Stunde. Sie wird danach nach C4 bis C6 kopiert."
                 en: "Ben sells raffle tickets. A ticket costs what is in B1. Write a formula in C3 for the takings of that hour. It is then copied to C4 to C6."
-              zellen:
-                - { z: A1, t: { de: Preis je Los, en: Price per ticket } }
-                - { z: B1, w: 1.5 }
-                - { z: A2, t: { de: Uhrzeit, en: Time } }
-                - { z: B2, t: { de: verkauft, en: sold } }
-                - { z: C2, t: { de: Einnahmen, en: Takings } }
-                - { z: A3, t: { de: 14 Uhr, en: 2 pm } }
-                - { z: B3, w: 22 }
-                - { z: A4, t: { de: 15 Uhr, en: 3 pm } }
-                - { z: B4, w: 40 }
-                - { z: A5, t: { de: 16 Uhr, en: 4 pm } }
-                - { z: B5, w: 35 }
-                - { z: A6, t: { de: 17 Uhr, en: 5 pm } }
-                - { z: B6, w: 16 }
-              ziel: C3
-              nach: [C4, C5, C6]
-              muster: "=B3*$B$1"
-              variabel: [B1, B3, B4, B5, B6]
-              tests:
-                - { w: [2, 15, 28, 33, 9] }
-                - { w: [1, 50, 12, 7, 26] }
-            - text:
+              cells:
+                - { cell: A1, text: { de: Preis je Los, en: Price per ticket } }
+                - { cell: B1, value: 1.5 }
+                - { cell: A2, text: { de: Uhrzeit, en: Time } }
+                - { cell: B2, text: { de: verkauft, en: sold } }
+                - { cell: C2, text: { de: Einnahmen, en: Takings } }
+                - { cell: A3, text: { de: 14 Uhr, en: 2 pm } }
+                - { cell: B3, value: 22 }
+                - { cell: A4, text: { de: 15 Uhr, en: 3 pm } }
+                - { cell: B4, value: 40 }
+                - { cell: A5, text: { de: 16 Uhr, en: 4 pm } }
+                - { cell: B5, value: 35 }
+                - { cell: A6, text: { de: 17 Uhr, en: 5 pm } }
+                - { cell: B6, value: 16 }
+              target: C3
+              copyTo: [C4, C5, C6]
+              solution: "=B3*$B$1"
+              vary: [B1, B3, B4, B5, B6]
+              hidden:
+                - { values: [2, 15, 28, 33, 9] }
+                - { values: [1, 50, 12, 7, 26] }
+            - task:
                 de: "Saft gibt es klein und groß. Die Preise stehen in A2 und A3, die Anzahl der Becher in B1 bis D1. Schreib in B2 eine Formel für den Betrag: Preis mal Anzahl. Sie wird nach rechts und nach unten kopiert, bis D3."
                 en: "Juice comes in small and large. The prices are in A2 and A3, the number of cups in B1 to D1. Write a formula in B2 for the amount: price times number. It is copied to the right and down, as far as D3."
-              zellen:
-                - { z: A1, t: { de: "Preis ↓ Becher →", en: "Price ↓ cups →" } }
-                - { z: B1, w: 1 }
-                - { z: C1, w: 2 }
-                - { z: D1, w: 3 }
-                - { z: A2, w: 1.5 }
-                - { z: A3, w: 2.5 }
-              ziel: B2
-              nach: [C2, D2, B3, C3, D3]
-              muster: "=$A2*B$1"
-              variabel: [A2, A3, B1, C1, D1]
-              tests:
-                - { w: [2, 3, 1, 4, 6] }
-                - { w: [1, 1.5, 2, 5, 10] }
+              cells:
+                - { cell: A1, text: { de: "Preis ↓ Becher →", en: "Price ↓ cups →" } }
+                - { cell: B1, value: 1 }
+                - { cell: C1, value: 2 }
+                - { cell: D1, value: 3 }
+                - { cell: A2, value: 1.5 }
+                - { cell: A3, value: 2.5 }
+              target: B2
+              copyTo: [C2, D2, B3, C3, D3]
+              solution: "=$A2*B$1"
+              vary: [A2, A3, B1, C1, D1]
+              hidden:
+                - { values: [2, 3, 1, 4, 6] }
+                - { values: [1, 1.5, 2, 5, 10] }
         examples:
           accepted:
-            - { answer: { f: "=B2*$B$7", l: de }, seed: 1 }
-            - { answer: { f: "=$B$7*B2", l: de }, seed: 1 }
-            - { answer: { f: "=B2*B$7", l: de }, seed: 1 }
-            - { answer: { f: "=B3*$B$1", l: de }, seed: 2 }
-            - { answer: { f: "=$A2*B$1", l: de }, seed: 3 }
-            - { answer: { f: "=B$1*$A2", l: de }, seed: 3 }
+            - { answer: { formula: "=B2*$B$7", lang: de }, seed: 1 }
+            - { answer: { formula: "=$B$7*B2", lang: de }, seed: 1 }
+            - { answer: { formula: "=B2*B$7", lang: de }, seed: 1 }
+            - { answer: { formula: "=B3*$B$1", lang: de }, seed: 2 }
+            - { answer: { formula: "=$A2*B$1", lang: de }, seed: 3 }
+            - { answer: { formula: "=B$1*$A2", lang: de }, seed: 3 }
           rejected:
-            - { answer: { f: "=B2*B7", l: de }, seed: 1 }
-            - { answer: { f: "=B2*0,1", l: de }, seed: 1 }
-            - { answer: { f: "=34", l: de }, seed: 1 }
-            - { answer: { f: "B2*$B$7", l: de }, seed: 1 }
-            - { answer: { f: "=B3*B1", l: de }, seed: 2 }
-            - { answer: { f: "=A2*B1", l: de }, seed: 3 }
-            - { answer: { f: "=$A$2*B$1", l: de }, seed: 3 }
-            - { answer: { f: "=$A2*$B$1", l: de }, seed: 3 }
+            - { answer: { formula: "=B2*B7", lang: de }, seed: 1 }
+            - { answer: { formula: "=B2*0,1", lang: de }, seed: 1 }
+            - { answer: { formula: "=34", lang: de }, seed: 1 }
+            - { answer: { formula: "B2*$B$7", lang: de }, seed: 1 }
+            - { answer: { formula: "=B3*B1", lang: de }, seed: 2 }
+            - { answer: { formula: "=A2*B1", lang: de }, seed: 3 }
+            - { answer: { formula: "=$A$2*B$1", lang: de }, seed: 3 }
+            - { answer: { formula: "=$A2*$B$1", lang: de }, seed: 3 }
       - type: text
         text:
           de: |-

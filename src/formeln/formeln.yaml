@@ -74,26 +74,25 @@ blocks:
       - type: vue-component
         component: Rechenblatt
         props:
-          sprache: { de: de, en: en }
+          texts: { data: texte }
           name: { de: Kasse mit Formeln, en: Till with formulas }
           start: C2
-          bearbeiten: true
-          zellen:
-            - { z: A1, t: { de: Stand, en: Stall } }
-            - { z: B1, t: { de: Preis, en: Price } }
-            - { z: C1, t: { de: verkauft, en: Sold } }
-            - { z: D1, t: { de: Einnahmen, en: Takings } }
-            - { z: A2, t: { de: Waffeln, en: Waffles } }
-            - { z: B2, w: 2.5 }
-            - { z: C2, w: 40 }
-            - { z: D2, f: "=B2*C2" }
-            - { z: A3, t: { de: Saft, en: Juice } }
-            - { z: B3, w: 1.5 }
-            - { z: C3, w: 62 }
-            - { z: D3, f: "=B3*C3" }
-            - { z: A4, t: { de: zusammen, en: Total } }
-            - { z: D4, f: "=D2+D3" }
-          texte: { data: texte }
+          editable: true
+          cells:
+            - { cell: A1, text: { de: Stand, en: Stall } }
+            - { cell: B1, text: { de: Preis, en: Price } }
+            - { cell: C1, text: { de: verkauft, en: Sold } }
+            - { cell: D1, text: { de: Einnahmen, en: Takings } }
+            - { cell: A2, text: { de: Waffeln, en: Waffles } }
+            - { cell: B2, value: 2.5 }
+            - { cell: C2, value: 40 }
+            - { cell: D2, formula: "=B2*C2" }
+            - { cell: A3, text: { de: Saft, en: Juice } }
+            - { cell: B3, value: 1.5 }
+            - { cell: C3, value: 62 }
+            - { cell: D3, formula: "=B3*C3" }
+            - { cell: A4, text: { de: zusammen, en: Total } }
+            - { cell: D4, formula: "=D2+D3" }
         nojs:
           de: |-
             Die Kasse mit Formeln. Waffeln: Preis 2,5, verkauft 40, Einnahmen in D2 =B2\*C2 ergibt 100. Saft: Preis 1,5, verkauft 62, Einnahmen in D3 =B3\*C3 ergibt 93. Zusammen in D4 =D2+D3 ergibt 193.
@@ -167,60 +166,59 @@ blocks:
         id: einnahmen-formel
         component: FormelAufgabe
         props:
-          sprache: { de: de, en: en }
-          texte: { data: texte }
-          aufgaben:
-            - text:
+          texts: { data: texte }
+          tasks:
+            - task:
                 de: "Schreib in D2 eine Formel für die Einnahmen der Waffeln: Preis mal verkaufte Anzahl."
                 en: "Write a formula in D2 for the takings from the waffles: price times number sold."
-              zellen:
-                - { z: A1, t: { de: Stand, en: Stall } }
-                - { z: B1, t: { de: Preis, en: Price } }
-                - { z: C1, t: { de: verkauft, en: Sold } }
-                - { z: D1, t: { de: Einnahmen, en: Takings } }
-                - { z: A2, t: { de: Waffeln, en: Waffles } }
-                - { z: B2, w: 2.5 }
-                - { z: C2, w: 42 }
-              ziel: D2
-              muster: "=B2*C2"
-              variabel: [B2, C2]
-              tests:
-                - { w: [3, 17] }
-                - { w: [1.5, 64] }
-            - text:
+              cells:
+                - { cell: A1, text: { de: Stand, en: Stall } }
+                - { cell: B1, text: { de: Preis, en: Price } }
+                - { cell: C1, text: { de: verkauft, en: Sold } }
+                - { cell: D1, text: { de: Einnahmen, en: Takings } }
+                - { cell: A2, text: { de: Waffeln, en: Waffles } }
+                - { cell: B2, value: 2.5 }
+                - { cell: C2, value: 42 }
+              target: D2
+              solution: "=B2*C2"
+              vary: [B2, C2]
+              hidden:
+                - { values: [3, 17] }
+                - { values: [1.5, 64] }
+            - task:
                 de: "In D2 und D3 stehen schon die Einnahmen von Waffeln und Saft. Schreib in D4 eine Formel, die beide zusammenzählt."
                 en: "D2 and D3 already hold the takings from waffles and juice. Write a formula in D4 that adds both together."
-              zellen:
-                - { z: A1, t: { de: Stand, en: Stall } }
-                - { z: B1, t: { de: Preis, en: Price } }
-                - { z: C1, t: { de: verkauft, en: Sold } }
-                - { z: D1, t: { de: Einnahmen, en: Takings } }
-                - { z: A2, t: { de: Waffeln, en: Waffles } }
-                - { z: B2, w: 2.5 }
-                - { z: C2, w: 42 }
-                - { z: D2, f: "=B2*C2" }
-                - { z: A3, t: { de: Saft, en: Juice } }
-                - { z: B3, w: 1.5 }
-                - { z: C3, w: 62 }
-                - { z: D3, f: "=B3*C3" }
-                - { z: A4, t: { de: zusammen, en: Total } }
-              ziel: D4
-              muster: "=D2+D3"
-              variabel: [B2, C2, B3, C3]
-              tests:
-                - { w: [3, 20, 1, 50] }
-                - { w: [2, 33, 2.5, 18] }
+              cells:
+                - { cell: A1, text: { de: Stand, en: Stall } }
+                - { cell: B1, text: { de: Preis, en: Price } }
+                - { cell: C1, text: { de: verkauft, en: Sold } }
+                - { cell: D1, text: { de: Einnahmen, en: Takings } }
+                - { cell: A2, text: { de: Waffeln, en: Waffles } }
+                - { cell: B2, value: 2.5 }
+                - { cell: C2, value: 42 }
+                - { cell: D2, formula: "=B2*C2" }
+                - { cell: A3, text: { de: Saft, en: Juice } }
+                - { cell: B3, value: 1.5 }
+                - { cell: C3, value: 62 }
+                - { cell: D3, formula: "=B3*C3" }
+                - { cell: A4, text: { de: zusammen, en: Total } }
+              target: D4
+              solution: "=D2+D3"
+              vary: [B2, C2, B3, C3]
+              hidden:
+                - { values: [3, 20, 1, 50] }
+                - { values: [2, 33, 2.5, 18] }
         examples:
           accepted:
-            - { answer: { f: "=B2*C2", l: de }, seed: 1 }
-            - { answer: { f: "=C2*B2", l: de }, seed: 1 }
-            - { answer: { f: "=D2+D3", l: de }, seed: 2 }
-            - { answer: { f: "=B2*C2+B3*C3", l: de }, seed: 2 }
+            - { answer: { formula: "=B2*C2", lang: de }, seed: 1 }
+            - { answer: { formula: "=C2*B2", lang: de }, seed: 1 }
+            - { answer: { formula: "=D2+D3", lang: de }, seed: 2 }
+            - { answer: { formula: "=B2*C2+B3*C3", lang: de }, seed: 2 }
           rejected:
-            - { answer: { f: "=2,5*42", l: de }, seed: 1 }
-            - { answer: { f: "=B2+C2", l: de }, seed: 1 }
-            - { answer: { f: "B2*C2", l: de }, seed: 1 }
-            - { answer: { f: "=198", l: de }, seed: 2 }
+            - { answer: { formula: "=2,5*42", lang: de }, seed: 1 }
+            - { answer: { formula: "=B2+C2", lang: de }, seed: 1 }
+            - { answer: { formula: "B2*C2", lang: de }, seed: 1 }
+            - { answer: { formula: "=198", lang: de }, seed: 2 }
       - type: text
         text:
           de: |-
