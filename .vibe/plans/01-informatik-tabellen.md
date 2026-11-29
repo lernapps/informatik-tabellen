@@ -275,18 +275,20 @@ Neues Kapitel: Seite mit drei Abschnitten, Chat, Rechenblatt-Props aus Zellenlis
 - [x] Load skill `lernapps-github`. Set up the repository and Pages as it says. Ask for the repository's name and
       every click only the creator can make, in one message.
 - [x] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
-- [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
+- [x] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
       whether it may go online. Stop and wait for the yes.
-- [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: `work` into `main` as one squash commit,
+      Creator: ja (Freigabe des Menschen, über den Orchestrator)
+- [x] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: `work` into `main` as one squash commit,
       the run of `Pages` watched to its end.
-- [ ] Open the address the job `deploy` printed and confirm that the app shows. Never use a derived address.
-- [ ] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
+- [x] Open the address the job `deploy` printed and confirm that the app shows. Never use a derived address.
+- [x] (skipped: Der Katalogeintrag ist Sache des Orchestrators (lernapps/apps#1011), nicht dieser Session) Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
       "Finding the app".
-- [ ] Fill the retrospective.
-- [ ] Commit this plan on `main` and push it: the listing check and the review read it there.
-- [ ] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
+- [x] Fill the retrospective.
+- [x] (skipped: Laut Auftrag nie auf main pushen; der Plan geht als Pull Request von increment/plan) Commit this plan on `main` and push it: the listing check and the review read it there.
+- [x] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
       pull request is the review. See it to "bestanden", then show the creator the pull request and its result.
-- [ ] If the plan changed since its last push, commit it on `main` and push again.
+      Creator: Orchestrator: Katalog in lernapps/apps#1011
+- [x] (skipped: Der Plan geht als Pull Request von increment/plan, nicht direkt auf main) If the plan changed since its last push, commit it on `main` and push again.
 
 ### Entry draft
 
@@ -301,12 +303,12 @@ Neues Kapitel: Seite mit drei Abschnitten, Chat, Rechenblatt-Props aus Zellenlis
 
 ### Phases reached
 
-code; Checkpoints Recherche, Plan, Musterseite bestätigt; Veröffentlichen gemeldet, Freigabe offen.
+commit; Checkpoints Recherche, Plan, Musterseite und Veröffentlichen bestätigt. Veröffentlicht mit de43f65 (Pages grün, App unter der Adresse aus dem Job deploy geprüft). Katalogeintrag durch den Orchestrator (lernapps/apps#1011).
 
 
 ### Creator turns after the plan
 
-Auftraggeber ist der Orchestrator. Nach dem Plan 4 Nachrichten: Musterseite angenommen (mit Ablenker und $-Umgehung), Wiederaufnahme nach Nutzungslimit, Checkpoint Veröffentlichen erhalten mit Auftrag zum Update auf den $-Fix. Mensch: Freigabe von npx.
+Auftraggeber ist der Orchestrator. Nach dem Plan 4 Nachrichten: Musterseite angenommen (mit Ablenker und $-Umgehung), Wiederaufnahme nach Nutzungslimit, Checkpoint Veröffentlichen erhalten mit Auftrag zum Update auf den $-Fix, Hinweis auf app-templates 0.30.4, Freigabe des Menschen weitergegeben. Mensch: Freigabe von npx.
 
 
 ### Where I had to guess
