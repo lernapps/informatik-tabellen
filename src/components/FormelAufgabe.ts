@@ -2,11 +2,7 @@
 // dec-spreadsheet). Geprüft wird, was die Formel rechnet: im gezeigten Blatt und in verdeckten Blättern mit anderen
 // Zahlen, in der Zielzelle und in jeder Zelle, in die sie kopiert wird. Die eigenen Texte der App (Prop texts, aus
 // src/data/texte.yaml) ersetzen auch in den Rückmeldungen die Texte des Bausteins gleicher id.
-import {
-  spreadsheetExercise,
-  type SpreadsheetProps,
-  type SpreadsheetTask,
-} from "@lernapps/app-templates/explainer/components/spreadsheet-logic";
+import { spreadsheetExercise } from "@lernapps/app-templates/explainer/components/spreadsheet-logic";
 
 export type {
   FormulaAnswer,
@@ -18,17 +14,19 @@ export type {
 export const nachId = (texte: readonly { id: string; text: string }[] | undefined): Readonly<Record<string, string>> =>
   Object.fromEntries((texte ?? []).map((t) => [t.id, t.text]));
 
-/** Die Props, die die Logik liest: die Aufgaben und die eigenen Texte (schon in der Sprache der Seite). */
-export type Props = SpreadsheetProps & { texts?: readonly { id: string; text: string }[] };
-
-const SPRACHEN = ["de", "en"];
-const ohneTexte = spreadsheetExercise(SPRACHEN);
-
-export const { generate, check, solution, wrong, describe, about, unanswered, template, params, mistakes, show } =
-  ohneTexte;
-
-/** Die Rückmeldung zu einer falschen Antwort, mit den eigenen Texten der App. */
-export function reason(task: SpreadsheetTask, answer: unknown, props: Props, lang: string): string | undefined {
-  const mitTexten = spreadsheetExercise({ languages: SPRACHEN, texts: { [lang]: nachId(props.texts) } });
-  return mitTexten.reason(task, answer, props, lang);
-}
+// spaced: Lösung und Tutor zeigen Formeln mit Leerzeichen nach ; bzw. , (=WENN(SUMME(D2:D5)>=300; "Ziel erreicht"; …)).
+// Die eigenen Texte (Prop texts) liest der Baustein selbst, auch für die Rückmeldungen.
+export const {
+  generate,
+  check,
+  solution,
+  wrong,
+  reason,
+  describe,
+  about,
+  unanswered,
+  template,
+  params,
+  mistakes,
+  show,
+} = spreadsheetExercise({ languages: ["de", "en"], spaced: true });

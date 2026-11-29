@@ -53,7 +53,7 @@ const props = defineProps<{
     hidden: { values: number[] }[];
   }[];
   /** Eigene Texte der App nach id. */
-  texts?: {
+  texts: {
     /** @verbatim */
     id: string;
     text: string;

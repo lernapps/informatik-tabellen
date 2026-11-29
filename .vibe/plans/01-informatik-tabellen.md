@@ -8,7 +8,7 @@ phase: commit
 # prePushFailures: failed pre-push runs, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
-failedChecks: { accessible: 2, checks-pass: 11, usable-at-360px: 1 }
+failedChecks: { accessible: 2, checks-pass: 14, usable-at-360px: 1 }
 ---
 
 # Plan: informatik-tabellen, first version
