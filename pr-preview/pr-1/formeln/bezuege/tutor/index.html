@@ -111,7 +111,7 @@
 </ul>
 <h3>Aufgabe zeile-nach-kopieren</h3>
 <ul>
-<li>Aufgabe: „In C{r} steht eine Formel mit dem Bezug B{r}. Vor B{r} steht kein $. Selin kopiert die Formel {n} Zeilen nach unten. Aus welcher Zeile liest der Bezug jetzt? Gib die Nummer der Zeile ein.“</li>
+<li>Aufgabe: „In C{r} steht =B{r}*$B$1. Selin kopiert die Formel {n} Zeilen nach unten. Aus welcher Zeile von Spalte B liest der erste Bezug der neuen Formel? Gib die Nummer der Zeile ein.“</li>
 <li>Antwortformat: eine Zahl eintippen</li>
 <li>Tipp der App: „Ein Bezug ohne $ wandert genauso weit wie die Formel.“</li>
 <li>Lösungsweg:<ul>
@@ -120,27 +120,27 @@
 </li>
 <li>Typische Fehler und was die App sagt:<ul>
 <li>F1: „B{r} hat kein $. Darum bleibt der Bezug nicht stehen, sondern wandert {n} Zeilen mit.“</li>
-<li>F2: „{n} ist nur, um wie viele Zeilen kopiert wird. Zähl das zur Zeile {r} dazu.“</li>
-<li>F3: „Fast: Zähl genau. Von Zeile {r} aus {n} Zeilen nach unten.“</li>
+<li>F2: „Zeile 1 gehört zu $B$1, dem zweiten Bezug. Gefragt ist der erste, B{r}.“</li>
+<li>F3: „{n} ist nur, um wie viele Zeilen kopiert wird. Zähl das zur Zeile {r} dazu.“</li>
 </ul>
 </li>
 <li>Link zu Nummer n: <code>../?zeile-nach-kopieren=n&amp;via=tutor#zeile-nach-kopieren</code></li>
 <li>Aufgaben nach Nummer: die Werte für <code>{…}</code>, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt. <code>{answer}</code> ist die Lösung.</li>
 </ul>
 <pre><code>Nr. | r | n | Lösung | F1 | F2 | F3
-1 | 3 | 2 | 5 | 3 | 2 | 4
-2 | 3 | 4 | 7 | 3 | 4 | 6
-3 | 5 | 3 | 8 | 5 | 3 | 7
-4 | 4 | 5 | 9 | 4 | 5 | 8
-5 | 6 | 5 | 11 | 6 | 5 | 10
-6 | 3 | 5 | 8 | 3 | 5 | 7
-7 | 6 | 3 | 9 | 6 | 3 | 8
-8 | 6 | 2 | 8 | 6 | 2 | 7
-9 | 6 | 4 | 10 | 6 | 4 | 9
-10 | 5 | 2 | 7 | 5 | 2 | 6
-11 | 4 | 3 | 7 | 4 | 3 | 6
-12 | 4 | 2 | 6 | 4 | 2 | 5
-13 | 5 | 4 | 9 | 5 | 4 | 8
+1 | 3 | 2 | 5 | 3 | 1 | 2
+2 | 3 | 4 | 7 | 3 | 1 | 4
+3 | 5 | 3 | 8 | 5 | 1 | 3
+4 | 4 | 5 | 9 | 4 | 1 | 5
+5 | 6 | 5 | 11 | 6 | 1 | 5
+6 | 3 | 5 | 8 | 3 | 1 | 5
+7 | 6 | 3 | 9 | 6 | 1 | 3
+8 | 6 | 2 | 8 | 6 | 1 | 2
+9 | 6 | 4 | 10 | 6 | 1 | 4
+10 | 5 | 2 | 7 | 5 | 1 | 2
+11 | 4 | 3 | 7 | 4 | 1 | 3
+12 | 4 | 2 | 6 | 4 | 1 | 2
+13 | 5 | 4 | 9 | 5 | 1 | 4
 </code></pre>
 <h3>Aufgabe gemischt-fest</h3>
 <ul>
@@ -148,21 +148,21 @@
 <li>Antwortformat: eine Antwort wählen</li>
 <li>Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):<ul>
 <li>✓ nur die Zeile 4 – Das $ steht vor der 4. Es hält die Zeile fest, die Spalte D wandert.</li>
-<li>✗ nur die Spalte D – Für eine feste Spalte müsste das Dollarzeichen vor dem D stehen: $D4.</li>
-<li>✗ Spalte und Zeile – Dafür bräuchte es ein $ vor dem D und eins vor der 4.</li>
+<li>✗ nur die Spalte D – Für eine feste Spalte müsste das $ vor dem D stehen, also $D4.</li>
+<li>✗ Spalte und Zeile – Dafür bräuchte es zwei $, also $D$4.</li>
 <li>✗ nichts – Das $ hält immer den Teil fest, vor dem es steht.</li>
 </ul>
 </li>
 <li>Lösung: nur die Zeile 4</li>
-<li>Erklärung: Ein Dollarzeichen hält genau den Teil fest, vor dem es steht. D$4 ist ein gemischter Bezug.</li>
+<li>Erklärung: Ein $ hält genau den Teil fest, vor dem es steht. D$4 ist ein gemischter Bezug.</li>
 <li>Link: <a href="../?via=tutor#gemischt-fest">../?via=tutor#gemischt-fest</a></li>
 </ul>
 <h3>Aufgabe zwei-runter-eins-rechts</h3>
 <ul>
 <li>Aufgabe: Eine Formel steht in B2. Selin kopiert sie nach C4: eine Spalte nach rechts und zwei Zeilen nach unten. Beides wandert also zugleich. Was wird aus jedem Bezug?</li>
 <li>Antwortformat: jedem Eintrag links den passenden rechts zuordnen</li>
-<li>Lösung: =A1 – =B3; =$A1 – =$A3; =A$1 – =B$1; =C1 – =D3</li>
-<li>Erklärung: Ohne $ wandert ein Teil mit (Spalte +1, Zeile +2). Mit Dollarzeichen bleibt er stehen.</li>
+<li>Lösung: =A1 – =B3; =$A1 – =$A3; =A\$1 – =B$1; =C1 – =D3</li>
+<li>Erklärung: Ohne $ wandert ein Teil mit (Spalte +1, Zeile +2). Mit $ bleibt er stehen.</li>
 <li>Link: <a href="../?via=tutor#zwei-runter-eins-rechts">../?via=tutor#zwei-runter-eins-rechts</a></li>
 </ul>
 <h3>Aufgabe anteil-formel</h3>

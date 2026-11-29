@@ -114,54 +114,54 @@ A data flow diagram shows that. That is what the next chapter is about.
 
 ### Exercise zeile-nach-kopieren
 
-- Task: „C{r} holds a formula with the reference B{r}. There is no $ in B{r}. Selin copies the formula {n} rows down. Which row does the reference read from now? Type the number of the row.“
+- Task: „C{r} holds =B{r}*\$B\$1. Selin copies the formula {n} rows down. Which row of column B does the first reference of the new formula read from? Type the number of the row.“
 - Answer format: type a number
-- The app's hint: „A reference without $ moves just as far as the formula.“
+- The app's hint: „A reference without \$ moves just as far as the formula.“
 - Steps of the solution:
   - B{r} is relative. The formula slides {n} rows down, so the reference does too: row {r} + {n} = {answer}.
 - Typical mistakes and what the app says:
-  - F1: „B{r} has no $. So the reference does not stay put but moves {n} rows along.“
-  - F2: „{n} is only how many rows it is copied by. Add it to row {r}.“
-  - F3: „Nearly: count carefully. From row {r}, go {n} rows down.“
+  - F1: „B{r} has no \$. So the reference does not stay put but moves {n} rows along.“
+  - F2: „Row 1 belongs to \$B\$1, the second reference. The question is about the first one, B{r}.“
+  - F3: „{n} is only how many rows it is copied by. Add it to row {r}.“
 - Link to number n: `../?zeile-nach-kopieren=n&via=tutor#zeile-nach-kopieren`
 - Tasks by number: the values for `{…}`, the solution and what the mistakes give. A mistake without a column has no fixed value; the app's message says whether it is there. `{answer}` is the solution.
 
 ```
 No. | r | n | Solution | F1 | F2 | F3
-1 | 3 | 2 | 5 | 3 | 2 | 4
-2 | 3 | 4 | 7 | 3 | 4 | 6
-3 | 5 | 3 | 8 | 5 | 3 | 7
-4 | 4 | 5 | 9 | 4 | 5 | 8
-5 | 6 | 5 | 11 | 6 | 5 | 10
-6 | 3 | 5 | 8 | 3 | 5 | 7
-7 | 6 | 3 | 9 | 6 | 3 | 8
-8 | 6 | 2 | 8 | 6 | 2 | 7
-9 | 6 | 4 | 10 | 6 | 4 | 9
-10 | 5 | 2 | 7 | 5 | 2 | 6
-11 | 4 | 3 | 7 | 4 | 3 | 6
-12 | 4 | 2 | 6 | 4 | 2 | 5
-13 | 5 | 4 | 9 | 5 | 4 | 8
+1 | 3 | 2 | 5 | 3 | 1 | 2
+2 | 3 | 4 | 7 | 3 | 1 | 4
+3 | 5 | 3 | 8 | 5 | 1 | 3
+4 | 4 | 5 | 9 | 4 | 1 | 5
+5 | 6 | 5 | 11 | 6 | 1 | 5
+6 | 3 | 5 | 8 | 3 | 1 | 5
+7 | 6 | 3 | 9 | 6 | 1 | 3
+8 | 6 | 2 | 8 | 6 | 1 | 2
+9 | 6 | 4 | 10 | 6 | 1 | 4
+10 | 5 | 2 | 7 | 5 | 1 | 2
+11 | 4 | 3 | 7 | 4 | 1 | 3
+12 | 4 | 2 | 6 | 4 | 1 | 2
+13 | 5 | 4 | 9 | 5 | 1 | 4
 ```
 
 ### Exercise gemischt-fest
 
-- Task: A formula holds the reference D$4. What stays fixed when you copy it?
+- Task: A formula holds the reference D\$4. What stays fixed when you copy it?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ only row 4 – The $ stands before the 4. It keeps the row fixed, and column D moves.
-  - ✗ only column D – For a fixed column the dollar sign would have to stand before the D: $D4.
-  - ✗ column and row – That would need one $ before the D and one before the 4.
-  - ✗ nothing – The $ always keeps the part fixed that it stands before.
+  - ✓ only row 4 – The \$ stands before the 4. It keeps the row fixed, and column D moves.
+  - ✗ only column D – For a fixed column the \$ would have to stand before the D, as in \$D4.
+  - ✗ column and row – That would need two \$ signs, as in \$D\$4.
+  - ✗ nothing – The \$ always keeps the part fixed that it stands before.
 - Solution: only row 4
-- Explanation: A dollar sign keeps exactly the part fixed that it stands before. D$4 is a mixed reference.
+- Explanation: A \$ keeps exactly the part fixed that it stands before. D\$4 is a mixed reference.
 - Link: [../?via=tutor#gemischt-fest](../?via=tutor#gemischt-fest)
 
 ### Exercise zwei-runter-eins-rechts
 
 - Task: A formula is in B2. Selin copies it to C4: one column to the right and two rows down. So both move at once. What does each reference become?
 - Answer format: match each item on the left with one on the right
-- Solution: =A1 – =B3; =$A1 – =$A3; =A$1 – =B$1; =C1 – =D3
-- Explanation: A part without $ moves along (column +1, row +2). A part with a dollar sign stays put.
+- Solution: =A1 – =B3; =\$A1 – =$A3; =A\$1 – =B$1; =C1 – =D3
+- Explanation: A part without \$ moves along (column +1, row +2). A part with \$ stays put.
 - Link: [../?via=tutor#zwei-runter-eins-rechts](../?via=tutor#zwei-runter-eins-rechts)
 
 ### Exercise anteil-formel

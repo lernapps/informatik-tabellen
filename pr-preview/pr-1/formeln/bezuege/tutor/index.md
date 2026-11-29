@@ -114,54 +114,54 @@ Das zeigt ein Datenflussdiagramm. Darum geht es im nächsten Kapitel.
 
 ### Aufgabe zeile-nach-kopieren
 
-- Aufgabe: „In C{r} steht eine Formel mit dem Bezug B{r}. Vor B{r} steht kein $. Selin kopiert die Formel {n} Zeilen nach unten. Aus welcher Zeile liest der Bezug jetzt? Gib die Nummer der Zeile ein.“
+- Aufgabe: „In C{r} steht =B{r}*\$B\$1. Selin kopiert die Formel {n} Zeilen nach unten. Aus welcher Zeile von Spalte B liest der erste Bezug der neuen Formel? Gib die Nummer der Zeile ein.“
 - Antwortformat: eine Zahl eintippen
-- Tipp der App: „Ein Bezug ohne $ wandert genauso weit wie die Formel.“
+- Tipp der App: „Ein Bezug ohne \$ wandert genauso weit wie die Formel.“
 - Lösungsweg:
   - B{r} ist relativ. Die Formel rutscht {n} Zeilen nach unten, also auch der Bezug: Zeile {r} + {n} = {answer}.
 - Typische Fehler und was die App sagt:
-  - F1: „B{r} hat kein $. Darum bleibt der Bezug nicht stehen, sondern wandert {n} Zeilen mit.“
-  - F2: „{n} ist nur, um wie viele Zeilen kopiert wird. Zähl das zur Zeile {r} dazu.“
-  - F3: „Fast: Zähl genau. Von Zeile {r} aus {n} Zeilen nach unten.“
+  - F1: „B{r} hat kein \$. Darum bleibt der Bezug nicht stehen, sondern wandert {n} Zeilen mit.“
+  - F2: „Zeile 1 gehört zu \$B\$1, dem zweiten Bezug. Gefragt ist der erste, B{r}.“
+  - F3: „{n} ist nur, um wie viele Zeilen kopiert wird. Zähl das zur Zeile {r} dazu.“
 - Link zu Nummer n: `../?zeile-nach-kopieren=n&via=tutor#zeile-nach-kopieren`
 - Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt. `{answer}` ist die Lösung.
 
 ```
 Nr. | r | n | Lösung | F1 | F2 | F3
-1 | 3 | 2 | 5 | 3 | 2 | 4
-2 | 3 | 4 | 7 | 3 | 4 | 6
-3 | 5 | 3 | 8 | 5 | 3 | 7
-4 | 4 | 5 | 9 | 4 | 5 | 8
-5 | 6 | 5 | 11 | 6 | 5 | 10
-6 | 3 | 5 | 8 | 3 | 5 | 7
-7 | 6 | 3 | 9 | 6 | 3 | 8
-8 | 6 | 2 | 8 | 6 | 2 | 7
-9 | 6 | 4 | 10 | 6 | 4 | 9
-10 | 5 | 2 | 7 | 5 | 2 | 6
-11 | 4 | 3 | 7 | 4 | 3 | 6
-12 | 4 | 2 | 6 | 4 | 2 | 5
-13 | 5 | 4 | 9 | 5 | 4 | 8
+1 | 3 | 2 | 5 | 3 | 1 | 2
+2 | 3 | 4 | 7 | 3 | 1 | 4
+3 | 5 | 3 | 8 | 5 | 1 | 3
+4 | 4 | 5 | 9 | 4 | 1 | 5
+5 | 6 | 5 | 11 | 6 | 1 | 5
+6 | 3 | 5 | 8 | 3 | 1 | 5
+7 | 6 | 3 | 9 | 6 | 1 | 3
+8 | 6 | 2 | 8 | 6 | 1 | 2
+9 | 6 | 4 | 10 | 6 | 1 | 4
+10 | 5 | 2 | 7 | 5 | 1 | 2
+11 | 4 | 3 | 7 | 4 | 1 | 3
+12 | 4 | 2 | 6 | 4 | 1 | 2
+13 | 5 | 4 | 9 | 5 | 1 | 4
 ```
 
 ### Aufgabe gemischt-fest
 
-- Aufgabe: In einer Formel steht der Bezug D$4. Was bleibt beim Kopieren fest?
+- Aufgabe: In einer Formel steht der Bezug D\$4. Was bleibt beim Kopieren fest?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ nur die Zeile 4 – Das $ steht vor der 4. Es hält die Zeile fest, die Spalte D wandert.
-  - ✗ nur die Spalte D – Für eine feste Spalte müsste das Dollarzeichen vor dem D stehen: $D4.
-  - ✗ Spalte und Zeile – Dafür bräuchte es ein $ vor dem D und eins vor der 4.
-  - ✗ nichts – Das $ hält immer den Teil fest, vor dem es steht.
+  - ✓ nur die Zeile 4 – Das \$ steht vor der 4. Es hält die Zeile fest, die Spalte D wandert.
+  - ✗ nur die Spalte D – Für eine feste Spalte müsste das \$ vor dem D stehen, also \$D4.
+  - ✗ Spalte und Zeile – Dafür bräuchte es zwei \$, also \$D\$4.
+  - ✗ nichts – Das \$ hält immer den Teil fest, vor dem es steht.
 - Lösung: nur die Zeile 4
-- Erklärung: Ein Dollarzeichen hält genau den Teil fest, vor dem es steht. D$4 ist ein gemischter Bezug.
+- Erklärung: Ein \$ hält genau den Teil fest, vor dem es steht. D\$4 ist ein gemischter Bezug.
 - Link: [../?via=tutor#gemischt-fest](../?via=tutor#gemischt-fest)
 
 ### Aufgabe zwei-runter-eins-rechts
 
 - Aufgabe: Eine Formel steht in B2. Selin kopiert sie nach C4: eine Spalte nach rechts und zwei Zeilen nach unten. Beides wandert also zugleich. Was wird aus jedem Bezug?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: =A1 – =B3; =$A1 – =$A3; =A$1 – =B$1; =C1 – =D3
-- Erklärung: Ohne $ wandert ein Teil mit (Spalte +1, Zeile +2). Mit Dollarzeichen bleibt er stehen.
+- Lösung: =A1 – =B3; =\$A1 – =$A3; =A\$1 – =B$1; =C1 – =D3
+- Erklärung: Ohne \$ wandert ein Teil mit (Spalte +1, Zeile +2). Mit \$ bleibt er stehen.
 - Link: [../?via=tutor#zwei-runter-eins-rechts](../?via=tutor#zwei-runter-eins-rechts)
 
 ### Aufgabe anteil-formel
