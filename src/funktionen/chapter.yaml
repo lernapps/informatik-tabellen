@@ -6,3 +6,13 @@ summary:
   de: Ein Datenflussdiagramm zeigt, welche Zelle aus welcher entsteht. Dann verschachtelst du WENN und SUMME, erst im Diagramm, dann im Blatt.
   en: A data flow diagram shows which cell comes from which. Then you nest IF and SUM, first in the diagram, then in the sheet.
 pages: [datenflussdiagramm, funktionen-verschachteln]
+selfAssessment:
+  pages:
+    - exercises:
+        - /funktionen/datenflussdiagramm/#pfeile-zaehlen
+        - /funktionen/datenflussdiagramm/#welche-pfeile
+        - /funktionen/datenflussdiagramm/#pfeile-zaehlen
+    - exercises:
+        - /funktionen/funktionen-verschachteln/#mittelwert-leer
+        - /funktionen/funktionen-verschachteln/#funktion-schreiben
+        - /funktionen/funktionen-verschachteln/#funktion-schreiben

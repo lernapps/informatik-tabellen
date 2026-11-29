@@ -37,7 +37,17 @@ Kapitel `funktionen` (Funktionen verschachteln und Datenflüsse zeichnen):
 - `funktionen-verketten` „Ich kann vordefinierte Funktionen, auch die WENN-Funktion, nutzen und mehrere Funktionen
   verschachteln.“ `src/funktionen/funktionen-verschachteln.yaml`.
 
-Die Übungs-ids stehen in jeder Seite unter Abschnitt `uebung`; die Selbsteinschätzung je Kapitel in `chapter.yaml`.
+Übungen je Seite (ids):
+- `werte/das-brauchst-du`: `bens-zettel`.
+- `werte/datentypen`: `welche-zelle-text`, `typ-zuordnen`, `typ-waehlen` (generated, `angaben`), `postleitzahl-zahl`, `womit-rechnen`.
+- `werte/rechnen-und-vergleichen`: `punkt-vor-strich`, `rechnen` (generated), `ergebnistyp` (generated, `ergebnistypen`), `vergleich-kasse`, `text-plus-zahl`.
+- `werte/logische-verknuepfungen`: `stand-offen`, `verknuepfung-auswerten` (generated, `verknuepfungen`), `regel-als-formel`, `oder-beide`.
+- `formeln/formeln`: `was-zeigt-d2`, `neu-gerechnet` (generated), `welche-formel-neu`, `einnahmen-formel` (FormelAufgabe).
+- `formeln/bezuege`: `welche-formel-in-c4`, `zeile-nach-kopieren` (generated), `gemischt-fest`, `zwei-runter-eins-rechts`, `anteil-formel` (FormelAufgabe mit Kopieren).
+- `funktionen/datenflussdiagramm`: `was-rechnet-neu`, `pfeile-zaehlen` (generated, `datenfluesse`), `welche-pfeile`, `reihenfolge-rechnen`, `formel-zu-pfeilen`.
+- `funktionen/funktionen-verschachteln`: `dreihundert-geschafft`, `innen-nach-aussen`, `mittelwert-leer`, `welche-verschachtelt`, `funktion-schreiben` (FormelAufgabe: SUMME, MITTELWERT, WENN mit SUMME).
+
+Die Selbsteinschätzung je Kapitel steht in `chapter.yaml` (`selfAssessment`), je Seite 2 bis 3 Übungen, zusammen 18.
 
 ## Content structure
 
@@ -87,9 +97,16 @@ Die Übungs-ids stehen in jeder Seite unter Abschnitt `uebung`; die Selbsteinsch
   Props: gezeigtes Blatt, Zielzellen, Musterformel (englisch) und Testblätter mit anderen Zahlen. `check` rechnet die
   Formel der Lernenden in allen Blättern und, beim Kopieren, in allen Zielzellen und vergleicht die Werte mit der
   Musterformel. Beispiel `formeln/bezuege#anteil-formel`.
-- **Kopierte Formel lesen** (bezuege): `generated` mit Zeilenversatz, Antwort als Auswahl von Formeln.
-- **Datenfluss lesen** (datenflussdiagramm): `multiple-choice` (welche Zellen ändern sich), `ordering`
-  (Rechenreihenfolge), `matching` (Formel ↔ Pfeile) am Diagramm.
+- **Kopierte Formel lesen** (bezuege): `generated` mit Zeilenversatz, Antwort ist die Zeilennummer.
+- **Datenfluss lesen und zeichnen** (datenflussdiagramm): `generated` „Wie viele Pfeile?“ aus `src/data/datenfluesse.yaml`,
+  `multiple-choice` (welche Pfeile, welche Zellen ändern sich), `ordering` (Rechenreihenfolge), `matching` (Formel ↔
+  Pfeile, mit Ablenker).
+- **Wahrheitswert als Auswahl**: Der Ausdruck eines `generated` kann keinen Wahrheitswert in eine Auswahl übersetzen.
+  Darum stehen Formel, Ergebnis, typischer Fehler und Grund als Datensatz in einer Datendatei (`verknuepfungen`,
+  `ergebnistypen`, `angaben`), `pick: 1`, Antwort `e.ergebnis` mit `compare: { choice: [...] }`, Fehler `e.falsch`
+  mit Nachricht `{{e.grund}}`. In Datendateien `"TRUE"`/`"FALSE"` in Anführungszeichen, sonst liest YAML sie als Wahrheitswert.
+- **Formel mit Text** (WENN): `FormelAufgabe` mit `mt` (Musterformel in der Sprache der Seite), weil Texte im Ergebnis
+  je Sprache verschieden sind. Verdeckte Testblätter so wählen, dass beide Zweige vorkommen.
 
 ## Figures
 
@@ -98,8 +115,12 @@ Die Übungs-ids stehen in jeder Seite unter Abschnitt `uebung`; die Selbsteinsch
   ausreichendem Kontrast, hell und dunkel.
 - Pfeile beim Kopieren: orange #a4500f von der Formelzelle zu jeder Zelle, auf die ein Bezug zeigt; ein $-Bezug hat
   einen Pfeil mit Schloss-Zeichen „$“.
-- `Datenfluss` (Anzeige): ein Kasten je Zelle, Pfeil von der Quelle zum Ziel; eine Zelle kann zu Kästen je Operation
-  aufgeklappt sein. Texte als Props.
+- `Datenfluss` (Anzeige): ein Kasten je Zelle, Pfeil von der Quelle zum Ziel, in Ebenen (feste Werte oben).
+  `namen` gibt jedem Kasten einen kurzen Namen, `zeigen` wählt Zellen, `aufklappen` zeigt die Formel einer Zelle in
+  einem zweiten Bild je Rechenschritt (Blätter über dem Schritt, der sie braucht; Ergebnis unten). Höchstens 4 Kästen
+  je Reihe, sonst wird es bei 360 px zu klein. Die Seite sagt, dass beide Sichten denselben Fluss zeigen.
+- Jedes Rechenblatt hat unter dem Gitter eine Legende der Zeichen. Bei 4 Spalten wird es kompakter; mehr als 4 Spalten
+  vermeiden.
 - Bild `src/images/kassenstand-9b.svg`: selbst gezeichnet, ohne Text, CC BY 4.0, als `labelled-figure`.
 - Alt-Texte nennen, was zu sehen ist, nie die Lösung einer Aufgabe.
 
@@ -116,8 +137,16 @@ Die Übungs-ids stehen in jeder Seite unter Abschnitt `uebung`; die Selbsteinsch
 2. Je Kompetenz eine Seite mit `einstieg`, `idee`, `uebung`; Chat der 9b weiterführen.
 3. Rechenblätter als `vue-component` `Rechenblatt` mit `zellen` (Formeln englisch) und `nojs`-Tabelle.
 4. Übungen aus den Mustern oben; Formeln mit `FormelAufgabe` und Testblättern.
-5. `npx vp build`, `npx --no -- lernapps check`, Ansicht bei 360 und 1280 px, Selbsteinschätzung ergänzen, Commit.
+5. 1 bis 3 ihrer Übungen in `selfAssessment` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt.
+6. `npx vp build`, `npx --no -- lernapps check`, Ansicht bei 360 und 1280 px, Commit.
 
 ## Rules learned from mistakes
 
-None yet.
+- `$` in Übungstexten (Frage, Option, info, explanation, generated): zwei `$` in einem Text werden zur Formel, `\$`
+  hilft dort nicht. Höchstens ein `$` je Text, sonst „Dollarzeichen“ schreiben; Stellen mit `TODO(app-templates $)`
+  markiert. In Markdown-Text (Text-Block, nojs, Tabelle, Definition) `\$` schreiben, in doppelten Anführungszeichen `\\$`.
+- `*` in Markdown-Text zwischen Zeichen wird kursiv: in Text-Blöcken, nojs und Definitionen `\*` schreiben
+  (=B2\*C2). In Übungstexten bleibt `*` wie es ist.
+- Lange Formeln ohne Leerzeichen sprengen 360 px: nach `;` bzw. `,` ein Leerzeichen setzen, Tabellen höchstens drei Spalten.
+- Übungen nennen ihre Werte selbst („In D2 steht …“), nie „im Blatt oben“: sie stehen auch in der Selbsteinschätzung.
+- In `FormelAufgabe` zeigen die kopierten Zellen ihre Werte erst nach „Prüfen“ (sonst verrät das Blatt die Antwort).

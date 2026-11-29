@@ -43,6 +43,8 @@ Formeln zu schreiben, die auch mit anderen Zahlen stimmen.
 - Übungen prüfen die Fehlerart, nicht die Schreibweise des Fehlerwerts (Orchestrator).
 - Formeln werden über Testblätter mit verdeckten Werten geprüft, nie per Textvergleich.
 - Musterseite: `formeln/bezuege` (Orchestrator), angenommen.
+- `tasks: { start: first }`: jede Übung beginnt mit Aufgabe 1, damit eine Klasse über dieselbe Aufgabe sprechen kann (guess).
+- Selbsteinschätzung in jedem Kapitel, 18 Übungen zusammen.
 - Kein `scope`: die App hat keine `open-task` und folgt keinem fremden Material.
 - In Übungstexten höchstens ein $ je Text, sonst setzt die Vorlage `$…$` als Formel; Stellen mit `TODO(app-templates $)` markiert (Orchestrator).
 
@@ -240,7 +242,7 @@ Neues Kapitel: Seite mit drei Abschnitten, Chat, Rechenblatt-Props aus Zellenlis
 - [x] Kapitel werte: Recap das-brauchst-du, datentypen (Datendatei angaben), rechnen-und-vergleichen, logische-verknuepfungen mit Wahrheitstafel; Bild kassenstand-9b
 - [x] Seite formeln/formeln: Zellbezüge und Neuberechnung, FormelAufgabe Umsatz
 - [x] Kapitel funktionen: Komponente Datenfluss, Seiten datenflussdiagramm und funktionen-verschachteln (aufgeklappte Zelle)
-- [ ] Selbsteinschätzung, Glossar, Text ohne JS und Ansicht aller Seiten bei 360 und 1280 px prüfen
+- [x] Selbsteinschätzung, Glossar, Text ohne JS und Ansicht aller Seiten bei 360 und 1280 px prüfen
 <!-- tasks: pages (4 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
