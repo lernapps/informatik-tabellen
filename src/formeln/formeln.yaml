@@ -1,0 +1,237 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Formeln mit Zellbezügen
+  en: Formulas with cell references
+description:
+  de: "Formeln mit Zellbezügen schreiben, damit das Blatt neu rechnet, wenn sich ein Wert ändert."
+  en: "Write formulas with cell references, so that the sheet works things out again when a value changes."
+competencies: [tabellenkalkulation-formeln]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Jona hat sich verzählt
+      en: Jona miscounted
+    blocks:
+      - type: text
+        text:
+          de: |-
+            Du kannst schon mit Zahlen rechnen, zum Beispiel =2,5\*40. Auf dieser Seite lernst du Formeln, die ihre Werte aus anderen Zellen holen. Dann rechnet das Blatt von selbst neu.
+
+            **Selin:** Ich hab Bens Zahlen vom Probelauf eingetippt. In D2 steht =2,5\*40 für die Einnahmen der Waffeln. 100 €, passt.
+
+            **Jona:** Moment, ich hab mich verzählt. Es waren 42 Waffeln, nicht 40. Ich ändere C2 auf 42.
+          en: |-
+            You can already calculate with numbers, for example =2.5\*40. On this page you learn formulas that get their values from other cells. Then the sheet works things out again by itself.
+
+            **Selin:** I typed in Ben's numbers from the trial run. D2 holds =2.5\*40 for the takings from the waffles. €100, fine.
+
+            **Jona:** Wait, I miscounted. It was 42 waffles, not 40. I'll change C2 to 42.
+      - type: single-choice
+        id: was-zeigt-d2
+        text:
+          de: "In D2 steht =2,5*40. Jona ändert in C2 die Zahl der Waffeln von 40 auf 42. Was zeigt D2 danach?"
+          en: "D2 holds =2.5*40. Jona changes the number of waffles in C2 from 40 to 42. What does D2 show afterwards?"
+        options:
+          - text: { de: "100", en: "100" }
+            correct: true
+            info:
+              de: In der Formel stehen feste Zahlen. Sie weiß nichts von C2 und rechnet weiter 2,5 mal 40.
+              en: The formula holds fixed numbers. It knows nothing about C2 and still works out 2.5 times 40.
+          - text: { de: "105", en: "105" }
+            correct: false
+            info:
+              de: 105 wäre richtig gerechnet. Aber die Formel liest C2 gar nicht, sie rechnet mit der festen 40.
+              en: 105 would be the right sum. But the formula does not read C2 at all; it works with the fixed 40.
+          - text: { de: "#WERT!", en: "#VALUE!" }
+            correct: false
+            info:
+              de: Ein Fehlerwert kommt nur, wenn die Rechnung nicht geht. 2,5 mal 40 geht.
+              en: An error value only comes when the calculation is not possible. 2.5 times 40 is possible.
+        explanation:
+          de: Eine Formel mit festen Zahlen rechnet immer dasselbe. Damit sie die neue Zahl nimmt, muss sie aus C2 lesen.
+          en: A formula with fixed numbers always works out the same. To take the new number, it has to read from C2.
+  - type: section
+    id: idee
+    title:
+      de: Die Formel liest aus Zellen
+      en: The formula reads from cells
+    blocks:
+      - type: definition
+        term: { de: Formel, en: formula }
+        explanation:
+          de: Eine Rechenvorschrift in einer Zelle. Sie beginnt mit =. Die Zelle zeigt das Ergebnis, nicht die Formel.
+          en: A rule for a calculation in a cell. It starts with =. The cell shows the result, not the formula.
+      - type: definition
+        term: { de: Zellbezug, en: cell reference }
+        explanation:
+          de: Die Adresse einer Zelle in einer Formel, zum Beispiel B2 für Spalte B, Zeile 2. Die Formel holt sich den Wert von dort.
+          en: The address of a cell in a formula, for example B2 for column B, row 2. The formula fetches the value from there.
+      - type: text
+        text:
+          de: Selin schreibt in D2 jetzt =B2\*C2. Ändere in C2 die 40 auf 42 und drück Enter. D2 und D4 rechnen neu, der orange Rand zeigt es. Wähl D2 an, die Pfeile zeigen, woher die Formel liest.
+          en: Selin now writes =B2\*C2 in D2. Change the 40 in C2 to 42 and press Enter. D2 and D4 work things out again, and the orange edge shows it. Select D2; the arrows show where the formula reads from.
+      - type: vue-component
+        component: Rechenblatt
+        props:
+          sprache: { de: de, en: en }
+          name: { de: Kasse mit Formeln, en: Till with formulas }
+          start: C2
+          bearbeiten: true
+          zellen:
+            - { z: A1, t: { de: Stand, en: Stall } }
+            - { z: B1, t: { de: Preis, en: Price } }
+            - { z: C1, t: { de: verkauft, en: Sold } }
+            - { z: D1, t: { de: Einnahmen, en: Takings } }
+            - { z: A2, t: { de: Waffeln, en: Waffles } }
+            - { z: B2, w: 2.5 }
+            - { z: C2, w: 40 }
+            - { z: D2, f: "=B2*C2" }
+            - { z: A3, t: { de: Saft, en: Juice } }
+            - { z: B3, w: 1.5 }
+            - { z: C3, w: 62 }
+            - { z: D3, f: "=B3*C3" }
+            - { z: A4, t: { de: zusammen, en: Total } }
+            - { z: D4, f: "=D2+D3" }
+          texte: { data: texte }
+        nojs:
+          de: |-
+            Die Kasse mit Formeln. Waffeln: Preis 2,5, verkauft 40, Einnahmen in D2 =B2\*C2 ergibt 100. Saft: Preis 1,5, verkauft 62, Einnahmen in D3 =B3\*C3 ergibt 93. Zusammen in D4 =D2+D3 ergibt 193.
+
+            Ändert man C2 auf 42, zeigt D2 105 und D4 198.
+          en: |-
+            The till with formulas. Waffles: price 2.5, sold 40, takings in D2 =B2\*C2 gives 100. Juice: price 1.5, sold 62, takings in D3 =B3\*C3 gives 93. Total in D4 =D2+D3 gives 193.
+
+            If you change C2 to 42, D2 shows 105 and D4 shows 198.
+      - type: text
+        text:
+          de: Eine Formel mit Zellbezügen stimmt auch dann, wenn sich die Zahlen ändern. D4 liest sogar aus Zellen, die selbst Formeln sind.
+          en: A formula with cell references is still right when the numbers change. D4 even reads from cells that hold formulas themselves.
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: generated
+        id: neu-gerechnet
+        given:
+          p: { oneOf: [1.5, 2, 2.5, 3] }
+          n: { int: [20, 45] }
+          m: { int: [46, 70] }
+        task:
+          text:
+            de: "In B2 steht der Preis {{p}}, in C2 die Anzahl {{n}}. In D2 steht =B2*C2. Jona ändert C2 auf {{m}}. Was zeigt D2 jetzt?"
+            en: "B2 holds the price {{p}}, C2 holds the number {{n}}. D2 holds =B2*C2. Jona changes C2 to {{m}}. What does D2 show now?"
+        answer: { value: "p * m", compare: { number: { format: decimal, decimals: 1 } } }
+        mistakes:
+          - value: "p * n"
+            message:
+              de: "Das ist der alte Wert. D2 liest aus C2, darum rechnet es mit der neuen Zahl {{m}}."
+              en: "That is the old value. D2 reads from C2, so it works with the new number {{m}}."
+          - value: "p + m"
+            message:
+              de: "* heißt mal, nicht plus."
+              en: "* means times, not plus."
+        hint:
+          de: D2 rechnet Preis mal Anzahl, mit der Zahl, die jetzt in C2 steht.
+          en: D2 works out price times number, with the number that is in C2 now.
+        steps:
+          - de: "D2 rechnet B2*C2 = {{p}} · {{m}} = {{answer}}."
+            en: "D2 works out B2*C2 = {{p}} · {{m}} = {{answer}}."
+      - type: single-choice
+        id: welche-formel-neu
+        text:
+          de: "Der Preis steht in B3, die Anzahl in C3. Welche Formel für E3 rechnet neu, wenn sich die Anzahl ändert?"
+          en: "The price is in B3, the number sold in C3. Which formula for E3 works things out again when the number changes?"
+        options:
+          - text: { de: "=B3*C3", en: "=B3*C3" }
+            correct: true
+            info:
+              de: Die Formel liest Preis und Anzahl aus den Zellen. Ändert sich eine Zahl, rechnet sie neu.
+              en: The formula reads the price and the number from the cells. If a number changes, it works things out again.
+          - text: { de: "=1,5*62", en: "=1.5*62" }
+            correct: false
+            info:
+              de: Hier stehen feste Zahlen. Die Formel rechnet immer 1,5 mal 62, egal was in C3 steht.
+              en: These are fixed numbers. The formula always works out 1.5 times 62, whatever is in C3.
+          - text: { de: "B3*C3", en: "B3*C3" }
+            correct: false
+            info:
+              de: Ohne = am Anfang ist das keine Formel. Das Blatt zeigt dann einfach den Text B3*C3.
+              en: Without = at the start this is not a formula. The sheet then just shows the text B3*C3.
+        explanation:
+          de: Eine Formel beginnt mit = und holt ihre Werte über Zellbezüge. So stimmt sie auch mit neuen Zahlen.
+          en: A formula starts with = and gets its values through cell references. That way it is still right with new numbers.
+      - type: vue-component
+        id: einnahmen-formel
+        component: FormelAufgabe
+        props:
+          sprache: { de: de, en: en }
+          texte: { data: texte }
+          aufgaben:
+            - text:
+                de: "Schreib in D2 eine Formel für die Einnahmen der Waffeln: Preis mal verkaufte Anzahl."
+                en: "Write a formula in D2 for the takings from the waffles: price times number sold."
+              zellen:
+                - { z: A1, t: { de: Stand, en: Stall } }
+                - { z: B1, t: { de: Preis, en: Price } }
+                - { z: C1, t: { de: verkauft, en: Sold } }
+                - { z: D1, t: { de: Einnahmen, en: Takings } }
+                - { z: A2, t: { de: Waffeln, en: Waffles } }
+                - { z: B2, w: 2.5 }
+                - { z: C2, w: 42 }
+              ziel: D2
+              muster: "=B2*C2"
+              variabel: [B2, C2]
+              tests:
+                - { w: [3, 17] }
+                - { w: [1.5, 64] }
+            - text:
+                de: "In D2 und D3 stehen schon die Einnahmen von Waffeln und Saft. Schreib in D4 eine Formel, die beide zusammenzählt."
+                en: "D2 and D3 already hold the takings from waffles and juice. Write a formula in D4 that adds both together."
+              zellen:
+                - { z: A1, t: { de: Stand, en: Stall } }
+                - { z: B1, t: { de: Preis, en: Price } }
+                - { z: C1, t: { de: verkauft, en: Sold } }
+                - { z: D1, t: { de: Einnahmen, en: Takings } }
+                - { z: A2, t: { de: Waffeln, en: Waffles } }
+                - { z: B2, w: 2.5 }
+                - { z: C2, w: 42 }
+                - { z: D2, f: "=B2*C2" }
+                - { z: A3, t: { de: Saft, en: Juice } }
+                - { z: B3, w: 1.5 }
+                - { z: C3, w: 62 }
+                - { z: D3, f: "=B3*C3" }
+                - { z: A4, t: { de: zusammen, en: Total } }
+              ziel: D4
+              muster: "=D2+D3"
+              variabel: [B2, C2, B3, C3]
+              tests:
+                - { w: [3, 20, 1, 50] }
+                - { w: [2, 33, 2.5, 18] }
+        examples:
+          accepted:
+            - { answer: { f: "=B2*C2", l: de }, seed: 1 }
+            - { answer: { f: "=C2*B2", l: de }, seed: 1 }
+            - { answer: { f: "=D2+D3", l: de }, seed: 2 }
+            - { answer: { f: "=B2*C2+B3*C3", l: de }, seed: 2 }
+          rejected:
+            - { answer: { f: "=2,5*42", l: de }, seed: 1 }
+            - { answer: { f: "=B2+C2", l: de }, seed: 1 }
+            - { answer: { f: "B2*C2", l: de }, seed: 1 }
+            - { answer: { f: "=198", l: de }, seed: 2 }
+      - type: text
+        text:
+          de: |-
+            **Jona:** Jetzt kann ich mich verzählen, so oft ich will.
+
+            **Selin:** Für die anderen Zeilen schreib ich die Formel aber nicht jedes Mal neu. Ich kopiere sie einfach.
+
+            Was beim Kopieren mit den Bezügen passiert, zeigt die nächste Seite.
+          en: |-
+            **Jona:** Now I can miscount as often as I like.
+
+            **Selin:** But I won't write the formula again for every other row. I'll just copy it.
+
+            The next page shows what happens to the references when you copy.

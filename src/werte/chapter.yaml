@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Zahlen, Texte, Wahrheitswerte
+  en: Numbers, text and Boolean values
+summary:
+  de: Die Kasse bekommt ein Rechenblatt. Jede Zelle hat einen Typ, und du rechnest, vergleichst und verknüpfst Bedingungen.
+  en: The till gets a spreadsheet. Every cell has a type, and you calculate, compare and combine conditions.
+pages: [das-brauchst-du, datentypen, rechnen-und-vergleichen, logische-verknuepfungen]
+selfAssessment:
+  pages:
+    - exercises:
+        - /werte/datentypen/#typ-zuordnen
+        - /werte/datentypen/#typ-waehlen
+    - exercises:
+        - /werte/rechnen-und-vergleichen/#rechnen
+        - /werte/rechnen-und-vergleichen/#ergebnistyp
+    - exercises:
+        - /werte/logische-verknuepfungen/#verknuepfung-auswerten
+        - /werte/logische-verknuepfungen/#regel-als-formel

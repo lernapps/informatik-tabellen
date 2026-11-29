@@ -1,0 +1,231 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Datentypen
+  en: Data types
+description:
+  de: "Ganze Zahl, Kommazahl, Text und Wahrheitswert unterscheiden und für eine Angabe den passenden Typ wählen."
+  en: "Tell whole numbers, decimal numbers, text and Boolean values apart and choose the right type for a piece of data."
+competencies: [datentypen]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Selin tippt die Zettel ab
+      en: Selin types up the notes
+    blocks:
+      - type: text
+        text:
+          de: |-
+            Du weißt schon: Daten brauchen einen Zusammenhang. Auf dieser Seite lernst du, welchen **Typ** ein Wert hat und welcher Typ zu einer Angabe passt.
+
+            Ein Rechenblatt ist eine Tabelle aus **Zellen**. Jede Zelle hat eine Adresse aus Spalte und Zeile: B2 ist die Zelle in Spalte B, Zeile 2.
+
+            **Selin:** Ich hab Bens Zettel ins Rechenblatt getippt. Vor jedem Wert steht jetzt ein Zeichen: # oder Abc.
+
+            **Jona:** Und bei „ausverkauft“ steht ein Haken oder ein Kreuz. Was soll das?
+          en: |-
+            You already know that data needs context. On this page you learn what **type** a value has and which type fits a piece of data.
+
+            A spreadsheet is a table made of **cells**. Each cell has an address made of its column and row: B2 is the cell in column B, row 2.
+
+            **Selin:** I typed Ben's notes into the spreadsheet. Now there is a sign in front of each value: # or Abc.
+
+            **Jona:** And next to “sold out” there is a tick or a cross. What is that about?
+      - type: vue-component
+        component: Rechenblatt
+        props:
+          sprache: { de: de, en: en }
+          name: { de: Selins Kasse mit Typen, en: Selin's till with types }
+          start: B2
+          bearbeiten: true
+          zellen:
+            - { z: A1, t: { de: Stand, en: Stall } }
+            - { z: B1, t: { de: Preis, en: Price } }
+            - { z: C1, t: { de: verkauft, en: Sold } }
+            - { z: D1, t: { de: ausverkauft, en: Sold out } }
+            - { z: A2, t: { de: Waffeln, en: Waffles } }
+            - { z: B2, w: 2.5 }
+            - { z: C2, w: 40 }
+            - { z: D2, b: false }
+            - { z: A3, t: { de: Saft, en: Juice } }
+            - { z: B3, w: 1.5 }
+            - { z: C3, w: 62 }
+            - { z: D3, b: false }
+            - { z: A4, t: { de: Kuchen, en: Cake } }
+            - { z: B4, w: 2 }
+            - { z: C4, w: 35 }
+            - { z: D4, b: true }
+          texte: { data: texte }
+        nojs:
+          de: |-
+            Selins Kasse als Rechenblatt. Zeile 1 sind Überschriften (Text): Stand, Preis, verkauft, ausverkauft. Waffeln: Preis 2,5 (Kommazahl), verkauft 40 (ganze Zahl), ausverkauft FALSCH (Wahrheitswert). Saft: 1,5, 62, FALSCH. Kuchen: 2, 35, WAHR.
+
+            Mit JavaScript kannst du jede Zelle anwählen und ihren Inhalt ändern. Das Blatt zeigt dann den Typ des neuen Werts.
+          en: |-
+            Selin's till as a spreadsheet. Row 1 is headings (text): Stall, Price, Sold, Sold out. Waffles: price 2.5 (decimal number), sold 40 (whole number), sold out FALSE (Boolean value). Juice: 1.5, 62, FALSE. Cake: 2, 35, TRUE.
+
+            With JavaScript you can select each cell and change what is in it. The sheet then shows the type of the new value.
+      - type: single-choice
+        id: welche-zelle-text
+        text:
+          de: "Selin tippt in drei Zellen: Saft, 1,5 und FALSCH. Welcher dieser Werte ist ein Text?"
+          en: "Selin types into three cells: Juice, 1.5 and FALSE. Which of these values is text?"
+        options:
+          - text: { de: Saft, en: Juice }
+            correct: true
+            info:
+              de: Vor „Saft“ steht Abc. Das Blatt zeigt den Typ Text.
+              en: “Juice” has Abc in front of it. The sheet shows the type text.
+          - text: { de: "1,5", en: "1.5" }
+            correct: false
+            info:
+              de: "Vor 1,5 steht #. Das ist eine Zahl, mit ihr kann man rechnen."
+              en: "1.5 has # in front of it. That is a number, and you can do sums with it."
+          - text: { de: FALSCH, en: "FALSE" }
+            correct: false
+            info:
+              de: FALSCH ist kein Wort wie andere. Das Blatt zeigt den Typ Wahrheitswert.
+              en: FALSE is not a word like any other. The sheet shows the type Boolean value.
+        explanation:
+          de: Saft ist ein Wort. Im Blatt steht davor Abc, das Zeichen für Text.
+          en: Juice is a word. In the sheet it has Abc in front of it, the sign for text.
+  - type: section
+    id: idee
+    title:
+      de: Vier Typen
+      en: Four types
+    blocks:
+      - type: definition
+        term: { de: Datentyp, en: data type }
+        explanation:
+          de: Die Art eines Werts. Sie sagt, was man mit dem Wert machen kann, zum Beispiel rechnen oder vergleichen.
+          en: The kind of a value. It says what you can do with the value, for example calculate or compare.
+      - type: table
+        caption:
+          de: Die vier Datentypen der Kasse
+          en: The four data types in the till
+        header:
+          - { de: Datentyp, en: Data type }
+          - { de: Beispiel, en: Example }
+          - { de: im Blatt, en: In the sheet }
+        rows:
+          - [
+              { de: ganze Zahl, en: whole number },
+              { de: "40 Waffeln", en: "40 waffles" },
+              { de: "#, blau", en: "#, blue" },
+            ]
+          - [{ de: Kommazahl, en: decimal number }, { de: "2,50 €", en: "€2.50" }, { de: "#, blau", en: "#, blue" }]
+          - [{ de: Text, en: text }, { de: Saft, en: Juice }, { de: "Abc, violett", en: "Abc, purple" }]
+          - [
+              { de: Wahrheitswert, en: Boolean value },
+              { de: WAHR oder FALSCH, en: TRUE or FALSE },
+              { de: "✓ oder ✗, grün", en: "✓ or ✗, green" },
+            ]
+      - type: definition
+        term: { de: Wahrheitswert, en: Boolean value }
+        explanation:
+          de: Ein Wert, der nur WAHR oder FALSCH sein kann. Er beantwortet eine Ja-Nein-Frage, zum Beispiel „Ist der Kuchen ausverkauft?“
+          en: A value that can only be TRUE or FALSE. It answers a yes-no question, for example “Is the cake sold out?”
+      - type: text
+        text:
+          de: |-
+            Das Rechenblatt speichert ganze Zahlen und Kommazahlen gleich, als **Zahl**. Ob eine Angabe eine ganze Zahl sein muss, entscheidest du nach ihrer Bedeutung: Waffeln zählt man im Ganzen, ein Preis hat Cent. In Programmiersprachen sind ganze Zahl und Kommazahl zwei verschiedene Typen.
+
+            Nicht alles mit Ziffern ist eine Zahl. Tippe in eine Zelle die Postleitzahl der Schule, 01067. Das Blatt macht daraus die Zahl 1067, die 0 vorne ist weg. Mit einer Postleitzahl rechnet man nie, darum ist sie ein Text.
+          en: |-
+            The spreadsheet stores whole numbers and decimal numbers in the same way, as a **number**. You decide by its meaning whether a piece of data has to be a whole number: you count waffles in whole numbers, a price has cents. In programming languages, whole numbers (integers) and decimal numbers (reals) are two different types.
+
+            Not everything with digits is a number. The school in the story is in Germany, and its postcode is 01067. Type it into a cell. The sheet turns it into the number 1067, and the 0 at the front is gone. You never do sums with a postcode, so it is text. A UK postcode like SW1A 1AA even has letters in it.
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: matching
+        id: typ-zuordnen
+        text:
+          de: Selin plant vier Spalten. Welcher Datentyp passt zu welcher Angabe?
+          en: Selin is planning four columns. Which data type fits which piece of data?
+        pairs:
+          - left: { de: "Lose im Topf: 200", en: "Raffle tickets in the pot: 200" }
+            right: { de: ganze Zahl, en: whole number }
+          - left: { de: "Preis eines Safts: 1,50 €", en: "Price of a juice: €1.50" }
+            right: { de: Kommazahl, en: decimal number }
+          - left: { de: "Name des Stands: Kuchen", en: "Name of the stall: Cake" }
+            right: { de: Text, en: text }
+          - left: { de: "Ist der Kuchen ausverkauft? ja", en: "Is the cake sold out? yes" }
+            right: { de: Wahrheitswert, en: Boolean value }
+        explanation:
+          de: Lose zählt man im Ganzen, ein Preis hat Cent, ein Name ist Text, und eine Ja-Nein-Frage hat einen Wahrheitswert als Antwort.
+          en: You count tickets in whole numbers, a price has cents, a name is text, and a yes-no question has a Boolean value as its answer.
+      - type: generated
+        id: typ-waehlen
+        given:
+          e: { pick: 1, from: { data: angaben } }
+        task:
+          text:
+            de: "Selin legt im Rechenblatt eine Spalte an für {{e.angabe}}. Welcher Datentyp passt?"
+            en: "Selin adds a column to the spreadsheet for {{e.angabe}}. Which data type fits?"
+        answer:
+          value: "e.typ"
+          compare:
+            choice:
+              - { de: ganze Zahl, en: whole number }
+              - { de: Kommazahl, en: decimal number }
+              - { de: Text, en: text }
+              - { de: Wahrheitswert, en: Boolean value }
+        mistakes:
+          - value: "e.falsch"
+            message: { de: "{{e.warum}}", en: "{{e.warum}}" }
+        hint:
+          de: "Frag dich: Rechnet man damit? Zählt man im Ganzen? Ist die Antwort nur ja oder nein?"
+          en: "Ask yourself: do you calculate with it? Do you count it in whole numbers? Is the answer only yes or no?"
+      - type: true-false
+        id: postleitzahl-zahl
+        text:
+          de: Die Postleitzahl 01067 sollte im Rechenblatt eine ganze Zahl sein.
+          en: The German postcode 01067 should be a whole number in the spreadsheet.
+        answer: false
+        explanation:
+          de: Mit einer Postleitzahl rechnet man nicht. Als Zahl verliert 01067 die 0 vorne. Darum ist sie ein Text.
+          en: You do not do sums with a postcode. As a number, 01067 loses the 0 at the front. So it is text.
+      - type: multiple-choice
+        id: womit-rechnen
+        text:
+          de: Mit welchen Werten aus Selins Blatt kann man rechnen? Wähle alle passenden.
+          en: Which values from Selin's sheet can you do sums with? Choose all that fit.
+        options:
+          - text: { de: "2,5 (Preis der Waffeln)", en: "2.5 (price of waffles)" }
+            correct: true
+            info:
+              de: Eine Kommazahl. Mit ihr rechnest du die Einnahmen aus.
+              en: A decimal number. You use it to work out the takings.
+          - text: { de: "40 (verkaufte Waffeln)", en: "40 (waffles sold)" }
+            correct: true
+            info:
+              de: Eine ganze Zahl. Auch mit ihr kann man rechnen.
+              en: A whole number. You can do sums with it too.
+          - text: { de: "Saft (Name des Stands)", en: "Juice (name of the stall)" }
+            correct: false
+            info:
+              de: Ein Text. Mit Text rechnet das Blatt nicht.
+              en: Text. The sheet does not do sums with text.
+          - text: { de: "WAHR (Kuchen ausverkauft)", en: "TRUE (cake sold out)" }
+            correct: false
+            info:
+              de: Ein Wahrheitswert. Er beantwortet eine Ja-Nein-Frage. Unser Blatt rechnet nicht mit ihm.
+              en: A Boolean value. It answers a yes-no question. Our sheet does not do sums with it.
+        explanation:
+          de: Rechnen kann man mit Zahlen, ganzen und Kommazahlen. Text und Wahrheitswerte braucht man für anderes.
+          en: You can do sums with numbers, whole or decimal. Text and Boolean values are for other things.
+      - type: text
+        text:
+          de: |-
+            **Mia:** Jetzt hat jede Spalte ihren Typ. Aber ausgerechnet ist noch nichts.
+
+            **Selin:** Kommt als Nächstes: rechnen und vergleichen.
+          en: |-
+            **Mia:** Now every column has its type. But nothing has been worked out yet.
+
+            **Selin:** That comes next: calculating and comparing.

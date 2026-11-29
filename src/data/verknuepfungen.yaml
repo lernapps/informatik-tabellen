@@ -1,0 +1,50 @@
+# Formeln für die Übung „Was ergibt die Verknüpfung?“ (werte/logische-verknuepfungen). grund ist die Rückmeldung,
+# wenn jemand das andere Ergebnis wählt.
+- formel: { de: "=UND(12>0;17<18)", en: "=AND(12>0,17<18)" }
+  ergebnis: { de: WAHR, en: "TRUE" }
+  falsch: { de: FALSCH, en: "FALSE" }
+  grund:
+    de: Prüf jede Bedingung einzeln. Ist 12>0? Ist 17<18? UND ist WAHR, wenn beide WAHR sind.
+    en: Check each condition on its own. Is 12>0? Is 17<18? AND is TRUE when both are TRUE.
+- formel: { de: "=UND(0>0;17<18)", en: "=AND(0>0,17<18)" }
+  ergebnis: { de: FALSCH, en: "FALSE" }
+  falsch: { de: WAHR, en: "TRUE" }
+  grund:
+    de: Bei UND müssen beide Bedingungen WAHR sein. Schau genau auf 0>0.
+    en: With AND, both conditions have to be TRUE. Look carefully at 0>0.
+- formel: { de: "=ODER(0>0;17<18)", en: "=OR(0>0,17<18)" }
+  ergebnis: { de: WAHR, en: "TRUE" }
+  falsch: { de: FALSCH, en: "FALSE" }
+  grund:
+    de: Bei ODER reicht eine Bedingung, die WAHR ist.
+    en: With OR, one condition that is TRUE is enough.
+- formel: { de: "=ODER(12>0;17<18)", en: "=OR(12>0,17<18)" }
+  ergebnis: { de: WAHR, en: "TRUE" }
+  falsch: { de: FALSCH, en: "FALSE" }
+  grund:
+    de: ODER heißt nicht „entweder – oder“. Auch wenn beide Bedingungen WAHR sind, ist ODER WAHR.
+    en: OR does not mean “either – or”. Even when both conditions are TRUE, OR is TRUE.
+- formel: { de: "=ODER(0>0;19<18)", en: "=OR(0>0,19<18)" }
+  ergebnis: { de: FALSCH, en: "FALSE" }
+  falsch: { de: WAHR, en: "TRUE" }
+  grund:
+    de: Prüf jede Bedingung einzeln. Ist 0>0? Ist 19<18? ODER braucht mindestens eine, die WAHR ist.
+    en: Check each condition on its own. Is 0>0? Is 19<18? OR needs at least one that is TRUE.
+- formel: { de: "=NICHT(12>0)", en: "=NOT(12>0)" }
+  ergebnis: { de: FALSCH, en: "FALSE" }
+  falsch: { de: WAHR, en: "TRUE" }
+  grund:
+    de: 12>0 ist WAHR. NICHT dreht den Wahrheitswert um.
+    en: 12>0 is TRUE. NOT turns the Boolean value round.
+- formel: { de: "=NICHT(0>0)", en: "=NOT(0>0)" }
+  ergebnis: { de: WAHR, en: "TRUE" }
+  falsch: { de: FALSCH, en: "FALSE" }
+  grund:
+    de: 0>0 ist FALSCH, denn 0 ist nicht größer als 0. NICHT dreht den Wahrheitswert um.
+    en: 0>0 is FALSE, because 0 is not greater than 0. NOT turns the Boolean value round.
+- formel: { de: "=UND(5>=5;3<>3)", en: "=AND(5>=5,3<>3)" }
+  ergebnis: { de: FALSCH, en: "FALSE" }
+  falsch: { de: WAHR, en: "TRUE" }
+  grund:
+    de: "Lies die Zeichen genau: >= heißt „größer oder gleich“, <> heißt „ungleich“. Ist 3 ungleich 3?"
+    en: "Read the signs carefully: >= means “greater than or equal to”, <> means “not equal to”. Is 3 not equal to 3?"

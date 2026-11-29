@@ -1,0 +1,203 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Das Datenflussdiagramm
+  en: The data flow diagram
+description:
+  de: "Aus den Formeln eines Rechenblatts ein Datenflussdiagramm zeichnen: ein Kasten je Zelle, Pfeile von der Quelle zum Ziel."
+  en: "Draw a data flow diagram from the formulas of a spreadsheet: one box per cell, arrows from the source to the target."
+competencies: [datenflussdiagramm]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Was rechnet alles neu?
+      en: What works itself out again?
+    blocks:
+      - type: text
+        text:
+          de: |-
+            Du kannst Formeln schreiben und kopieren. Auf dieser Seite zeichnest du, wie die Daten von Zelle zu Zelle fließen. Damit beantwortest du Mias Frage.
+
+            **Frau Berg:** Stellt euch vor, beim nächsten Fest kostet eine Waffel mehr.
+
+            **Mia:** Dann ändere ich nur B2. Welche Zellen muss ich danach prüfen?
+          en: |-
+            You can write and copy formulas. On this page you draw how the data flows from cell to cell. That answers Mia's question.
+
+            **Frau Berg:** Imagine that at the next fair a waffle costs more.
+
+            **Mia:** Then I only change B2. Which cells do I have to check after that?
+      - type: multiple-choice
+        id: was-rechnet-neu
+        text:
+          de: "In D2 steht =B2*C2, in D3 =B3*C3 und in D4 =D2+D3. Mia ändert den Preis in B2. Welche Zellen zeigen danach einen neuen Wert? Wähle alle passenden."
+          en: "D2 holds =B2*C2, D3 holds =B3*C3 and D4 holds =D2+D3. Mia changes the price in B2. Which cells show a new value afterwards? Choose all that fit."
+        options:
+          - text: { de: D2, en: D2 }
+            correct: true
+            info:
+              de: D2 liest aus B2. Es rechnet sofort neu.
+              en: D2 reads from B2. It works itself out again at once.
+          - text: { de: D4, en: D4 }
+            correct: true
+            info:
+              de: D4 liest aus D2. Ändert sich D2, ändert sich auch D4.
+              en: D4 reads from D2. When D2 changes, D4 changes too.
+          - text: { de: D3, en: D3 }
+            correct: false
+            info:
+              de: D3 liest nur aus B3 und C3, nicht aus B2.
+              en: D3 only reads from B3 and C3, not from B2.
+          - text: { de: C2, en: C2 }
+            correct: false
+            info:
+              de: In C2 steht eine Zahl, keine Formel. Sie bleibt, wie sie ist.
+              en: C2 holds a number, not a formula. It stays as it is.
+        explanation:
+          de: Neu rechnen alle Zellen, die aus B2 lesen, und alle, die aus diesen lesen. So wandert die Änderung weiter.
+          en: Every cell that reads from B2 works itself out again, and so does every cell that reads from those. That is how the change travels on.
+  - type: section
+    id: idee
+    title:
+      de: Kästen und Pfeile
+      en: Boxes and arrows
+    blocks:
+      - type: definition
+        term: { de: Datenflussdiagramm, en: data flow diagram }
+        explanation:
+          de: Ein Bild, das zeigt, wie Daten fließen. Hier ist jede Zelle ein Kasten. Ein Pfeil führt von der Zelle, aus der eine Formel liest, zur Zelle mit der Formel.
+          en: A picture that shows how data flows. Here each cell is a box. An arrow goes from the cell a formula reads from to the cell with the formula.
+      - type: text
+        text:
+          de: Oben stehen die Zellen mit festen Werten, darunter die Formeln, ganz unten die Summe. Folge den Pfeilen von B2 aus. Du kommst zu D2 und dann zu D4. Genau diese Zellen rechnen neu.
+          en: At the top are the cells with fixed values, below them the formulas, and at the bottom the total. Follow the arrows from B2. You get to D2 and then to D4. Exactly these cells work themselves out again.
+      - type: vue-component
+        component: Datenfluss
+        props:
+          sprache: { de: de, en: en }
+          name: { de: "Datenfluss der Kasse, je Zelle ein Kasten", en: "Data flow of the till, one box per cell" }
+          namen:
+            - { z: B2, text: { de: Preis Waffel, en: Waffle price } }
+            - { z: C2, text: { de: Waffeln, en: Waffles } }
+            - { z: B3, text: { de: Preis Saft, en: Juice price } }
+            - { z: C3, text: { de: Saft, en: Juices } }
+            - { z: D2, text: { de: Waffeln €, en: Waffles € } }
+            - { z: D3, text: { de: Saft €, en: Juice € } }
+            - { z: D4, text: { de: zusammen, en: Total } }
+          zellen:
+            - { z: B2, w: 2.5 }
+            - { z: C2, w: 42 }
+            - { z: B3, w: 1.5 }
+            - { z: C3, w: 62 }
+            - { z: D2, f: "=B2*C2" }
+            - { z: D3, f: "=B3*C3" }
+            - { z: D4, f: "=D2+D3" }
+        nojs:
+          de: |-
+            Ein Datenflussdiagramm mit sieben Kästen. Oben: B2 (Preis Waffel 2,5), C2 (Waffeln 42), B3 (Preis Saft 1,5), C3 (Saft 62). Darunter: D2 =B2\*C2 und D3 =B3\*C3. Ganz unten: D4 =D2+D3.
+
+            Die Pfeile: B2 und C2 → D2. B3 und C3 → D3. D2 und D3 → D4.
+          en: |-
+            A data flow diagram with seven boxes. At the top: B2 (waffle price 2.5), C2 (waffles 42), B3 (juice price 1.5), C3 (juices 62). Below: D2 =B2\*C2 and D3 =B3\*C3. At the bottom: D4 =D2+D3.
+
+            The arrows: B2 and C2 → D2. B3 and C3 → D3. D2 and D3 → D4.
+      - type: text
+        text:
+          de: |-
+            Ein Pfeil sagt nicht, wann jemand etwas eingetippt hat. Er sagt: Diese Zelle braucht den Wert von jener. Die Pfeilspitze zeigt immer auf die Zelle, die rechnet. Darum rechnet das Blatt in Pfeilrichtung neu.
+
+            So zeichnest du das Diagramm: Schreib für jede Zelle einen Kasten. Lies jede Formel und zieh von jeder Zelle darin einen Pfeil zur Formelzelle. Steht eine Zelle zweimal in der Formel, bekommt sie trotzdem nur einen Pfeil. Feste Zahlen in der Formel bekommen in diesem Bild keinen Kasten und keinen Pfeil.
+          en: |-
+            An arrow does not say when someone typed something in. It says: this cell needs the value from that one. The arrowhead always points at the cell that does the calculation. That is why the sheet works things out again in the direction of the arrows.
+
+            This is how you draw the diagram: make a box for each cell. Read each formula and draw an arrow from each cell in it to the formula cell. If a cell appears twice in the formula, it still gets only one arrow. Fixed numbers in the formula get no box and no arrow in this picture.
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: generated
+        id: pfeile-zaehlen
+        given:
+          e: { pick: 1, from: { data: datenfluesse } }
+        task:
+          text:
+            de: "Eine Zelle enthält die Formel {{e.formel}}. Wie viele Pfeile führen im Datenflussdiagramm in diese Zelle?"
+            en: "A cell holds the formula {{e.formel}}. How many arrows lead into this cell in the data flow diagram?"
+        answer: { value: "e.pfeile", compare: { number: { format: integer } } }
+        mistakes:
+          - value: "e.falsch"
+            message: { de: "{{e.warum}}", en: "{{e.warum}}" }
+        hint:
+          de: Zähl die verschiedenen Zellen, aus denen die Formel liest.
+          en: Count the different cells the formula reads from.
+      - type: multiple-choice
+        id: welche-pfeile
+        text:
+          de: "Selin schreibt in E4 die Formel =D4*B7 für den Anteil der Schülervertretung. Welche Pfeile kommen dafür ins Datenflussdiagramm? Wähle alle passenden."
+          en: "Selin writes the formula =D4*B7 in E4 for the student council's share. Which arrows go into the data flow diagram for it? Choose all that fit."
+        options:
+          - text: { de: D4 → E4, en: D4 → E4 }
+            correct: true
+            info:
+              de: E4 liest aus D4. Der Pfeil führt von D4 zu E4.
+              en: E4 reads from D4. The arrow goes from D4 to E4.
+          - text: { de: B7 → E4, en: B7 → E4 }
+            correct: true
+            info:
+              de: E4 liest auch aus B7. Auch hier führt ein Pfeil zu E4.
+              en: E4 also reads from B7. An arrow goes to E4 here too.
+          - text: { de: E4 → D4, en: E4 → D4 }
+            correct: false
+            info:
+              de: Die Richtung stimmt nicht. Die Spitze zeigt auf die Zelle, die rechnet, also auf E4.
+              en: The direction is wrong. The arrowhead points at the cell that calculates, so at E4.
+          - text: { de: D2 → E4, en: D2 → E4 }
+            correct: false
+            info:
+              de: D2 steht nicht in der Formel von E4. Einen Pfeil zu E4 bekommen nur die Zellen, die direkt in ihrer Formel stehen.
+              en: D2 is not in the formula of E4. Only the cells that are directly in its formula get an arrow to E4.
+        explanation:
+          de: Ein Pfeil führt nur von den Zellen, die direkt in der Formel stehen, zur Formelzelle.
+          en: An arrow only goes from the cells that are directly in the formula to the formula cell.
+      - type: ordering
+        id: reihenfolge-rechnen
+        text:
+          de: "Jona ändert C2. In D2 steht =B2*C2, in D4 =D2+D3, in E4 =D4*B7. In welcher Reihenfolge ändern sich die Werte? Ordne von zuerst bis zuletzt."
+          en: "Jona changes C2. D2 holds =B2*C2, D4 holds =D2+D3, E4 holds =D4*B7. In which order do the values change? Put them in order from first to last."
+        items:
+          - { de: C2 (Jona tippt die neue Zahl), en: C2 (Jona types the new number) }
+          - { de: D2, en: D2 }
+          - { de: D4, en: D4 }
+          - { de: E4, en: E4 }
+        explanation:
+          de: "Jede Formel braucht erst die Werte, aus denen sie liest. Folge den Pfeilen: C2 → D2 → D4 → E4."
+          en: "Each formula first needs the values it reads from. Follow the arrows: C2 → D2 → D4 → E4."
+      - type: matching
+        id: formel-zu-pfeilen
+        text:
+          de: Welche Pfeile führen in die Zelle mit dieser Formel?
+          en: Which arrows lead into the cell with this formula?
+        pairs:
+          - left: { de: "=B2*C2", en: "=B2*C2" }
+            right: { de: Pfeile aus B2 und C2, en: Arrows from B2 and C2 }
+          - left: { de: "=D2+D3", en: "=D2+D3" }
+            right: { de: Pfeile aus D2 und D3, en: Arrows from D2 and D3 }
+          - left: { de: "=D4*B7", en: "=D4*B7" }
+            right: { de: Pfeile aus D4 und B7, en: Arrows from D4 and B7 }
+        distractors:
+          - { de: Pfeile aus D4 und E4, en: Arrows from D4 and E4 }
+        explanation:
+          de: In jede Formelzelle führt ein Pfeil aus jeder Zelle, die in ihrer Formel steht.
+          en: An arrow leads into each formula cell from every cell that is in its formula.
+      - type: text
+        text:
+          de: |-
+            **Selin:** Am Festtag haben wir vier Stände: Waffeln, Saft, Kuchen, Lose. Die Formel für die Summe wird lang.
+
+            **Frau Berg:** Dafür gibt es Funktionen. Und ich will sofort sehen, ob wir die 300 € geschafft haben.
+          en: |-
+            **Selin:** On the day of the fair we have four stalls: waffles, juice, cake, raffle. The formula for the total gets long.
+
+            **Frau Berg:** There are functions for that. And I want to see straight away whether we have made the €300.
