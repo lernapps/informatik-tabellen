@@ -10,7 +10,7 @@ import {
   solution,
   wrong,
   type FormulaAnswer,
-  type Props,
+  type SpreadsheetProps as Props,
 } from "./FormelAufgabe.ts";
 import formeln from "../formeln/formeln.yaml?raw";
 import bezuege from "../formeln/bezuege.yaml?raw";

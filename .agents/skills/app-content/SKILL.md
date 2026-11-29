@@ -117,7 +117,7 @@ Die Selbsteinschätzung je Kapitel steht in `chapter.yaml` (`selfAssessment`), j
   `FormelAufgabe.ts`), `Datenfluss` um `SpreadsheetFlow`. Parser, Rechnen, Gitter, Pfeile und Texte sind die des
   Bausteins. Jede bekommt `texts: { data: texte }`: `src/data/texte.yaml` ersetzt nur die drei Texte des Bausteins, die
   für diese App besser passen (`sheet`, `error-bool-arithmetic` mit „unser Blatt“, `error-condition` mit D6>=300);
-  `FormelAufgabe.ts` reicht sie auch an die Rückmeldungen weiter. Zellen: `{ cell, value | text | bool | formula |
+  der Baustein nimmt sie auch für die Rückmeldungen. Zellen: `{ cell, value | text | bool | formula |
   formulaText }`.
 - `Rechenblatt` (Anzeige): Zellen nach Typ gefärbt, immer mit Symbol und Wort im Namen der Zelle: Zahl „#“ (blau
   #2f5fb3), Text „Abc“ (grau-violett), Wahrheitswert „✓/✗“ (grün #23704a), Fehler „!“ (rot). Die Farben mit Text in
@@ -156,8 +156,7 @@ Die Selbsteinschätzung je Kapitel steht in `chapter.yaml` (`selfAssessment`), j
 - `*` in Markdown-Text zwischen Zeichen wird kursiv: in Text-Blöcken, nojs und Definitionen `\*` schreiben
   (=B2\*C2). In Übungstexten bleibt `*` wie es ist.
 - Lange Formeln sprengen 360 px: in Text-Blöcken nach `;` bzw. `,` ein Leerzeichen setzen, Tabellen höchstens drei
-  Spalten. (Im Rechenblatt schreibt der Baustein Formeln ohne Leerzeichen; er bricht sie selbst um.)
-- Ein Rechenblatt braucht mindestens zwei Spalten: In einer Spalte nimmt der Baustein keine Pfeiltaste an
-  (TODO(app-templates Pfeiltasten) in `werte/logische-verknuepfungen`).
+  Spalten. (Im Rechenblatt schreibt der Baustein Formeln ohne Leerzeichen und bricht sie selbst um; Lösungszeile und Tutor
+  zeigen sie mit Leerzeichen, `spaced: true` in `FormelAufgabe.ts`.)
 - Übungen nennen ihre Werte selbst („In D2 steht …“), nie „im Blatt oben“: sie stehen auch in der Selbsteinschätzung.
 - In `FormelAufgabe` zeigen die kopierten Zellen ihre Werte erst nach „Prüfen“ (sonst verrät das Blatt die Antwort).
