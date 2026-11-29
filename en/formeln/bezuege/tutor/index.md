@@ -166,10 +166,10 @@ No. | r | n | Solution | F1 | F2 | F3
 
 ### Exercise anteil-formel
 
-- What to do: A spreadsheet of the school fair till with one empty target cell. The learners type a formula into the box below it and press “Check”. In copy tasks the formula is copied into more cells. What is checked is what the formula works out: in the sheet shown and in hidden sheets with other numbers.
-- Task: „{Aufgabe}“
-- Answer format: A formula that starts with =, written the English way (English function names, a comma between arguments, a decimal point).
-- What counts as right: Correct when the formula gives the same value as the model formula in every sheet and in every copied cell. Other ways of writing it (=C2*B2 instead of =B2*C2, brackets) count too.
+- What to do: A spreadsheet with one empty target cell. The learners type a formula into the box below it and press “Check”. In copy tasks the formula is copied into more cells. What is checked is what the formula works out: in the sheet shown and in hidden sheets with other numbers.
+- Task: „{task}“
+- Answer format: A formula that starts with =, written the way of the page: in English with English function names, a comma between arguments and a decimal point.
+- What counts as right: Correct when the formula gives the same value as the model formula in every sheet and in every copied cell, and contains the functions asked for. Other ways of writing it (=C2*B2 instead of =B2*C2, brackets) count too.
 - Typical mistakes (the app's message fits one of them):
   - F1: Typed the result as a fixed number instead of working it out with cell references.
   - F2: Left out the $: when copied, a reference moves that has to stay fixed.
@@ -178,7 +178,7 @@ No. | r | n | Solution | F1 | F2 | F3
 - Tasks by number: the values for `{…}`, the solution and what the mistakes give. A mistake without a column has no fixed value; the app's message says whether it is there.
 
 ```
-No. | Aufgabe | Solution | F1 | F2 | F3
+No. | task | Solution | F1 | F2 | F3
 1 | 10% of each stall's takings goes to the student council. The share is in B7. Write a formula in C2 for the student council's amount. It is then copied to C3 to C5. | =B2*$B$7 | =21.5 | =B2*B7 | B2*$B$7
 2 | Ben sells raffle tickets. A ticket costs what is in B1. Write a formula in C3 for the takings of that hour. It is then copied to C4 to C6. | =B3*$B$1 | =33 | =B3*B1 | B3*$B$1
 3 | Juice comes in small and large. The prices are in A2 and A3, the number of cups in B1 to D1. Write a formula in B2 for the amount: price times number. It is copied to the right and down, as far as D3. | =$A2*B$1 | =1.5 | =A2*B1 | $A2*B$1

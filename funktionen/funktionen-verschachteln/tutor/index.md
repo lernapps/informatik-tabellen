@@ -136,10 +136,10 @@ Du kannst jetzt mit Datentypen rechnen und vergleichen, Formeln mit relativen un
 
 ### Aufgabe funktion-schreiben
 
-- Was zu tun ist: Ein Rechenblatt der Schulfest-Kasse mit einer leeren Zielzelle. Die Jugendlichen tippen eine Formel in das Feld darunter und drücken „Prüfen“. Bei Kopier-Aufgaben wird die Formel in weitere Zellen kopiert. Geprüft wird, was die Formel rechnet: im gezeigten Blatt und in verdeckten Blättern mit anderen Zahlen.
-- Aufgabe: „{Aufgabe}“
-- Antwortformat: Eine Formel, die mit = beginnt, in deutscher Schreibweise (Funktionsnamen deutsch, ; zwischen Argumenten, Dezimalkomma).
-- Was als richtig zählt: Richtig, wenn die Formel in jedem Blatt und in jeder kopierten Zelle denselben Wert ergibt wie die Musterformel. Andere Schreibweisen (=C2*B2 statt =B2*C2, Klammern) zählen auch.
+- Was zu tun ist: Ein Rechenblatt mit einer leeren Zielzelle. Die Lernenden tippen eine Formel in das Feld darunter und drücken „Prüfen“. Bei Kopier-Aufgaben wird die Formel in weitere Zellen kopiert. Geprüft wird, was die Formel rechnet: im gezeigten Blatt und in verdeckten Blättern mit anderen Zahlen.
+- Aufgabe: „{task}“
+- Antwortformat: Eine Formel, die mit = beginnt, in der Schreibweise der Seite: auf Deutsch mit deutschen Funktionsnamen, ; zwischen Argumenten und Dezimalkomma.
+- Was als richtig zählt: Richtig, wenn die Formel in jedem Blatt und in jeder kopierten Zelle denselben Wert ergibt wie die Musterformel und die verlangten Funktionen enthält. Andere Schreibweisen (=C2*B2 statt =B2*C2, Klammern) zählen auch.
 - Typische Fehler (die Meldung der App passt zu einem davon):
   - F1: Das Ergebnis als feste Zahl eingetippt statt mit Zellbezügen gerechnet.
   - F2: Das $ vergessen: Beim Kopieren wandert ein Bezug mit, der fest bleiben muss.
@@ -148,8 +148,8 @@ Du kannst jetzt mit Datentypen rechnen und vergleichen, Formeln mit relativen un
 - Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
 
 ```
-Nr. | Aufgabe | Lösung | F1 | F3
-1 | Schreib in D7 eine Formel mit einer Funktion, die die Einnahmen in D2 bis D5 zusammenzählt. | =SUMME(D2:D5) | =423 | SUMME(D2:D5)
-2 | Schreib in D7 eine Formel, die den Mittelwert der Einnahmen in D2 bis D5 ausrechnet. | =MITTELWERT(D2:D5) | =105,75 | MITTELWERT(D2:D5)
-3 | Schreib in D7 eine verschachtelte Formel: Sie zeigt „Ziel erreicht“, wenn die Summe von D2 bis D5 mindestens 300 ist, sonst „weiter“. | =WENN(SUMME(D2:D5)>=300;"Ziel erreicht";"weiter") | =Ziel erreicht | WENN(SUMME(D2:D5)>=300;"Ziel erreicht";"weiter")
+Nr. | task | Lösung | F1 | F3
+1 | Schreib in D7 eine Formel mit einer Funktion, die die Einnahmen in D2 bis D5 zusammenzählt. | =SUMME(D2:D5) | =423 | SUM(D2:D5)
+2 | Schreib in D7 eine Formel, die den Mittelwert der Einnahmen in D2 bis D5 ausrechnet. | =MITTELWERT(D2:D5) | =105,75 | AVERAGE(D2:D5)
+3 | Schreib in D7 eine verschachtelte Formel: Sie zeigt „Ziel erreicht“, wenn die Summe von D2 bis D5 mindestens 300 ist, sonst „weiter“. | =WENN(SUMME(D2:D5)>=300;"Ziel erreicht";"weiter") | ="Ziel erreicht" | IF(SUM(D2:D5)>=300,"Ziel erreicht","weiter")
 ```

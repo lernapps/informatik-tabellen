@@ -136,10 +136,10 @@ You can now calculate and compare with data types, write and copy formulas with 
 
 ### Exercise funktion-schreiben
 
-- What to do: A spreadsheet of the school fair till with one empty target cell. The learners type a formula into the box below it and press “Check”. In copy tasks the formula is copied into more cells. What is checked is what the formula works out: in the sheet shown and in hidden sheets with other numbers.
-- Task: „{Aufgabe}“
-- Answer format: A formula that starts with =, written the English way (English function names, a comma between arguments, a decimal point).
-- What counts as right: Correct when the formula gives the same value as the model formula in every sheet and in every copied cell. Other ways of writing it (=C2*B2 instead of =B2*C2, brackets) count too.
+- What to do: A spreadsheet with one empty target cell. The learners type a formula into the box below it and press “Check”. In copy tasks the formula is copied into more cells. What is checked is what the formula works out: in the sheet shown and in hidden sheets with other numbers.
+- Task: „{task}“
+- Answer format: A formula that starts with =, written the way of the page: in English with English function names, a comma between arguments and a decimal point.
+- What counts as right: Correct when the formula gives the same value as the model formula in every sheet and in every copied cell, and contains the functions asked for. Other ways of writing it (=C2*B2 instead of =B2*C2, brackets) count too.
 - Typical mistakes (the app's message fits one of them):
   - F1: Typed the result as a fixed number instead of working it out with cell references.
   - F2: Left out the $: when copied, a reference moves that has to stay fixed.
@@ -148,8 +148,8 @@ You can now calculate and compare with data types, write and copy formulas with 
 - Tasks by number: the values for `{…}`, the solution and what the mistakes give. A mistake without a column has no fixed value; the app's message says whether it is there.
 
 ```
-No. | Aufgabe | Solution | F1 | F3
+No. | task | Solution | F1 | F3
 1 | Write a formula in D7 with a function that adds up the takings in D2 to D5. | =SUM(D2:D5) | =423 | SUM(D2:D5)
 2 | Write a formula in D7 that works out the average of the takings in D2 to D5. | =AVERAGE(D2:D5) | =105.75 | AVERAGE(D2:D5)
-3 | Write a nested formula in D7: it shows “goal reached” if the total of D2 to D5 is at least 300, otherwise “not yet”. | =IF(SUM(D2:D5)>=300,"goal reached","not yet") | =goal reached | IF(SUM(D2:D5)>=300,"goal reached","not yet")
+3 | Write a nested formula in D7: it shows “goal reached” if the total of D2 to D5 is at least 300, otherwise “not yet”. | =IF(SUM(D2:D5)>=300,"goal reached","not yet") | ="goal reached" | IF(SUM(D2:D5)>=300,"goal reached","not yet")
 ```

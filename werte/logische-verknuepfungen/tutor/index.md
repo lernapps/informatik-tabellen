@@ -75,7 +75,7 @@ Wahrheitstafel für NICHT: Es dreht den Wahrheitswert um.:
 
 Probier es aus. Ändere die Zahlen in den Formeln und schau, wann aus WAHR ein FALSCH wird.
 
-Interaktiv: Ein Rechenblatt mit drei Formeln: A1 =UND(12>0;17&lt;18) ergibt WAHR. A2 =ODER(0>0;17&lt;18) ergibt WAHR. A3 =NICHT(0>0) ergibt WAHR. Mit JavaScript kannst du die Zahlen ändern und sehen, wie sich der Wahrheitswert ändert.
+Interaktiv: Ein Rechenblatt mit drei Formeln: B1 =UND(12>0;17&lt;18) ergibt WAHR. B2 =ODER(0>0;17&lt;18) ergibt WAHR. B3 =NICHT(0>0) ergibt WAHR. Mit JavaScript kannst du die Zahlen ändern und sehen, wie sich der Wahrheitswert ändert.
 
 ### Übung
 

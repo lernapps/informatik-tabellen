@@ -187,10 +187,10 @@ Nr. | p | n | m | Lösung | F1 | F2
 
 ### Aufgabe einnahmen-formel
 
-- Was zu tun ist: Ein Rechenblatt der Schulfest-Kasse mit einer leeren Zielzelle. Die Jugendlichen tippen eine Formel in das Feld darunter und drücken „Prüfen“. Bei Kopier-Aufgaben wird die Formel in weitere Zellen kopiert. Geprüft wird, was die Formel rechnet: im gezeigten Blatt und in verdeckten Blättern mit anderen Zahlen.
-- Aufgabe: „{Aufgabe}“
-- Antwortformat: Eine Formel, die mit = beginnt, in deutscher Schreibweise (Funktionsnamen deutsch, ; zwischen Argumenten, Dezimalkomma).
-- Was als richtig zählt: Richtig, wenn die Formel in jedem Blatt und in jeder kopierten Zelle denselben Wert ergibt wie die Musterformel. Andere Schreibweisen (=C2*B2 statt =B2*C2, Klammern) zählen auch.
+- Was zu tun ist: Ein Rechenblatt mit einer leeren Zielzelle. Die Lernenden tippen eine Formel in das Feld darunter und drücken „Prüfen“. Bei Kopier-Aufgaben wird die Formel in weitere Zellen kopiert. Geprüft wird, was die Formel rechnet: im gezeigten Blatt und in verdeckten Blättern mit anderen Zahlen.
+- Aufgabe: „{task}“
+- Antwortformat: Eine Formel, die mit = beginnt, in der Schreibweise der Seite: auf Deutsch mit deutschen Funktionsnamen, ; zwischen Argumenten und Dezimalkomma.
+- Was als richtig zählt: Richtig, wenn die Formel in jedem Blatt und in jeder kopierten Zelle denselben Wert ergibt wie die Musterformel und die verlangten Funktionen enthält. Andere Schreibweisen (=C2*B2 statt =B2*C2, Klammern) zählen auch.
 - Typische Fehler (die Meldung der App passt zu einem davon):
   - F1: Das Ergebnis als feste Zahl eingetippt statt mit Zellbezügen gerechnet.
   - F2: Das $ vergessen: Beim Kopieren wandert ein Bezug mit, der fest bleiben muss.
@@ -199,7 +199,7 @@ Nr. | p | n | m | Lösung | F1 | F2
 - Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
 
 ```
-Nr. | Aufgabe | Lösung | F1 | F3
+Nr. | task | Lösung | F1 | F3
 1 | Schreib in D2 eine Formel für die Einnahmen der Waffeln: Preis mal verkaufte Anzahl. | =B2*C2 | =105 | B2*C2
 2 | In D2 und D3 stehen schon die Einnahmen von Waffeln und Saft. Schreib in D4 eine Formel, die beide zusammenzählt. | =D2+D3 | =198 | D2+D3
 ```

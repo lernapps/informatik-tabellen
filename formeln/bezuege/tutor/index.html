@@ -166,10 +166,10 @@
 </ul>
 <h3>Aufgabe anteil-formel</h3>
 <ul>
-<li>Was zu tun ist: Ein Rechenblatt der Schulfest-Kasse mit einer leeren Zielzelle. Die Jugendlichen tippen eine Formel in das Feld darunter und drücken „Prüfen“. Bei Kopier-Aufgaben wird die Formel in weitere Zellen kopiert. Geprüft wird, was die Formel rechnet: im gezeigten Blatt und in verdeckten Blättern mit anderen Zahlen.</li>
-<li>Aufgabe: „{Aufgabe}“</li>
-<li>Antwortformat: Eine Formel, die mit = beginnt, in deutscher Schreibweise (Funktionsnamen deutsch, ; zwischen Argumenten, Dezimalkomma).</li>
-<li>Was als richtig zählt: Richtig, wenn die Formel in jedem Blatt und in jeder kopierten Zelle denselben Wert ergibt wie die Musterformel. Andere Schreibweisen (=C2<em>B2 statt =B2</em>C2, Klammern) zählen auch.</li>
+<li>Was zu tun ist: Ein Rechenblatt mit einer leeren Zielzelle. Die Lernenden tippen eine Formel in das Feld darunter und drücken „Prüfen“. Bei Kopier-Aufgaben wird die Formel in weitere Zellen kopiert. Geprüft wird, was die Formel rechnet: im gezeigten Blatt und in verdeckten Blättern mit anderen Zahlen.</li>
+<li>Aufgabe: „{task}“</li>
+<li>Antwortformat: Eine Formel, die mit = beginnt, in der Schreibweise der Seite: auf Deutsch mit deutschen Funktionsnamen, ; zwischen Argumenten und Dezimalkomma.</li>
+<li>Was als richtig zählt: Richtig, wenn die Formel in jedem Blatt und in jeder kopierten Zelle denselben Wert ergibt wie die Musterformel und die verlangten Funktionen enthält. Andere Schreibweisen (=C2<em>B2 statt =B2</em>C2, Klammern) zählen auch.</li>
 <li>Typische Fehler (die Meldung der App passt zu einem davon):<ul>
 <li>F1: Das Ergebnis als feste Zahl eingetippt statt mit Zellbezügen gerechnet.</li>
 <li>F2: Das $ vergessen: Beim Kopieren wandert ein Bezug mit, der fest bleiben muss.</li>
@@ -179,7 +179,7 @@
 <li>Link zu Nummer n: <code>../?anteil-formel=n&amp;via=tutor#anteil-formel</code></li>
 <li>Aufgaben nach Nummer: die Werte für <code>{…}</code>, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.</li>
 </ul>
-<pre><code>Nr. | Aufgabe | Lösung | F1 | F2 | F3
+<pre><code>Nr. | task | Lösung | F1 | F2 | F3
 1 | Von den Einnahmen jedes Stands gehen 10 % an die Schülervertretung (SV). Der Anteil steht in B7. Schreib in C2 eine Formel für den Betrag der SV. Sie wird danach nach C3 bis C5 kopiert. | =B2*$B$7 | =21,5 | =B2*B7 | B2*$B$7
 2 | Ben verkauft Lose. Ein Los kostet so viel, wie in B1 steht. Schreib in C3 eine Formel für die Einnahmen der Stunde. Sie wird danach nach C4 bis C6 kopiert. | =B3*$B$1 | =33 | =B3*B1 | B3*$B$1
 3 | Saft gibt es klein und groß. Die Preise stehen in A2 und A3, die Anzahl der Becher in B1 bis D1. Schreib in B2 eine Formel für den Betrag: Preis mal Anzahl. Sie wird nach rechts und nach unten kopiert, bis D3. | =$A2*B$1 | =1,5 | =A2*B1 | $A2*B$1
