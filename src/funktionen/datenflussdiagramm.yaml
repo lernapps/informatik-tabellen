@@ -74,24 +74,24 @@ blocks:
       - type: vue-component
         component: Datenfluss
         props:
-          sprache: { de: de, en: en }
+          texts: { data: texte }
           name: { de: "Datenfluss der Kasse, je Zelle ein Kasten", en: "Data flow of the till, one box per cell" }
-          namen:
-            - { z: B2, text: { de: Preis Waffel, en: Waffle price } }
-            - { z: C2, text: { de: Waffeln, en: Waffles } }
-            - { z: B3, text: { de: Preis Saft, en: Juice price } }
-            - { z: C3, text: { de: Saft, en: Juices } }
-            - { z: D2, text: { de: Waffeln €, en: Waffles € } }
-            - { z: D3, text: { de: Saft €, en: Juice € } }
-            - { z: D4, text: { de: zusammen, en: Total } }
-          zellen:
-            - { z: B2, w: 2.5 }
-            - { z: C2, w: 42 }
-            - { z: B3, w: 1.5 }
-            - { z: C3, w: 62 }
-            - { z: D2, f: "=B2*C2" }
-            - { z: D3, f: "=B3*C3" }
-            - { z: D4, f: "=D2+D3" }
+          names:
+            - { cell: B2, text: { de: Preis Waffel, en: Waffle price } }
+            - { cell: C2, text: { de: Waffeln, en: Waffles } }
+            - { cell: B3, text: { de: Preis Saft, en: Juice price } }
+            - { cell: C3, text: { de: Saft, en: Juices } }
+            - { cell: D2, text: { de: Waffeln €, en: Waffles € } }
+            - { cell: D3, text: { de: Saft €, en: Juice € } }
+            - { cell: D4, text: { de: zusammen, en: Total } }
+          cells:
+            - { cell: B2, value: 2.5 }
+            - { cell: C2, value: 42 }
+            - { cell: B3, value: 1.5 }
+            - { cell: C3, value: 62 }
+            - { cell: D2, formula: "=B2*C2" }
+            - { cell: D3, formula: "=B3*C3" }
+            - { cell: D4, formula: "=D2+D3" }
         nojs:
           de: |-
             Ein Datenflussdiagramm mit sieben Kästen. Oben: B2 (Preis Waffel 2,5), C2 (Waffeln 42), B3 (Preis Saft 1,5), C3 (Saft 62). Darunter: D2 =B2\*C2 und D3 =B3\*C3. Ganz unten: D4 =D2+D3.

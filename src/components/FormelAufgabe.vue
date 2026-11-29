@@ -1,168 +1,83 @@
 <script setup lang="ts">
-// Übung: eine Formel in eine Zielzelle schreiben. Das Blatt rechnet sie gleich aus (und kopiert sie bei
-// Kopier-Aufgaben in die weiteren Zellen, mit Pfeilen). Ob sie stimmt, prüft der Explainer mit FormelAufgabe.ts:
-// auch in verdeckten Blättern mit anderen Zahlen. Die Komponente sendet nur die Eingabe.
-import { computed, ref } from "vue";
-import Gitter from "./Gitter.vue";
-import { abstand, baue, formelInhalt, groesse, kopiere, quellen, lies, rechner, type Blatt } from "./Formel.ts";
-import { generate, text } from "./FormelAufgabe.ts";
-import { anzeige, kopf, legende, pfeile } from "./Gitter.ts";
+// Übung: eine Formel in eine Zielzelle schreiben. Der Baustein SpreadsheetExercise von app-templates (dec-spreadsheet)
+// zeigt das Blatt, rechnet die Formel gleich aus und sendet sie als answer. Ob sie stimmt, prüft der Explainer mit
+// FormelAufgabe.ts, auch in verdeckten Blättern mit anderen Zahlen. Die kopierten Zellen zeigt er erst nach „Prüfen“.
+import { computed } from "vue";
+import { SpreadsheetExercise, type FormulaAnswer } from "@lernapps/app-templates/explainer/components/spreadsheet";
+import { generate, nachId } from "./FormelAufgabe.ts";
 
 const props = defineProps<{
-  /** Die Sprache der Seite: de oder en. */
-  sprache: string;
-  aufgaben: {
-    text: string;
-    zellen: {
+  /** Die Aufgaben, eine je Aufgabennummer. */
+  tasks: {
+    /** Die Aufgabe über dem Blatt. */
+    task: string;
+    /** Die Zellen des Blatts. */
+    cells: {
       /** @verbatim */
-      z: string;
-      w?: number;
-      t?: string;
-      b?: boolean;
+      cell: string;
+      value?: number;
+      text?: string;
+      bool?: boolean;
       /** @verbatim */
-      f?: string;
-      ft?: string;
+      formula?: string;
+      formulaText?: string;
     }[];
-    /** @verbatim */
-    ziel: string;
-    /** @verbatim */
-    nach?: string[];
-    /** @verbatim */
-    muster: string;
-    mt?: string;
-    /** @verbatim */
-    fn?: string[];
-    /** @verbatim */
-    variabel: string[];
-    tests: { w: number[] }[];
+    /**
+     * Die Zelle, in die die Formel kommt.
+     * @verbatim
+     */
+    target: string;
+    /**
+     * Die Zellen, in die die Formel danach kopiert wird.
+     * @verbatim
+     */
+    copyTo?: string[];
+    /**
+     * Eine richtige Formel in englischer Schreibweise.
+     * @verbatim
+     */
+    solution: string;
+    /** Eine richtige Formel in englischer Schreibweise mit Texten in der Sprache der Seite. */
+    solutionText?: string;
+    /**
+     * Die Funktionen, die in der Formel stehen müssen, mit englischem Namen.
+     * @verbatim
+     */
+    require?: string[];
+    /**
+     * Die Zellen, deren Zahlen sich in den verdeckten Blättern ändern.
+     * @verbatim
+     */
+    vary: string[];
+    /** Die verdeckten Blätter: je Zelle aus vary eine Zahl. */
+    hidden: { values: number[] }[];
   }[];
-  texte: {
+  /** Eigene Texte der App nach id. */
+  texts?: {
     /** @verbatim */
     id: string;
     text: string;
   }[];
+  /** Die Aufgabennummer, vom Explainer. */
   seed: number;
-  checked?: boolean;
+  /** Ob der Explainer die jetzige Antwort geprüft hat. */
+  checked: boolean;
+  /** Die Sprache der Seite, vom Explainer. */
+  lang: string;
 }>();
-const emit = defineEmits<{ answer: [{ f: string; l: string } | undefined] }>();
+const emit = defineEmits<{ answer: [FormulaAnswer | undefined] }>();
 
+// die Aufgabe der Nummer, die der Explainer gibt; „Neue Aufgabe“ baut die Komponente mit einer anderen neu auf
 const task = computed(() => generate(props.seed, props));
-const t = (id: string, w: Record<string, string> = {}) => text(props.texte, id, w) ?? "";
-const eingabe = ref("");
-const auswahl = ref(task.value.ziel);
-
-const blatt = computed<Blatt>(() => {
-  const b = baue(task.value.zellen, task.value.l);
-  const g = lies(eingabe.value, task.value.l);
-  // die kopierten Zellen erst nach „Prüfen“: vorher würden sie zeigen, ob die Formel stimmt
-  const ziele = [task.value.ziel, ...(props.checked ? (task.value.nach ?? []) : [])];
-  if (g.ok)
-    for (const z of ziele) {
-      const [dc, dr] = abstand(task.value.ziel, z);
-      b[z] = formelInhalt(kopiere(g.baum, dc, dr), task.value.l);
-    }
-  return b;
-});
-const r = computed(() => rechner(blatt.value, task.value.l));
-const maße = computed(() =>
-  groesse([
-    ...Object.values(blatt.value).flatMap((c) => (c.art === "formel" && c.g.ok ? quellen(c.g.baum) : [])),
-    ...task.value.zellen.map((d) => d.z),
-    task.value.ziel,
-    ...(task.value.nach ?? []),
-  ]),
-);
-const zellen = computed(() =>
-  anzeige(blatt.value, r.value, task.value.l, props.texte, maße.value.spalten, maße.value.zeilen),
-);
-const markiert = computed(() => [task.value.ziel, ...(task.value.nach ?? [])]);
-const linien = computed(() => pfeile(blatt.value, auswahl.value));
-const lesefehler = computed(() => {
-  const g = lies(eingabe.value, task.value.l);
-  return eingabe.value.trim() && !g.ok
-    ? t("lesen-" + g.fehler.grund, { info: g.fehler.info ?? "", sep: task.value.l === "de" ? ";" : "," })
-    : "";
-});
-const nach = computed(() => task.value.nach ?? []);
-const inhaltAuswahl = computed(() => {
-  const c = blatt.value[auswahl.value];
-  return c?.art === "formel" ? c.text : "";
-});
-
-function tippe(): void {
-  const f = eingabe.value.trim();
-  emit("answer", f ? { f, l: task.value.l } : undefined);
-}
+const eigene = computed(() => nachId(props.texts));
 </script>
 
 <template>
-  <div class="formel-aufgabe">
-    <p>{{ task.text }}</p>
-    <Gitter
-      :spalten="kopf(maße.spalten)"
-      :zeilen="maße.zeilen"
-      :zellen="zellen"
-      :auswahl="auswahl"
-      :markiert="markiert"
-      :pfeile="linien"
-      :name="t('blatt')"
-      :legende="legende(texte, false)"
-      @waehle="(z: string) => (auswahl = z)"
-    />
-    <p v-if="inhaltAuswahl" class="hinweis">
-      {{ t("inhalt", { z: auswahl }) }} <code>{{ inhaltAuswahl }}</code>
-    </p>
-    <p v-if="nach.length" class="hinweis">
-      {{ t("wird-kopiert", { z: task.ziel, von: nach[0] ?? "", bis: nach[nach.length - 1] ?? "" }) }}
-    </p>
-    <label class="feld">
-      <span>{{ t("formel-fuer", { z: task.ziel }) }}</span>
-      <input
-        v-model="eingabe"
-        type="text"
-        spellcheck="false"
-        autocomplete="off"
-        :class="{ geprueft: checked }"
-        @input="tippe"
-      />
-    </label>
-    <p v-if="lesefehler" class="hinweis" aria-live="polite">{{ lesefehler }}</p>
-  </div>
+  <SpreadsheetExercise
+    :task="task"
+    :checked="checked"
+    :texts="eigene"
+    :lang="lang"
+    @answer="(answer: FormulaAnswer | undefined) => emit('answer', answer)"
+  />
 </template>
-
-<style scoped>
-.formel-aufgabe {
-  display: flex;
-  flex-direction: column;
-  gap: 0.75rem;
-}
-.formel-aufgabe p {
-  margin: 0;
-}
-.feld {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.5rem;
-}
-.feld input {
-  font: inherit;
-  font-family: ui-monospace, monospace;
-  min-height: 2.75rem;
-  padding: 0 0.5rem;
-  min-width: 12rem;
-  flex: 1;
-  border: 1px solid var(--page-border);
-  background: var(--page-background);
-  color: var(--page-text);
-}
-.feld input.geprueft {
-  border-color: var(--page-accent);
-}
-.hinweis {
-  color: var(--page-muted);
-}
-code {
-  overflow-wrap: anywhere;
-}
-</style>
