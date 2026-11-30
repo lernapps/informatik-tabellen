@@ -13,22 +13,57 @@ blocks:
       de: Selin tippt die Zettel ab
       en: Selin types up the notes
     blocks:
+      - type: labelled-figure
+        image: images/kassenstand-9b.svg
+        alt:
+          de: "Ein Stand mit blau-weißer Markise. Hinter der Theke stehen Jona im grünen Kapuzenpulli, Selin in oranger Jacke und Mia in lila Jacke mit Brille. Rechts hängt eine Preistafel mit Bildern statt Schrift, auf der Theke liegen ein Tablet und eine Geldkassette."
+          en: "A stall with a blue and white awning. Behind the counter stand Jona in a green hoodie, Selin in an orange jacket and Mia in a purple jacket with glasses. On the right hangs a price board with pictures instead of words; on the counter are a tablet and a cash box."
+        caption:
+          de: Der Kassenstand der 9b. Die Buchstaben zeigen, wer und was wozu gehört.
+          en: Class 9b's till stall. The letters show who and what is part of it.
+        source:
+          {
+            de: "eigene Zeichnung, Figuren aus der App informatik-computer",
+            en: "own drawing, figures from the app informatik-computer",
+          }
+        licence: CC-BY-4.0
+        labels:
+          - { x: 20, y: 30, marker: A, text: { de: "Jona zählt, was verkauft wird.", en: "Jona counts what is sold." } }
+          - {
+              x: 41,
+              y: 30,
+              marker: B,
+              text:
+                { de: "Selin baut das Rechenblatt auf dem Tablet.", en: "Selin builds the spreadsheet on the tablet." },
+            }
+          - { x: 62, y: 30, marker: C, text: { de: "Mia prüft nach.", en: "Mia checks." } }
+          - {
+              x: 83,
+              y: 26,
+              marker: D,
+              text:
+                {
+                  de: "Preistafel mit Waffel, Saft, Kuchen und Los",
+                  en: "Price board with waffle, juice, cake and raffle ticket",
+                },
+            }
+          - { x: 70, y: 70, marker: E, text: { de: Geldkassette, en: Cash box } }
       - type: text
         text:
           de: |-
-            Du weißt schon: Daten brauchen einen Zusammenhang. Auf dieser Seite lernst du, welchen **Typ** ein Wert hat und welcher Typ zu einer Angabe passt.
+            Du weißt schon: Daten brauchen einen Zusammenhang, zum Beispiel eine Überschrift über jeder Spalte. Auf dieser Seite lernst du, welchen **Typ** ein Wert hat und welcher Typ zu einer Angabe passt.
 
             Ein Rechenblatt ist eine Tabelle aus **Zellen**. Jede Zelle hat eine Adresse aus Spalte und Zeile: B2 ist die Zelle in Spalte B, Zeile 2.
 
-            **Selin:** Ich hab Bens Zettel ins Rechenblatt getippt. Vor jedem Wert steht jetzt ein Zeichen: # oder Abc.
+            **Selin:** Ich hab Bens Zettel vom Probelauf ins Rechenblatt getippt. Vor jedem Wert steht jetzt ein Zeichen: # oder Abc.
 
             **Jona:** Und bei „ausverkauft“ steht ein Haken oder ein Kreuz. Was soll das?
           en: |-
-            You already know that data needs context. On this page you learn what **type** a value has and which type fits a piece of data.
+            You already know that data needs context, for example a heading above each column. On this page you learn what **type** a value has and which type fits a piece of data.
 
             A spreadsheet is a table made of **cells**. Each cell has an address made of its column and row: B2 is the cell in column B, row 2.
 
-            **Selin:** I typed Ben's notes into the spreadsheet. Now there is a sign in front of each value: # or Abc.
+            **Selin:** I typed Ben's notes from the trial run into the spreadsheet. Now there is a sign in front of each value: # or Abc.
 
             **Jona:** And next to “sold out” there is a tick or a cross. What is that about?
       - type: vue-component
