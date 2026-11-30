@@ -43,11 +43,13 @@ Tell whole numbers, decimal numbers, text and Boolean values apart and choose th
 
 ### Selin types up the notes
 
-You already know that data needs context. On this page you learn what **type** a value has and which type fits a piece of data.
+Picture: A stall with a blue and white awning. Behind the counter stand Jona in a green hoodie, Selin in an orange jacket and Mia in a purple jacket with glasses. On the right hangs a price board with pictures instead of words; on the counter are a tablet and a cash box. Caption: Class 9b's till stall. The letters show who and what is part of it. Labels: A Jona counts what is sold., B Selin builds the spreadsheet on the tablet., C Mia checks., D Price board with waffle, juice, cake and raffle ticket, E Cash box
+
+You already know that data needs context, for example a heading above each column. On this page you learn what **type** a value has and which type fits a piece of data.
 
 A spreadsheet is a table made of **cells**. Each cell has an address made of its column and row: B2 is the cell in column B, row 2.
 
-**Selin:** I typed Ben's notes into the spreadsheet. Now there is a sign in front of each value: # or Abc.
+**Selin:** I typed Ben's notes from the trial run into the spreadsheet. Now there is a sign in front of each value: # or Abc.
 
 **Jona:** And next to “sold out” there is a tick or a cross. What is that about?
 

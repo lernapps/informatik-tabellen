@@ -43,11 +43,13 @@ Ganze Zahl, Kommazahl, Text und Wahrheitswert unterscheiden und für eine Angabe
 
 ### Selin tippt die Zettel ab
 
-Du weißt schon: Daten brauchen einen Zusammenhang. Auf dieser Seite lernst du, welchen **Typ** ein Wert hat und welcher Typ zu einer Angabe passt.
+Bild: Ein Stand mit blau-weißer Markise. Hinter der Theke stehen Jona im grünen Kapuzenpulli, Selin in oranger Jacke und Mia in lila Jacke mit Brille. Rechts hängt eine Preistafel mit Bildern statt Schrift, auf der Theke liegen ein Tablet und eine Geldkassette. Bildunterschrift: Der Kassenstand der 9b. Die Buchstaben zeigen, wer und was wozu gehört. Beschriftungen: A Jona zählt, was verkauft wird., B Selin baut das Rechenblatt auf dem Tablet., C Mia prüft nach., D Preistafel mit Waffel, Saft, Kuchen und Los, E Geldkassette
+
+Du weißt schon: Daten brauchen einen Zusammenhang, zum Beispiel eine Überschrift über jeder Spalte. Auf dieser Seite lernst du, welchen **Typ** ein Wert hat und welcher Typ zu einer Angabe passt.
 
 Ein Rechenblatt ist eine Tabelle aus **Zellen**. Jede Zelle hat eine Adresse aus Spalte und Zeile: B2 ist die Zelle in Spalte B, Zeile 2.
 
-**Selin:** Ich hab Bens Zettel ins Rechenblatt getippt. Vor jedem Wert steht jetzt ein Zeichen: # oder Abc.
+**Selin:** Ich hab Bens Zettel vom Probelauf ins Rechenblatt getippt. Vor jedem Wert steht jetzt ein Zeichen: # oder Abc.
 
 **Jona:** Und bei „ausverkauft“ steht ein Haken oder ein Kreuz. Was soll das?
 

@@ -45,16 +45,6 @@ A short reminder: making sense of data in context, with the notes from the schoo
 
 Can you do this already? “I can make sense of data in its context, for example tell whether the number 21 is an age, a temperature or a time.”
 
-Class 9b is running the till at the school fair. Everyone in 9b is 14, including Jona, Selin, Mia and Ben. Frau Berg is their class teacher. In the class group chat:
-
-**Frau Berg:** We need €300 for the class trip. Can you manage that with waffles, juice, cake and a raffle?
-
-**Selin:** I'll build a spreadsheet for the till. Jona counts and Mia checks.
-
-**Ben:** I made some notes at the trial run already.
-
-Picture: A stall with a blue and white awning. Behind the counter stand Jona in a green hoodie, Selin in an orange jacket and Mia in a purple jacket with glasses. On the right hangs a price board with pictures instead of words; on the counter are a tablet and a cash box. Caption: Class 9b's till stall. The letters show who and what is part of it. Labels: A Jona counts what is sold., B Selin builds the spreadsheet on the tablet., C Mia checks., D Price board with waffle, juice, cake and raffle ticket, E Cash box
-
 Ben's note only says: “40 – 2.50 – 14 – no”. Without context these are just symbols. Only when you know what they belong to do they become information. That is why Selin always puts a heading above each column in her spreadsheet.
 
 - Exercise `bens-zettel` (below)

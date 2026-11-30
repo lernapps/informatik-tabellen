@@ -45,16 +45,6 @@ Kurz wiederholt: Daten im Zusammenhang deuten, an den Zetteln der Schulfest-Kass
 
 Kannst du das schon? „Ich kann Daten in ihrem Zusammenhang deuten, zum Beispiel erkennen, ob die Zahl 21 ein Alter, eine Temperatur oder eine Uhrzeit ist.“
 
-Die Klasse 9b macht beim Schulfest die Kasse. Alle in der 9b sind 14, auch Jona, Selin, Mia und Ben. Frau Berg ist ihre Klassenlehrerin. Im Chat der Klasse:
-
-**Frau Berg:** Wir brauchen 300 € für die Klassenfahrt. Schafft ihr das mit Waffeln, Saft, Kuchen und Losen?
-
-**Selin:** Ich baue ein Rechenblatt für die Kasse. Jona zählt, Mia prüft nach.
-
-**Ben:** Ich hab mir beim Probelauf schon Notizen gemacht.
-
-Bild: Ein Stand mit blau-weißer Markise. Hinter der Theke stehen Jona im grünen Kapuzenpulli, Selin in oranger Jacke und Mia in lila Jacke mit Brille. Rechts hängt eine Preistafel mit Bildern statt Schrift, auf der Theke liegen ein Tablet und eine Geldkassette. Bildunterschrift: Der Kassenstand der 9b. Die Buchstaben zeigen, wer und was wozu gehört. Beschriftungen: A Jona zählt, was verkauft wird., B Selin baut das Rechenblatt auf dem Tablet., C Mia prüft nach., D Preistafel mit Waffel, Saft, Kuchen und Los, E Geldkassette
-
 Auf Bens Zettel steht nur: „40 – 2,50 – 14 – nein“. Ohne Zusammenhang sind das nur Zeichen. Erst wenn du weißt, wozu sie gehören, werden sie zu Information. Darum schreibt Selin in ihr Rechenblatt immer eine Überschrift über jede Spalte.
 
 - Aufgabe `bens-zettel` (unten)
