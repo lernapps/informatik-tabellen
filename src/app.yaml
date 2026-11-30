@@ -6,13 +6,14 @@ title:
   en: Calculating with spreadsheets
 intro:
   de: >-
-    Die Klasse 9b macht die Kasse des Schulfests. Selin baut dafür ein Rechenblatt, Jona zählt, Mia prüft nach. Du
-    rechnest mit: erst mit Zahlen, Texten und Wahrheitswerten, dann mit Formeln und Bezügen, am Ende mit Funktionen
-    und einem Datenflussdiagramm.
+    Die Klasse 9b macht die Kasse des Schulfests. Die Klassenlehrerin Frau Berg braucht 300 € für die Klassenfahrt. Selin
+    baut dafür ein Rechenblatt, Jona zählt, Mia prüft nach, und Ben hat beim Probelauf Zettel mit Notizen gemacht. Du
+    rechnest mit: erst mit Zahlen, Texten und Wahrheitswerten, dann mit Formeln und Bezügen, am Ende
+    mit Funktionen und einem Datenflussdiagramm.
   en: >-
-    Class 9b is running the till at the school fair. Selin builds a spreadsheet for it, Jona counts and Mia checks. You
-    work along with them: first with numbers, text and Boolean values, then with formulas and references, and at the
-    end with functions and a data flow diagram.
+    Class 9b is running the till at the school fair. Their class teacher Frau Berg needs €300 for the class trip. Selin
+    builds a spreadsheet for it, Jona counts, Mia checks and Ben made notes on slips of paper at the trial run. You work along with them: first with numbers, text and Boolean values, then with formulas and
+    references, and at the end with functions and a data flow diagram.
 languages: [de, en]
 tasks: { start: first }
 chapters: [werte, formeln, funktionen]
