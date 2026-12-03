@@ -1,6 +1,7 @@
 {
   "format": 1,
   "strand": "informatik/daten",
+  "recapSkip": true,
   "pages": [
     {
       "path": "werte/das-brauchst-du/",
