@@ -1,0 +1,78 @@
+<!-- Der Kassenstand der Klasse 9b beim Schulfest (lernapps/apps#494). Die Figuren Jona, Selin und Mia sind die defs
+     aus lernapps/informatik-computer, src/images/klasse-6b.svg (eigene Zeichnung, CC-BY-4.0), unverändert kopiert.
+     Stand, Preistafel mit Bildzeichen statt Schrift, Geldkassette und Tablet: eigene Zeichnung, CC-BY-4.0.
+     Kein Text im Bild: Die Beschriftung kommt als Legende der labelled-figure. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img">
+  <title>Der Kassenstand der Klasse 9b</title>
+  <defs>
+    <!-- Jona: kurze rotblonde Haare, helle Haut, grüner Kapuzenpulli -->
+    <g id="jona" stroke="#333" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M14 168 C8 120 22 88 50 84 C78 88 92 120 86 168 C70 178 30 178 14 168 Z" fill="#2e8b57"/>
+      <path d="M34 88 Q50 104 66 88" fill="none" stroke="#1f5e3b" stroke-width="3"/>
+      <ellipse cx="50" cy="52" rx="30" ry="32" fill="#f3d2b3"/>
+      <path d="M20 50 Q16 16 50 14 Q84 16 80 50 Q76 32 60 30 Q44 26 34 32 Q24 36 20 50 Z" fill="#c8642a"/>
+      <circle cx="40" cy="56" r="3" fill="#222"/><circle cx="60" cy="56" r="3" fill="#222"/>
+      <path d="M42 68 Q50 75 58 68" fill="none"/>
+    </g>
+    <!-- Selin: lange dunkelbraune Haare mit Pferdeschwanz, orange Jacke -->
+    <g id="selin" stroke="#333" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M14 168 C8 120 22 88 50 84 C78 88 92 120 86 168 C70 178 30 178 14 168 Z" fill="#e07b24"/>
+      <path d="M80 34 Q104 40 98 86 Q92 70 84 60 Z" fill="#3b2314"/>
+      <ellipse cx="50" cy="54" rx="30" ry="32" fill="#d9a27a"/>
+      <path d="M18 56 Q12 14 50 12 Q88 14 82 56 Q78 30 50 28 Q26 30 18 56 Z" fill="#3b2314"/>
+      <circle cx="40" cy="58" r="3" fill="#222"/><circle cx="60" cy="58" r="3" fill="#222"/>
+      <path d="M42 70 Q50 77 58 70" fill="none"/>
+    </g>
+    <!-- Mia: schwarze Locken, runde Brille, lila Jacke -->
+    <g id="mia" stroke="#333" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M14 168 C8 120 22 88 50 84 C78 88 92 120 86 168 C70 178 30 178 14 168 Z" fill="#7b4fb8"/>
+      <ellipse cx="50" cy="54" rx="30" ry="32" fill="#8d5a3b"/>
+      <path d="M16 58 Q8 30 24 18 Q34 6 50 12 Q66 4 78 16 Q94 30 84 58 Q82 36 66 30 Q50 34 34 30 Q20 38 16 58 Z" fill="#222"/>
+      <circle cx="39" cy="57" r="8" fill="none"/><circle cx="61" cy="57" r="8" fill="none"/><path d="M47 57 L53 57" fill="none"/>
+      <circle cx="39" cy="57" r="2.5" fill="#222"/><circle cx="61" cy="57" r="2.5" fill="#222"/>
+      <path d="M42 71 Q50 78 58 71" fill="none"/>
+    </g>
+  </defs>
+  <rect width="480" height="300" fill="#f4efe2"/>
+  <rect y="262" width="480" height="38" fill="#c9a77a"/>
+  <!-- Markise -->
+  <g stroke="#333" stroke-width="2">
+    <path d="M20 40 L460 40 L470 78 L10 78 Z" fill="#fff"/>
+    <path d="M65 40 L60 78 L15 78 L20 40 Z M155 40 L150 78 L105 78 L110 40 Z M245 40 L240 78 L195 78 L200 40 Z M335 40 L330 78 L285 78 L290 40 Z M425 40 L420 78 L375 78 L380 40 Z" fill="#2f5fb3"/>
+    <rect x="22" y="78" width="10" height="190" fill="#8a6a45"/>
+    <rect x="448" y="78" width="10" height="190" fill="#8a6a45"/>
+  </g>
+  <!-- Preistafel mit Bildzeichen: Waffel, Becher, Kuchenstück, Los -->
+  <g stroke="#333" stroke-width="2">
+    <rect x="360" y="92" width="80" height="96" rx="4" fill="#2b3a33"/>
+    <rect x="372" y="102" width="20" height="16" fill="#e9c46a"/>
+    <path d="M377 102 V118 M382 102 V118 M387 102 V118 M372 107 H392 M372 113 H392" stroke="#a07a2a" stroke-width="1"/>
+    <path d="M374 126 L390 126 L387 146 L377 146 Z" fill="#f4a261"/>
+    <path d="M408 120 L428 112 L428 126 L408 126 Z" fill="#f2e2c4"/>
+    <path d="M408 122 L428 116" stroke="#c0392b" stroke-width="2"/>
+    <rect x="408" y="134" width="22" height="12" fill="#e5e5e5"/>
+    <circle cx="414" cy="140" r="2" fill="#333" stroke="none"/>
+    <path d="M398 104 H402 M398 132 H402 M398 160 H402 M420 156 H430 M420 162 H430 M380 156 H392 M380 162 H392" stroke="#f4efe2"/>
+  </g>
+  <!-- Figuren hinter der Theke -->
+  <use href="#jona" transform="translate(50,90)"/>
+  <use href="#selin" transform="translate(150,90)"/>
+  <use href="#mia" transform="translate(250,90)"/>
+  <!-- Theke -->
+  <rect x="30" y="200" width="420" height="68" fill="#b07d4f" stroke="#333" stroke-width="2"/>
+  <path d="M30 214 H450" stroke="#8a5f38" stroke-width="2"/>
+  <!-- Tablet mit Rechenblatt (Gitter ohne Schrift) vor Selin -->
+  <g stroke="#333" stroke-width="2">
+    <rect x="168" y="168" width="64" height="44" rx="4" fill="#ddd"/>
+    <rect x="174" y="174" width="52" height="32" fill="#fff"/>
+    <path d="M174 182 H226 M174 190 H226 M174 198 H226 M191 174 V206 M208 174 V206" stroke="#2f5fb3" stroke-width="1"/>
+  </g>
+  <!-- Geldkassette -->
+  <g stroke="#333" stroke-width="2">
+    <rect x="300" y="178" width="70" height="30" rx="3" fill="#5a6b7a"/>
+    <path d="M300 186 H370" />
+    <rect x="328" y="192" width="14" height="8" fill="#e9c46a"/>
+    <circle cx="390" cy="200" r="7" fill="#e9c46a"/>
+    <circle cx="404" cy="203" r="6" fill="#d4a017"/>
+  </g>
+</svg>
