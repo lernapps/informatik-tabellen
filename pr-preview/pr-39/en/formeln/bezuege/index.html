@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <script type="module" crossorigin src="../../../assets/index-D90Bb-wr.js"></script>
+    <script type="module" crossorigin src="../../../assets/index-DxKb_s5g.js"></script>
     <link rel="modulepreload" crossorigin href="../../../assets/tasks-CBGadfPz-g2Z2Af0S.js">
     <link rel="stylesheet" crossorigin href="../../../assets/index-BzMyfTGG.css">
     <title>Copying formulas with relative and absolute references – Calculating with spreadsheets</title>
@@ -15,7 +15,7 @@
     <meta name="robots" content="noindex" />
   </head>
   <body>
-    <p class="explainer-diff-banner" role="status"><strong>Changes view: preview of this version against the base</strong> (base 861470e) <button type="button" class="explainer-diff-toggle" data-off="View without marks" data-on="View with marks" hidden>View without marks</button></p>
+    <p class="explainer-diff-banner" role="status"><strong>Changes view: preview of this version against the base</strong> (base ff3dc9d) <button type="button" class="explainer-diff-toggle" data-off="View without marks" data-on="View with marks" hidden>View without marks</button></p>
 <aside class="explainer-diff-bar" aria-labelledby="diff-bar-title">
 <h2 id="diff-bar-title">Changes</h2>
 <div class="explainer-diff-counts" aria-label="Changes on this page"></div>
@@ -85,16 +85,16 @@
 <form class="question-form" novalidate>
 <fieldset>
 <legend class="question-text">C3 holds =B3*B1. Selin copies the formula one row down to C4. What do you think: which formula is then in C4?</legend>
-<label class="question-option"><input type="radio" name="frage-welche-formel-in-c4" value="0"> <span>=B4*B2</span></label>
 <label class="question-option"><input type="radio" name="frage-welche-formel-in-c4" value="1"> <span>=B3*B1</span></label>
 <label class="question-option"><input type="radio" name="frage-welche-formel-in-c4" value="2"> <span>=B4*B1</span></label>
+<label class="question-option"><input type="radio" name="frage-welche-formel-in-c4" value="0"> <span>=B4*B2</span></label>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
 <ul class="question-infos">
-<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>=B4*B2</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Both references slide one row down, B1 too. So C4 reads from B2, and B2 holds text.</p></li>
 <li class="question-info" data-option="1"><p class="question-info-head"><strong>=B3*B1</strong></p><p>Then the formula would stay the same. But a normal reference moves along when you copy it.</p></li>
 <li class="question-info" data-option="2"><p class="question-info-head"><strong>=B4*B1</strong></p><p>That would be the right sum, but it is not how the sheet copies: it moves every reference, B1 too.</p></li>
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>=B4*B2</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Both references slide one row down, B1 too. So C4 reads from B2, and B2 holds text.</p></li>
 </ul>
 <p class="question-explanation">When you copy one row down, every reference moves one row along. B1 becomes B2.</p>
 </div>
@@ -103,9 +103,9 @@
 </div>
 <details class="explainer-solution"><summary>Solution</summary>
 <ul class="question-infos">
-<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>=B4*B2</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Both references slide one row down, B1 too. So C4 reads from B2, and B2 holds text.</p></li>
 <li class="question-info" data-option="1"><p class="question-info-head"><strong>=B3*B1</strong></p><p>Then the formula would stay the same. But a normal reference moves along when you copy it.</p></li>
 <li class="question-info" data-option="2"><p class="question-info-head"><strong>=B4*B1</strong></p><p>That would be the right sum, but it is not how the sheet copies: it moves every reference, B1 too.</p></li>
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>=B4*B2</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Both references slide one row down, B1 too. So C4 reads from B2, and B2 holds text.</p></li>
 </ul>
 <p class="question-explanation">When you copy one row down, every reference moves one row along. B1 becomes B2.</p>
 </details>
@@ -179,16 +179,16 @@
 <form class="question-form" novalidate>
 <fieldset>
 <legend class="question-text">A formula holds the reference D$4. What stays fixed when you copy it?</legend>
-<label class="question-option"><input type="radio" name="frage-gemischt-fest" value="0"> <span>only row 4</span></label>
 <label class="question-option"><input type="radio" name="frage-gemischt-fest" value="1"> <span>only column D</span></label>
+<label class="question-option"><input type="radio" name="frage-gemischt-fest" value="0"> <span>only row 4</span></label>
 <label class="question-option"><input type="radio" name="frage-gemischt-fest" value="2"> <span>column and row</span></label>
 <label class="question-option"><input type="radio" name="frage-gemischt-fest" value="3"> <span>nothing</span></label>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
 <ul class="question-infos">
-<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>only row 4</strong> <span class="question-badge question-badge-right">right answer</span></p><p>The $ stands before the 4. It keeps the row fixed, and column D moves.</p></li>
 <li class="question-info" data-option="1"><p class="question-info-head"><strong>only column D</strong></p><p>For a fixed column the $ would have to stand before the D, as in $D4.</p></li>
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>only row 4</strong> <span class="question-badge question-badge-right">right answer</span></p><p>The $ stands before the 4. It keeps the row fixed, and column D moves.</p></li>
 <li class="question-info" data-option="2"><p class="question-info-head"><strong>column and row</strong></p><p>That would need two $ signs, as in $D$4.</p></li>
 <li class="question-info" data-option="3"><p class="question-info-head"><strong>nothing</strong></p><p>The $ always keeps the part fixed that it stands before.</p></li>
 </ul>
@@ -199,8 +199,8 @@
 </div>
 <details class="explainer-solution"><summary>Solution</summary>
 <ul class="question-infos">
-<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>only row 4</strong> <span class="question-badge question-badge-right">right answer</span></p><p>The $ stands before the 4. It keeps the row fixed, and column D moves.</p></li>
 <li class="question-info" data-option="1"><p class="question-info-head"><strong>only column D</strong></p><p>For a fixed column the $ would have to stand before the D, as in $D4.</p></li>
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>only row 4</strong> <span class="question-badge question-badge-right">right answer</span></p><p>The $ stands before the 4. It keeps the row fixed, and column D moves.</p></li>
 <li class="question-info" data-option="2"><p class="question-info-head"><strong>column and row</strong></p><p>That would need two $ signs, as in $D$4.</p></li>
 <li class="question-info" data-option="3"><p class="question-info-head"><strong>nothing</strong></p><p>The $ always keeps the part fixed that it stands before.</p></li>
 </ul>
@@ -315,7 +315,7 @@
 <span class="explainer-feedback-local">Kept in this browser only</span>
 <button type="button" class="explainer-feedback-off">End</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-tabellen","app":"Calculating with spreadsheets","root":"../../../en/","repository":"lernapps/informatik-tabellen","revision":"861470e","page":{"title":"Copying formulas with relative and absolute references","order":5}}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-tabellen","app":"Calculating with spreadsheets","root":"../../../en/","repository":"lernapps/informatik-tabellen","revision":"ff3dc9d","page":{"title":"Copying formulas with relative and absolute references","order":5}}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>An explainer on lernapps.net · <a href="https://lernapps.net/imprint/">Imprint</a> · <a href="https://lernapps.net/privacy/">Privacy</a></p></footer>

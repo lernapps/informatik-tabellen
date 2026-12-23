@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <script type="module" crossorigin src="../../../assets/index-D90Bb-wr.js"></script>
+    <script type="module" crossorigin src="../../../assets/index-DxKb_s5g.js"></script>
     <link rel="modulepreload" crossorigin href="../../../assets/tasks-CBGadfPz-g2Z2Af0S.js">
     <link rel="stylesheet" crossorigin href="../../../assets/index-BzMyfTGG.css">
     <title>Formulas with cell references – Calculating with spreadsheets</title>
@@ -15,7 +15,7 @@
     <meta name="robots" content="noindex" />
   </head>
   <body>
-    <p class="explainer-diff-banner" role="status"><strong>Changes view: preview of this version against the base</strong> (base 861470e) <button type="button" class="explainer-diff-toggle" data-off="View without marks" data-on="View with marks" hidden>View without marks</button></p>
+    <p class="explainer-diff-banner" role="status"><strong>Changes view: preview of this version against the base</strong> (base ff3dc9d) <button type="button" class="explainer-diff-toggle" data-off="View without marks" data-on="View with marks" hidden>View without marks</button></p>
 <aside class="explainer-diff-bar" aria-labelledby="diff-bar-title">
 <h2 id="diff-bar-title">Changes</h2>
 <div class="explainer-diff-counts" aria-label="Changes on this page"></div>
@@ -84,15 +84,15 @@
 <form class="question-form" novalidate>
 <fieldset>
 <legend class="question-text">D2 holds =2.5*40. Jona changes the number of waffles in C2 from 40 to 42. What does D2 show afterwards?</legend>
-<label class="question-option"><input type="radio" name="frage-was-zeigt-d2" value="0"> <span>100</span></label>
 <label class="question-option"><input type="radio" name="frage-was-zeigt-d2" value="1"> <span>105</span></label>
+<label class="question-option"><input type="radio" name="frage-was-zeigt-d2" value="0"> <span>100</span></label>
 <label class="question-option"><input type="radio" name="frage-was-zeigt-d2" value="2"> <span>#VALUE!</span></label>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
 <ul class="question-infos">
-<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>100</strong> <span class="question-badge question-badge-right">right answer</span></p><p>The formula holds fixed numbers. It knows nothing about C2 and still works out 2.5 times 40.</p></li>
 <li class="question-info" data-option="1"><p class="question-info-head"><strong>105</strong></p><p>105 would be the right sum. But the formula does not read C2 at all; it works with the fixed 40.</p></li>
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>100</strong> <span class="question-badge question-badge-right">right answer</span></p><p>The formula holds fixed numbers. It knows nothing about C2 and still works out 2.5 times 40.</p></li>
 <li class="question-info" data-option="2"><p class="question-info-head"><strong>#VALUE!</strong></p><p>An error value only comes when the calculation is not possible. 2.5 times 40 is possible.</p></li>
 </ul>
 <p class="question-explanation">A formula with fixed numbers always works out the same. To take the new number, it has to read from C2.</p>
@@ -102,8 +102,8 @@
 </div>
 <details class="explainer-solution"><summary>Solution</summary>
 <ul class="question-infos">
-<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>100</strong> <span class="question-badge question-badge-right">right answer</span></p><p>The formula holds fixed numbers. It knows nothing about C2 and still works out 2.5 times 40.</p></li>
 <li class="question-info" data-option="1"><p class="question-info-head"><strong>105</strong></p><p>105 would be the right sum. But the formula does not read C2 at all; it works with the fixed 40.</p></li>
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>100</strong> <span class="question-badge question-badge-right">right answer</span></p><p>The formula holds fixed numbers. It knows nothing about C2 and still works out 2.5 times 40.</p></li>
 <li class="question-info" data-option="2"><p class="question-info-head"><strong>#VALUE!</strong></p><p>An error value only comes when the calculation is not possible. 2.5 times 40 is possible.</p></li>
 </ul>
 <p class="question-explanation">A formula with fixed numbers always works out the same. To take the new number, it has to read from C2.</p>
@@ -156,15 +156,15 @@
 <fieldset>
 <legend class="question-text">The price is in B3, the number sold in C3. Which formula for E3 works things out again when the number changes?</legend>
 <label class="question-option"><input type="radio" name="frage-welche-formel-neu" value="0"> <span>=B3*C3</span></label>
-<label class="question-option"><input type="radio" name="frage-welche-formel-neu" value="1"> <span>=1.5*62</span></label>
 <label class="question-option"><input type="radio" name="frage-welche-formel-neu" value="2"> <span>B3*C3</span></label>
+<label class="question-option"><input type="radio" name="frage-welche-formel-neu" value="1"> <span>=1.5*62</span></label>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
 <ul class="question-infos">
 <li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>=B3*C3</strong> <span class="question-badge question-badge-right">right answer</span></p><p>The formula reads the price and the number from the cells. If a number changes, it works things out again.</p></li>
-<li class="question-info" data-option="1"><p class="question-info-head"><strong>=1.5*62</strong></p><p>These are fixed numbers. The formula always works out 1.5 times 62, whatever is in C3.</p></li>
 <li class="question-info" data-option="2"><p class="question-info-head"><strong>B3*C3</strong></p><p>Without = at the start this is not a formula. The sheet then just shows the text B3*C3.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>=1.5*62</strong></p><p>These are fixed numbers. The formula always works out 1.5 times 62, whatever is in C3.</p></li>
 </ul>
 <p class="question-explanation">A formula starts with = and gets its values through cell references. That way it is still right with new numbers.</p>
 </div>
@@ -174,8 +174,8 @@
 <details class="explainer-solution"><summary>Solution</summary>
 <ul class="question-infos">
 <li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>=B3*C3</strong> <span class="question-badge question-badge-right">right answer</span></p><p>The formula reads the price and the number from the cells. If a number changes, it works things out again.</p></li>
-<li class="question-info" data-option="1"><p class="question-info-head"><strong>=1.5*62</strong></p><p>These are fixed numbers. The formula always works out 1.5 times 62, whatever is in C3.</p></li>
 <li class="question-info" data-option="2"><p class="question-info-head"><strong>B3*C3</strong></p><p>Without = at the start this is not a formula. The sheet then just shows the text B3*C3.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>=1.5*62</strong></p><p>These are fixed numbers. The formula always works out 1.5 times 62, whatever is in C3.</p></li>
 </ul>
 <p class="question-explanation">A formula starts with = and gets its values through cell references. That way it is still right with new numbers.</p>
 </details>
@@ -251,7 +251,7 @@
 <span class="explainer-feedback-local">Kept in this browser only</span>
 <button type="button" class="explainer-feedback-off">End</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-tabellen","app":"Calculating with spreadsheets","root":"../../../en/","repository":"lernapps/informatik-tabellen","revision":"861470e","page":{"title":"Formulas with cell references","order":4}}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-tabellen","app":"Calculating with spreadsheets","root":"../../../en/","repository":"lernapps/informatik-tabellen","revision":"ff3dc9d","page":{"title":"Formulas with cell references","order":4}}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>An explainer on lernapps.net · <a href="https://lernapps.net/imprint/">Imprint</a> · <a href="https://lernapps.net/privacy/">Privacy</a></p></footer>
