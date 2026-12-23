@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <script type="module" crossorigin src="../../../assets/index-D90Bb-wr.js"></script>
+    <script type="module" crossorigin src="../../../assets/index-DxKb_s5g.js"></script>
     <link rel="modulepreload" crossorigin href="../../../assets/tasks-CBGadfPz-g2Z2Af0S.js">
     <link rel="stylesheet" crossorigin href="../../../assets/index-BzMyfTGG.css">
     <title>Using and nesting functions – Calculating with spreadsheets</title>
@@ -161,16 +161,16 @@
 <form class="question-form" novalidate>
 <fieldset>
 <legend class="question-text">D2 to D5 hold 100, 90, 80 and an empty cell. What does =AVERAGE(D2:D5) give?</legend>
-<label class="question-option"><input type="radio" name="frage-mittelwert-leer" value="0"> <span>90</span></label>
-<label class="question-option"><input type="radio" name="frage-mittelwert-leer" value="1"> <span>67.5</span></label>
 <label class="question-option"><input type="radio" name="frage-mittelwert-leer" value="2"> <span>270</span></label>
+<label class="question-option"><input type="radio" name="frage-mittelwert-leer" value="1"> <span>67.5</span></label>
+<label class="question-option"><input type="radio" name="frage-mittelwert-leer" value="0"> <span>90</span></label>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
 <ul class="question-infos">
-<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>90</strong> <span class="question-badge question-badge-right">right answer</span></p><p>The empty cell does not count. 270 divided by 3 values is 90.</p></li>
-<li class="question-info" data-option="1"><p class="question-info-head"><strong>67.5</strong></p><p>That is what you would get if the empty cell counted as 0. But AVERAGE leaves empty cells out.</p></li>
 <li class="question-info" data-option="2"><p class="question-info-head"><strong>270</strong></p><p>That is the total. For the average you still divide by the number of values.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>67.5</strong></p><p>That is what you would get if the empty cell counted as 0. But AVERAGE leaves empty cells out.</p></li>
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>90</strong> <span class="question-badge question-badge-right">right answer</span></p><p>The empty cell does not count. 270 divided by 3 values is 90.</p></li>
 </ul>
 <p class="question-explanation">AVERAGE adds up the numbers and divides by how many numbers there are. Empty cells do not count; a 0 does.</p>
 </div>
@@ -179,9 +179,9 @@
 </div>
 <details class="explainer-solution"><summary>Solution</summary>
 <ul class="question-infos">
-<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>90</strong> <span class="question-badge question-badge-right">right answer</span></p><p>The empty cell does not count. 270 divided by 3 values is 90.</p></li>
-<li class="question-info" data-option="1"><p class="question-info-head"><strong>67.5</strong></p><p>That is what you would get if the empty cell counted as 0. But AVERAGE leaves empty cells out.</p></li>
 <li class="question-info" data-option="2"><p class="question-info-head"><strong>270</strong></p><p>That is the total. For the average you still divide by the number of values.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>67.5</strong></p><p>That is what you would get if the empty cell counted as 0. But AVERAGE leaves empty cells out.</p></li>
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>90</strong> <span class="question-badge question-badge-right">right answer</span></p><p>The empty cell does not count. 270 divided by 3 values is 90.</p></li>
 </ul>
 <p class="question-explanation">AVERAGE adds up the numbers and divides by how many numbers there are. Empty cells do not count; a 0 does.</p>
 </details>
@@ -196,17 +196,17 @@
 <fieldset>
 <legend class="question-text">Which of these formulas are nested? Choose all that fit.</legend>
 <label class="question-option"><input type="checkbox" name="frage-welche-verschachtelt" value="0"> <span>=IF(SUM(D2:D5)&gt;=300, &quot;yes&quot;, &quot;no&quot;)</span></label>
-<label class="question-option"><input type="checkbox" name="frage-welche-verschachtelt" value="1"> <span>=IF(AND(D2&gt;0, D3&gt;0), 1, 0)</span></label>
-<label class="question-option"><input type="checkbox" name="frage-welche-verschachtelt" value="2"> <span>=SUM(D2:D5)</span></label>
 <label class="question-option"><input type="checkbox" name="frage-welche-verschachtelt" value="3"> <span>=D2+D3+D4+D5</span></label>
+<label class="question-option"><input type="checkbox" name="frage-welche-verschachtelt" value="2"> <span>=SUM(D2:D5)</span></label>
+<label class="question-option"><input type="checkbox" name="frage-welche-verschachtelt" value="1"> <span>=IF(AND(D2&gt;0, D3&gt;0), 1, 0)</span></label>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
 <ul class="question-infos">
 <li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>=IF(SUM(D2:D5)&gt;=300, &quot;yes&quot;, &quot;no&quot;)</strong> <span class="question-badge question-badge-right">right answer</span></p><p>SUM is inside the condition of IF.</p></li>
-<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>=IF(AND(D2&gt;0, D3&gt;0), 1, 0)</strong> <span class="question-badge question-badge-right">right answer</span></p><p>AND is the condition of IF.</p></li>
-<li class="question-info" data-option="2"><p class="question-info-head"><strong>=SUM(D2:D5)</strong></p><p>There is only one function here. No other one is inside it.</p></li>
 <li class="question-info" data-option="3"><p class="question-info-head"><strong>=D2+D3+D4+D5</strong></p><p>There is no function here at all, just operators.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>=SUM(D2:D5)</strong></p><p>There is only one function here. No other one is inside it.</p></li>
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>=IF(AND(D2&gt;0, D3&gt;0), 1, 0)</strong> <span class="question-badge question-badge-right">right answer</span></p><p>AND is the condition of IF.</p></li>
 </ul>
 <p class="question-explanation">A formula is nested when one function is inside the brackets of another.</p>
 </div>
@@ -216,9 +216,9 @@
 <details class="explainer-solution"><summary>Solution</summary>
 <ul class="question-infos">
 <li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>=IF(SUM(D2:D5)&gt;=300, &quot;yes&quot;, &quot;no&quot;)</strong> <span class="question-badge question-badge-right">right answer</span></p><p>SUM is inside the condition of IF.</p></li>
-<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>=IF(AND(D2&gt;0, D3&gt;0), 1, 0)</strong> <span class="question-badge question-badge-right">right answer</span></p><p>AND is the condition of IF.</p></li>
-<li class="question-info" data-option="2"><p class="question-info-head"><strong>=SUM(D2:D5)</strong></p><p>There is only one function here. No other one is inside it.</p></li>
 <li class="question-info" data-option="3"><p class="question-info-head"><strong>=D2+D3+D4+D5</strong></p><p>There is no function here at all, just operators.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>=SUM(D2:D5)</strong></p><p>There is only one function here. No other one is inside it.</p></li>
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>=IF(AND(D2&gt;0, D3&gt;0), 1, 0)</strong> <span class="question-badge question-badge-right">right answer</span></p><p>AND is the condition of IF.</p></li>
 </ul>
 <p class="question-explanation">A formula is nested when one function is inside the brackets of another.</p>
 </details>
@@ -297,7 +297,7 @@
 <span class="explainer-feedback-local">Kept in this browser only</span>
 <button type="button" class="explainer-feedback-off">End</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-tabellen","app":"Calculating with spreadsheets","root":"../../../en/","repository":"lernapps/informatik-tabellen","revision":"ecd7d8b","page":{"title":"Using and nesting functions","order":7}}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-tabellen","app":"Calculating with spreadsheets","root":"../../../en/","repository":"lernapps/informatik-tabellen","revision":"df6e97d","page":{"title":"Using and nesting functions","order":7}}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>An explainer on lernapps.net · <a href="https://lernapps.net/imprint/">Imprint</a> · <a href="https://lernapps.net/privacy/">Privacy</a></p></footer>

@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <script type="module" crossorigin src="../../assets/index-D90Bb-wr.js"></script>
+    <script type="module" crossorigin src="../../assets/index-DxKb_s5g.js"></script>
     <link rel="modulepreload" crossorigin href="../../assets/tasks-CBGadfPz-g2Z2Af0S.js">
     <link rel="stylesheet" crossorigin href="../../assets/index-BzMyfTGG.css">
     <title>Self-assessment – Calculating with spreadsheets</title>
@@ -70,16 +70,16 @@
 <form class="question-form" novalidate>
 <fieldset>
 <legend class="question-text">There are 12 waffles left and it is 5 pm. Which formula checks Frau Berg's rule “waffles left and before 6 pm”?</legend>
+<label class="question-option"><input type="radio" name="frage-a6" value="2"> <span>=NOT(12&gt;0)</span></label>
 <label class="question-option"><input type="radio" name="frage-a6" value="0"> <span>=AND(12&gt;0,17&lt;18)</span></label>
 <label class="question-option"><input type="radio" name="frage-a6" value="1"> <span>=OR(12&gt;0,17&lt;18)</span></label>
-<label class="question-option"><input type="radio" name="frage-a6" value="2"> <span>=NOT(12&gt;0)</span></label>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
 <ul class="question-infos">
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>=NOT(12&gt;0)</strong></p><p>NOT only turns one condition round. The time is missing completely.</p></li>
 <li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>=AND(12&gt;0,17&lt;18)</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Both conditions have to hold. That is AND.</p></li>
 <li class="question-info" data-option="1"><p class="question-info-head"><strong>=OR(12&gt;0,17&lt;18)</strong></p><p>With OR the stall would stay open without waffles too, as long as it is before 6 pm.</p></li>
-<li class="question-info" data-option="2"><p class="question-info-head"><strong>=NOT(12&gt;0)</strong></p><p>NOT only turns one condition round. The time is missing completely.</p></li>
 </ul>
 <p class="question-explanation">Frau Berg's rule says “and”. Both conditions have to be TRUE for the stall to stay open.</p>
 </div>
@@ -101,16 +101,16 @@
 <form class="question-form" novalidate>
 <fieldset>
 <legend class="question-text">The price is in B3, the number sold in C3. Which formula for E3 works things out again when the number changes?</legend>
-<label class="question-option"><input type="radio" name="frage-a9" value="0"> <span>=B3*C3</span></label>
-<label class="question-option"><input type="radio" name="frage-a9" value="1"> <span>=1.5*62</span></label>
 <label class="question-option"><input type="radio" name="frage-a9" value="2"> <span>B3*C3</span></label>
+<label class="question-option"><input type="radio" name="frage-a9" value="1"> <span>=1.5*62</span></label>
+<label class="question-option"><input type="radio" name="frage-a9" value="0"> <span>=B3*C3</span></label>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
 <ul class="question-infos">
-<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>=B3*C3</strong> <span class="question-badge question-badge-right">right answer</span></p><p>The formula reads the price and the number from the cells. If a number changes, it works things out again.</p></li>
-<li class="question-info" data-option="1"><p class="question-info-head"><strong>=1.5*62</strong></p><p>These are fixed numbers. The formula always works out 1.5 times 62, whatever is in C3.</p></li>
 <li class="question-info" data-option="2"><p class="question-info-head"><strong>B3*C3</strong></p><p>Without = at the start this is not a formula. The sheet then just shows the text B3*C3.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>=1.5*62</strong></p><p>These are fixed numbers. The formula always works out 1.5 times 62, whatever is in C3.</p></li>
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>=B3*C3</strong> <span class="question-badge question-badge-right">right answer</span></p><p>The formula reads the price and the number from the cells. If a number changes, it works things out again.</p></li>
 </ul>
 <p class="question-explanation">A formula starts with = and gets its values through cell references. That way it is still right with new numbers.</p>
 </div>
@@ -129,17 +129,17 @@
 <fieldset>
 <legend class="question-text">A formula holds the reference D$4. What stays fixed when you copy it?</legend>
 <label class="question-option"><input type="radio" name="frage-a11" value="0"> <span>only row 4</span></label>
+<label class="question-option"><input type="radio" name="frage-a11" value="3"> <span>nothing</span></label>
 <label class="question-option"><input type="radio" name="frage-a11" value="1"> <span>only column D</span></label>
 <label class="question-option"><input type="radio" name="frage-a11" value="2"> <span>column and row</span></label>
-<label class="question-option"><input type="radio" name="frage-a11" value="3"> <span>nothing</span></label>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
 <ul class="question-infos">
 <li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>only row 4</strong> <span class="question-badge question-badge-right">right answer</span></p><p>The $ stands before the 4. It keeps the row fixed, and column D moves.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>nothing</strong></p><p>The $ always keeps the part fixed that it stands before.</p></li>
 <li class="question-info" data-option="1"><p class="question-info-head"><strong>only column D</strong></p><p>For a fixed column the $ would have to stand before the D, as in $D4.</p></li>
 <li class="question-info" data-option="2"><p class="question-info-head"><strong>column and row</strong></p><p>That would need two $ signs, as in $D$4.</p></li>
-<li class="question-info" data-option="3"><p class="question-info-head"><strong>nothing</strong></p><p>The $ always keeps the part fixed that it stands before.</p></li>
 </ul>
 <p class="question-explanation">A $ keeps exactly the part fixed that it stands before. D$4 is a mixed reference.</p>
 </div>
@@ -161,17 +161,17 @@
 <form class="question-form" novalidate>
 <fieldset>
 <legend class="question-text">Selin writes the formula =D4*B7 in E4 for the student council's share. Which arrows go into the data flow diagram for it? Choose all that fit.</legend>
-<label class="question-option"><input type="checkbox" name="frage-a14" value="0"> <span>D4 → E4</span></label>
-<label class="question-option"><input type="checkbox" name="frage-a14" value="1"> <span>B7 → E4</span></label>
 <label class="question-option"><input type="checkbox" name="frage-a14" value="2"> <span>E4 → D4</span></label>
+<label class="question-option"><input type="checkbox" name="frage-a14" value="1"> <span>B7 → E4</span></label>
+<label class="question-option"><input type="checkbox" name="frage-a14" value="0"> <span>D4 → E4</span></label>
 <label class="question-option"><input type="checkbox" name="frage-a14" value="3"> <span>D2 → E4</span></label>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
 <ul class="question-infos">
-<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>D4 → E4</strong> <span class="question-badge question-badge-right">right answer</span></p><p>E4 reads from D4. The arrow goes from D4 to E4.</p></li>
-<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>B7 → E4</strong> <span class="question-badge question-badge-right">right answer</span></p><p>E4 also reads from B7. An arrow goes to E4 here too.</p></li>
 <li class="question-info" data-option="2"><p class="question-info-head"><strong>E4 → D4</strong></p><p>The direction is wrong. The arrowhead points at the cell that calculates, so at E4.</p></li>
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>B7 → E4</strong> <span class="question-badge question-badge-right">right answer</span></p><p>E4 also reads from B7. An arrow goes to E4 here too.</p></li>
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>D4 → E4</strong> <span class="question-badge question-badge-right">right answer</span></p><p>E4 reads from D4. The arrow goes from D4 to E4.</p></li>
 <li class="question-info" data-option="3"><p class="question-info-head"><strong>D2 → E4</strong></p><p>D2 is not in the formula of E4. Only the cells that are directly in its formula get an arrow to E4.</p></li>
 </ul>
 <p class="question-explanation">An arrow only goes from the cells that are directly in the formula to the formula cell.</p>
@@ -274,7 +274,7 @@
 <span class="explainer-feedback-local">Kept in this browser only</span>
 <button type="button" class="explainer-feedback-off">End</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-tabellen","app":"Calculating with spreadsheets","root":"../../en/","repository":"lernapps/informatik-tabellen","revision":"ecd7d8b"}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-tabellen","app":"Calculating with spreadsheets","root":"../../en/","repository":"lernapps/informatik-tabellen","revision":"df6e97d"}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>An explainer on lernapps.net · <a href="https://lernapps.net/imprint/">Imprint</a> · <a href="https://lernapps.net/privacy/">Privacy</a></p></footer>

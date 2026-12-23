@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <script type="module" crossorigin src="../assets/index-D90Bb-wr.js"></script>
+    <script type="module" crossorigin src="../assets/index-DxKb_s5g.js"></script>
     <link rel="modulepreload" crossorigin href="../assets/tasks-CBGadfPz-g2Z2Af0S.js">
     <link rel="stylesheet" crossorigin href="../assets/index-BzMyfTGG.css">
     <title>Selbsteinschätzung – Rechnen mit Tabellen</title>
@@ -70,16 +70,16 @@
 <form class="question-form" novalidate>
 <fieldset>
 <legend class="question-text">Es sind noch 12 Waffeln da, und es ist 17 Uhr. Welche Formel prüft Frau Bergs Regel „noch Waffeln da und vor 18 Uhr“?</legend>
+<label class="question-option"><input type="radio" name="frage-a6" value="2"> <span>=NICHT(12&gt;0)</span></label>
 <label class="question-option"><input type="radio" name="frage-a6" value="0"> <span>=UND(12&gt;0;17&lt;18)</span></label>
 <label class="question-option"><input type="radio" name="frage-a6" value="1"> <span>=ODER(12&gt;0;17&lt;18)</span></label>
-<label class="question-option"><input type="radio" name="frage-a6" value="2"> <span>=NICHT(12&gt;0)</span></label>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
 <ul class="question-infos">
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>=NICHT(12&gt;0)</strong></p><p>NICHT dreht nur eine Bedingung um. Die Uhrzeit fehlt ganz.</p></li>
 <li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>=UND(12&gt;0;17&lt;18)</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Beide Bedingungen müssen gelten. Das ist UND.</p></li>
 <li class="question-info" data-option="1"><p class="question-info-head"><strong>=ODER(12&gt;0;17&lt;18)</strong></p><p>Mit ODER bliebe der Stand auch ohne Waffeln offen, solange es vor 18 Uhr ist.</p></li>
-<li class="question-info" data-option="2"><p class="question-info-head"><strong>=NICHT(12&gt;0)</strong></p><p>NICHT dreht nur eine Bedingung um. Die Uhrzeit fehlt ganz.</p></li>
 </ul>
 <p class="question-explanation">Frau Bergs Regel sagt „und“. Beide Bedingungen müssen WAHR sein, damit der Stand offen bleibt.</p>
 </div>
@@ -101,16 +101,16 @@
 <form class="question-form" novalidate>
 <fieldset>
 <legend class="question-text">Der Preis steht in B3, die Anzahl in C3. Welche Formel für E3 rechnet neu, wenn sich die Anzahl ändert?</legend>
-<label class="question-option"><input type="radio" name="frage-a9" value="0"> <span>=B3*C3</span></label>
-<label class="question-option"><input type="radio" name="frage-a9" value="1"> <span>=1,5*62</span></label>
 <label class="question-option"><input type="radio" name="frage-a9" value="2"> <span>B3*C3</span></label>
+<label class="question-option"><input type="radio" name="frage-a9" value="1"> <span>=1,5*62</span></label>
+<label class="question-option"><input type="radio" name="frage-a9" value="0"> <span>=B3*C3</span></label>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
 <ul class="question-infos">
-<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>=B3*C3</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Die Formel liest Preis und Anzahl aus den Zellen. Ändert sich eine Zahl, rechnet sie neu.</p></li>
-<li class="question-info" data-option="1"><p class="question-info-head"><strong>=1,5*62</strong></p><p>Hier stehen feste Zahlen. Die Formel rechnet immer 1,5 mal 62, egal was in C3 steht.</p></li>
 <li class="question-info" data-option="2"><p class="question-info-head"><strong>B3*C3</strong></p><p>Ohne = am Anfang ist das keine Formel. Das Blatt zeigt dann einfach den Text B3*C3.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>=1,5*62</strong></p><p>Hier stehen feste Zahlen. Die Formel rechnet immer 1,5 mal 62, egal was in C3 steht.</p></li>
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>=B3*C3</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Die Formel liest Preis und Anzahl aus den Zellen. Ändert sich eine Zahl, rechnet sie neu.</p></li>
 </ul>
 <p class="question-explanation">Eine Formel beginnt mit = und holt ihre Werte über Zellbezüge. So stimmt sie auch mit neuen Zahlen.</p>
 </div>
@@ -129,17 +129,17 @@
 <fieldset>
 <legend class="question-text">In einer Formel steht der Bezug D$4. Was bleibt beim Kopieren fest?</legend>
 <label class="question-option"><input type="radio" name="frage-a11" value="0"> <span>nur die Zeile 4</span></label>
+<label class="question-option"><input type="radio" name="frage-a11" value="3"> <span>nichts</span></label>
 <label class="question-option"><input type="radio" name="frage-a11" value="1"> <span>nur die Spalte D</span></label>
 <label class="question-option"><input type="radio" name="frage-a11" value="2"> <span>Spalte und Zeile</span></label>
-<label class="question-option"><input type="radio" name="frage-a11" value="3"> <span>nichts</span></label>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
 <ul class="question-infos">
 <li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>nur die Zeile 4</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Das $ steht vor der 4. Es hält die Zeile fest, die Spalte D wandert.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>nichts</strong></p><p>Das $ hält immer den Teil fest, vor dem es steht.</p></li>
 <li class="question-info" data-option="1"><p class="question-info-head"><strong>nur die Spalte D</strong></p><p>Für eine feste Spalte müsste das $ vor dem D stehen, also $D4.</p></li>
 <li class="question-info" data-option="2"><p class="question-info-head"><strong>Spalte und Zeile</strong></p><p>Dafür bräuchte es zwei $, also $D$4.</p></li>
-<li class="question-info" data-option="3"><p class="question-info-head"><strong>nichts</strong></p><p>Das $ hält immer den Teil fest, vor dem es steht.</p></li>
 </ul>
 <p class="question-explanation">Ein $ hält genau den Teil fest, vor dem es steht. D$4 ist ein gemischter Bezug.</p>
 </div>
@@ -161,17 +161,17 @@
 <form class="question-form" novalidate>
 <fieldset>
 <legend class="question-text">Selin schreibt in E4 die Formel =D4*B7 für den Anteil der Schülervertretung. Welche Pfeile kommen dafür ins Datenflussdiagramm? Wähle alle passenden.</legend>
-<label class="question-option"><input type="checkbox" name="frage-a14" value="0"> <span>D4 → E4</span></label>
-<label class="question-option"><input type="checkbox" name="frage-a14" value="1"> <span>B7 → E4</span></label>
 <label class="question-option"><input type="checkbox" name="frage-a14" value="2"> <span>E4 → D4</span></label>
+<label class="question-option"><input type="checkbox" name="frage-a14" value="1"> <span>B7 → E4</span></label>
+<label class="question-option"><input type="checkbox" name="frage-a14" value="0"> <span>D4 → E4</span></label>
 <label class="question-option"><input type="checkbox" name="frage-a14" value="3"> <span>D2 → E4</span></label>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
 <ul class="question-infos">
-<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>D4 → E4</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>E4 liest aus D4. Der Pfeil führt von D4 zu E4.</p></li>
-<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>B7 → E4</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>E4 liest auch aus B7. Auch hier führt ein Pfeil zu E4.</p></li>
 <li class="question-info" data-option="2"><p class="question-info-head"><strong>E4 → D4</strong></p><p>Die Richtung stimmt nicht. Die Spitze zeigt auf die Zelle, die rechnet, also auf E4.</p></li>
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>B7 → E4</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>E4 liest auch aus B7. Auch hier führt ein Pfeil zu E4.</p></li>
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>D4 → E4</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>E4 liest aus D4. Der Pfeil führt von D4 zu E4.</p></li>
 <li class="question-info" data-option="3"><p class="question-info-head"><strong>D2 → E4</strong></p><p>D2 steht nicht in der Formel von E4. Einen Pfeil zu E4 bekommen nur die Zellen, die direkt in ihrer Formel stehen.</p></li>
 </ul>
 <p class="question-explanation">Ein Pfeil führt nur von den Zellen, die direkt in der Formel stehen, zur Formelzelle.</p>
@@ -274,7 +274,7 @@
 <span class="explainer-feedback-local">Nur in diesem Browser gespeichert</span>
 <button type="button" class="explainer-feedback-off">Beenden</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-tabellen","app":"Rechnen mit Tabellen","root":"../","repository":"lernapps/informatik-tabellen","revision":"ecd7d8b"}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-tabellen","app":"Rechnen mit Tabellen","root":"../","repository":"lernapps/informatik-tabellen","revision":"df6e97d"}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>Eine Erklär-App auf lernapps.net · <a href="https://lernapps.net/imprint/">Impressum</a> · <a href="https://lernapps.net/privacy/">Datenschutz</a></p></footer>
